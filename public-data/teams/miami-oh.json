@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Miami (OH)",
   "full_name": "Miami (OH) RedHawks",
   "season": 2026,
   "conference": "Mid-American",
   "classification": "fbs",
   "tier": "g5",
-  "record": "7-4",
-  "points_for": 301,
-  "points_against": 260,
-  "average_score_margin": 3.7273,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 26.992848,
-    "adv_schedule_strength": 10.901939,
-    "games_before_target": 11,
-    "recent_form": "Improving",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": -0.39121780094582775,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.391667,
-    "control_finish": 0.851064,
-    "control_denial": 0.568966,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 363.7,
-      "yards_per_play": 6.03,
-      "points_per_drive": 2.14,
-      "rush_yards_per_game": 166.8,
-      "pass_yards_per_game": 196.9,
-      "turnover_margin": 5
-    }
-  },
+  "record": "8-4",
+  "points_for": 329,
+  "points_against": 284,
+  "average_score_margin": 3.75,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/miami-oh/",
   "data_url": "https://cfpadvantage.com/public-data/teams/miami-oh.json"
 }

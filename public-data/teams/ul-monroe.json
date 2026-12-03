@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "UL Monroe",
   "full_name": "UL Monroe Warhawks",
   "season": 2026,
   "conference": "Sun Belt",
   "classification": "fbs",
   "tier": "g5",
-  "record": "2-9",
-  "points_for": 218,
-  "points_against": 372,
-  "average_score_margin": -14,
-  "current_pregame_profile": {
-    "pregame_adv_rating": -1.549629,
-    "adv_schedule_strength": 30.234462,
-    "games_before_target": 11,
-    "recent_form": "Stable, Above Baseline",
-    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
-    "talent_yield": -0.41727541586097416,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.320611,
-    "control_finish": 0.809524,
-    "control_denial": 0.6,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 335.3,
-      "yards_per_play": 5,
-      "points_per_drive": 1.56,
-      "rush_yards_per_game": 145.9,
-      "pass_yards_per_game": 189.4,
-      "turnover_margin": -8
-    }
-  },
+  "record": "2-10",
+  "points_for": 235,
+  "points_against": 399,
+  "average_score_margin": -13.6667,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/ul-monroe/",
   "data_url": "https://cfpadvantage.com/public-data/teams/ul-monroe.json"
 }

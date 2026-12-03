@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Virginia",
   "full_name": "Virginia Cavaliers",
   "season": 2026,
   "conference": "ACC",
   "classification": "fbs",
   "tier": "power",
-  "record": "6-5",
-  "points_for": 310,
-  "points_against": 239,
-  "average_score_margin": 6.4545,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 52.985046,
-    "adv_schedule_strength": 40.62141,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": -0.15260183303583805,
-    "talent_yield_label": "Near Expectation",
-    "control_creation": 0.404762,
-    "control_finish": 0.901961,
-    "control_denial": 0.575758,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 373.7,
-      "yards_per_play": 5.59,
-      "points_per_drive": 2.24,
-      "rush_yards_per_game": 152.5,
-      "pass_yards_per_game": 221.3,
-      "turnover_margin": 8
-    }
-  },
+  "record": "7-5",
+  "points_for": 347,
+  "points_against": 252,
+  "average_score_margin": 7.9167,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/virginia/",
   "data_url": "https://cfpadvantage.com/public-data/teams/virginia.json"
 }

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Florida",
   "full_name": "Florida Gators",
   "season": 2026,
   "conference": "SEC",
   "classification": "fbs",
   "tier": "power",
-  "record": "7-4",
-  "points_for": 347,
-  "points_against": 289,
-  "average_score_margin": 5.2727,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 72.596656,
-    "adv_schedule_strength": 66.596656,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": -0.40793625905348885,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.495935,
-    "control_finish": 0.836066,
-    "control_denial": 0.627907,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 395.6,
-      "yards_per_play": 5.79,
-      "points_per_drive": 2.64,
-      "rush_yards_per_game": 169.5,
-      "pass_yards_per_game": 226.1,
-      "turnover_margin": -2
-    }
-  },
+  "record": "8-4",
+  "points_for": 373,
+  "points_against": 299,
+  "average_score_margin": 6.1667,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/florida/",
   "data_url": "https://cfpadvantage.com/public-data/teams/florida.json"
 }

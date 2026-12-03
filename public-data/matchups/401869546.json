@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-03T22:25:24.431Z",
+  "game_id": "401869546",
+  "season": 2026,
+  "week": 14,
+  "date": "2026-12-05",
+  "kickoff_at": "2026-12-05T00:00:00.000Z",
+  "game_type": "Non-Conference",
+  "away_team": "Louisiana Tech",
+  "away_full_name": "Louisiana Tech Bulldogs",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Georgia Southern",
+  "home_full_name": "Georgia Southern Eagles",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "Georgia Southern Eagles",
+  "projected_margin": 6.63,
+  "projection_closeness": 0.6842,
+  "context_label": "Mixed Framework Read",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Fragile Edge",
+    "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+    "historical_model_win_rate": 0.613,
+    "framework_support": {
+      "strength": "Mixed / Neutral",
+      "support_components": 1,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "Georgia Southern": [
+      "More consistent Control Rate",
+      "Higher overall ADV strength"
+    ],
+    "Louisiana Tech": []
+  },
+  "away_profile": {
+    "pregame_adv_rating": 53.592643,
+    "adv_schedule_strength": 24.155143,
+    "games_before_target": 12,
+    "recent_form": "Stable",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 0.8948263579686366,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.439189,
+    "control_finish": 0.876923,
+    "control_denial": 0.558824,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 394.7,
+      "yards_per_play": 6,
+      "points_per_drive": 2.55,
+      "rush_yards_per_game": 139.3,
+      "pass_yards_per_game": 255.3,
+      "turnover_margin": 13
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 63.300314,
+    "adv_schedule_strength": 25.383647,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 0.5974717506051572,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.441176,
+    "control_finish": 0.883333,
+    "control_denial": 0.560811,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 412.4,
+      "yards_per_play": 6.19,
+      "points_per_drive": 2.66,
+      "rush_yards_per_game": 137.3,
+      "pass_yards_per_game": 275.1,
+      "turnover_margin": 10
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401869546/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401869546.json"
+}

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "App State",
   "full_name": "App State Mountaineers",
   "season": 2026,
   "conference": "Sun Belt",
   "classification": "fbs",
   "tier": "g5",
-  "record": "7-4",
-  "points_for": 274,
-  "points_against": 252,
-  "average_score_margin": 2,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 12.210411,
-    "adv_schedule_strength": 15.55132,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": -0.3458245091287976,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.38806,
-    "control_finish": 0.826923,
-    "control_denial": 0.5625,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 376.5,
-      "yards_per_play": 5.66,
-      "points_per_drive": 2.01,
-      "rush_yards_per_game": 128.9,
-      "pass_yards_per_game": 247.6,
-      "turnover_margin": -2
-    }
-  },
+  "record": "7-5",
+  "points_for": 287,
+  "points_against": 272,
+  "average_score_margin": 1.25,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/app-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/app-state.json"
 }

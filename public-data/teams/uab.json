@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "UAB",
   "full_name": "UAB Blazers",
   "season": 2026,
   "conference": "American Athletic",
   "classification": "fbs",
   "tier": "g5",
-  "record": "6-5",
-  "points_for": 249,
-  "points_against": 243,
-  "average_score_margin": 0.5455,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 26.464538,
-    "adv_schedule_strength": 23.669084,
-    "games_before_target": 11,
-    "recent_form": "Improving",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": -0.24343957243214498,
-    "talent_yield_label": "Near Expectation",
-    "control_creation": 0.372093,
-    "control_finish": 0.854167,
-    "control_denial": 0.474074,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 326.8,
-      "yards_per_play": 4.86,
-      "points_per_drive": 1.78,
-      "rush_yards_per_game": 167.8,
-      "pass_yards_per_game": 159,
-      "turnover_margin": -5
-    }
-  },
+  "record": "6-6",
+  "points_for": 257,
+  "points_against": 266,
+  "average_score_margin": -0.75,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/uab/",
   "data_url": "https://cfpadvantage.com/public-data/teams/uab.json"
 }

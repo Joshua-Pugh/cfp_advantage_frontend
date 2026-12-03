@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Sam Houston",
   "full_name": "Sam Houston Bearkats",
   "season": 2026,
   "conference": "Conference USA",
   "classification": "fbs",
   "tier": "g5",
-  "record": "1-10",
-  "points_for": 193,
-  "points_against": 305,
-  "average_score_margin": -10.1818,
-  "current_pregame_profile": {
-    "pregame_adv_rating": -7.301882,
-    "adv_schedule_strength": 23.789027,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": -0.9438228490489515,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.226277,
-    "control_finish": 0.870968,
-    "control_denial": 0.635593,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 304.5,
-      "yards_per_play": 4.88,
-      "points_per_drive": 1.31,
-      "rush_yards_per_game": 80.7,
-      "pass_yards_per_game": 223.8,
-      "turnover_margin": 2
-    }
-  },
+  "record": "1-11",
+  "points_for": 209,
+  "points_against": 333,
+  "average_score_margin": -10.3333,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/sam-houston/",
   "data_url": "https://cfpadvantage.com/public-data/teams/sam-houston.json"
 }

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Cincinnati",
   "full_name": "Cincinnati Bearcats",
   "season": 2026,
   "conference": "Big 12",
   "classification": "fbs",
   "tier": "power",
-  "record": "6-5",
-  "points_for": 345,
-  "points_against": 334,
-  "average_score_margin": 1,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 60.310822,
-    "adv_schedule_strength": 55.606276,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": 0.5543918738658574,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.438462,
-    "control_finish": 0.877193,
-    "control_denial": 0.548387,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 441.5,
-      "yards_per_play": 6.57,
-      "points_per_drive": 2.6,
-      "rush_yards_per_game": 226.8,
-      "pass_yards_per_game": 214.6,
-      "turnover_margin": 7
-    }
-  },
+  "record": "6-6",
+  "points_for": 355,
+  "points_against": 376,
+  "average_score_margin": -1.75,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/cincinnati/",
   "data_url": "https://cfpadvantage.com/public-data/teams/cincinnati.json"
 }

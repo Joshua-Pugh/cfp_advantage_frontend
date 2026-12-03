@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "New Mexico State",
   "full_name": "New Mexico State Aggies",
   "season": 2026,
   "conference": "Conference USA",
   "classification": "fbs",
   "tier": "g5",
-  "record": "3-8",
-  "points_for": 237,
-  "points_against": 301,
-  "average_score_margin": -5.8182,
-  "current_pregame_profile": {
-    "pregame_adv_rating": -3.14759,
-    "adv_schedule_strength": 16.591047,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": 0.016060874207578957,
-    "talent_yield_label": "Near Expectation",
-    "control_creation": 0.328244,
-    "control_finish": 0.767442,
-    "control_denial": 0.622047,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 350.8,
-      "yards_per_play": 5.56,
-      "points_per_drive": 1.5,
-      "rush_yards_per_game": 151.9,
-      "pass_yards_per_game": 198.9,
-      "turnover_margin": -9
-    }
-  },
+  "record": "3-9",
+  "points_for": 272,
+  "points_against": 350,
+  "average_score_margin": -6.5,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/new-mexico-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/new-mexico-state.json"
 }

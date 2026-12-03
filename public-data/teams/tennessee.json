@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Tennessee",
   "full_name": "Tennessee Volunteers",
   "season": 2026,
   "conference": "SEC",
   "classification": "fbs",
   "tier": "power",
-  "record": "9-2",
-  "points_for": 341,
-  "points_against": 156,
-  "average_score_margin": 16.8182,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 111.470884,
-    "adv_schedule_strength": 62.152702,
-    "games_before_target": 11,
-    "recent_form": "Improving",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": 0.4072146802949803,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.416058,
-    "control_finish": 0.877193,
-    "control_denial": 0.653226,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 378.5,
-      "yards_per_play": 5.51,
-      "points_per_drive": 2.28,
-      "rush_yards_per_game": 213,
-      "pass_yards_per_game": 165.5,
-      "turnover_margin": 8
-    }
-  },
+  "record": "10-2",
+  "points_for": 367,
+  "points_against": 168,
+  "average_score_margin": 16.5833,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/tennessee/",
   "data_url": "https://cfpadvantage.com/public-data/teams/tennessee.json"
 }

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "San José State",
   "full_name": "San José State Spartans",
   "season": 2026,
   "conference": "Mountain West",
   "classification": "fbs",
   "tier": "g5",
-  "record": "5-7",
-  "points_for": 234,
-  "points_against": 268,
-  "average_score_margin": -2.8333,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 15.704366,
-    "adv_schedule_strength": 22.256449,
-    "games_before_target": 12,
-    "recent_form": "Stable, Below Baseline",
-    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
-    "talent_yield": -0.2607060815565174,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.28169,
-    "control_finish": 0.9,
-    "control_denial": 0.603306,
-    "comparison_stats": {
-      "games_available": 12,
-      "yards_per_game": 331.8,
-      "yards_per_play": 5.3,
-      "points_per_drive": 1.57,
-      "rush_yards_per_game": 108.3,
-      "pass_yards_per_game": 223.4,
-      "turnover_margin": 6
-    }
-  },
+  "record": "5-8",
+  "points_for": 265,
+  "points_against": 306,
+  "average_score_margin": -3.1538,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/san-jose-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/san-jose-state.json"
 }

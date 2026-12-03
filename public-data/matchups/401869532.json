@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-12-03T22:25:24.431Z",
+  "game_id": "401869532",
+  "season": 2026,
+  "week": 14,
+  "date": "2026-12-06",
+  "kickoff_at": "2026-12-06T01:00:00.000Z",
+  "game_type": "Non-Conference",
+  "away_team": "North Texas",
+  "away_full_name": "North Texas Mean Green",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "UTSA",
+  "home_full_name": "UTSA Roadrunners",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "UTSA Roadrunners",
+  "projected_margin": 2.38,
+  "projection_closeness": 0.8864,
+  "context_label": "Framework Conflict",
+  "context_note": "The baseline favors UTSA, but the opponent owns the stronger control-and-finish profile.",
+  "matchup_conviction": {
+    "label": "Context Pushback",
+    "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
+    "historical_model_win_rate": 0.525,
+    "framework_support": {
+      "strength": "Framework Conflicts",
+      "support_components": 0,
+      "conflict_components": 5
+    }
+  },
+  "key_advantages": {
+    "UTSA": [
+      "Stronger schedule context"
+    ],
+    "North Texas": [
+      "Stronger Control Creation",
+      "More consistent Control Rate",
+      "More efficient Control Finish",
+      "Stronger Control Denial",
+      "Higher Control Drive Shutout Rate",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 46.695636,
+    "adv_schedule_strength": 25.289386,
+    "games_before_target": 12,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
+    "talent_yield": 0.1996628278746052,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.510204,
+    "control_finish": 0.92,
+    "control_denial": 0.605442,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 495,
+      "yards_per_play": 6.88,
+      "points_per_drive": 2.91,
+      "rush_yards_per_game": 195.9,
+      "pass_yards_per_game": 299.1,
+      "turnover_margin": 5
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 47.403419,
+    "adv_schedule_strength": 36.028419,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 0.25480854411763654,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.394558,
+    "control_finish": 0.896552,
+    "control_denial": 0.489796,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 407.1,
+      "yards_per_play": 6.02,
+      "points_per_drive": 2.39,
+      "rush_yards_per_game": 185.8,
+      "pass_yards_per_game": 221.2,
+      "turnover_margin": 4
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401869532/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401869532.json"
+}

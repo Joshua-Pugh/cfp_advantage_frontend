@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Oklahoma",
   "full_name": "Oklahoma Sooners",
   "season": 2026,
   "conference": "SEC",
   "classification": "fbs",
   "tier": "power",
-  "record": "7-4",
-  "points_for": 251,
-  "points_against": 197,
-  "average_score_margin": 4.9091,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 80.395192,
-    "adv_schedule_strength": 68.031556,
-    "games_before_target": 11,
-    "recent_form": "Improving",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": -0.18376052805071907,
-    "talent_yield_label": "Near Expectation",
-    "control_creation": 0.352,
-    "control_finish": 0.818182,
-    "control_denial": 0.625,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 342.4,
-      "yards_per_play": 5.14,
-      "points_per_drive": 1.7,
-      "rush_yards_per_game": 121.6,
-      "pass_yards_per_game": 220.7,
-      "turnover_margin": -3
-    }
-  },
+  "record": "8-4",
+  "points_for": 285,
+  "points_against": 228,
+  "average_score_margin": 4.75,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/oklahoma/",
   "data_url": "https://cfpadvantage.com/public-data/teams/oklahoma.json"
 }

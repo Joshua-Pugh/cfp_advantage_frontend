@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Texas A&M",
   "full_name": "Texas A&M Aggies",
   "season": 2026,
   "conference": "SEC",
   "classification": "fbs",
   "tier": "power",
-  "record": "4-7",
-  "points_for": 249,
-  "points_against": 218,
-  "average_score_margin": 2.8182,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 57.180982,
-    "adv_schedule_strength": 61.771891,
-    "games_before_target": 11,
-    "recent_form": "Declining",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": -1.3256960393557584,
-    "talent_yield_label": "Well Below Expectation",
-    "control_creation": 0.3125,
-    "control_finish": 0.875,
-    "control_denial": 0.587786,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 327,
-      "yards_per_play": 4.95,
-      "points_per_drive": 1.78,
-      "rush_yards_per_game": 144.6,
-      "pass_yards_per_game": 182.4,
-      "turnover_margin": 0
-    }
-  },
+  "record": "4-8",
+  "points_for": 255,
+  "points_against": 234,
+  "average_score_margin": 1.75,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/texas-a-and-m/",
   "data_url": "https://cfpadvantage.com/public-data/teams/texas-a-and-m.json"
 }

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Missouri State",
   "full_name": "Missouri State Bears",
   "season": 2026,
   "conference": "Conference USA",
   "classification": "fbs",
   "tier": "g5",
-  "record": "4-7",
-  "points_for": 262,
-  "points_against": 316,
-  "average_score_margin": -4.9091,
-  "current_pregame_profile": {
-    "pregame_adv_rating": -6.315692,
-    "adv_schedule_strength": 19.195672,
-    "games_before_target": 11,
-    "recent_form": "Cooling, Still Above Baseline",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": -0.7294733508215168,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.366667,
-    "control_finish": 0.863636,
-    "control_denial": 0.475806,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 349.1,
-      "yards_per_play": 5.46,
-      "points_per_drive": 1.87,
-      "rush_yards_per_game": 127.1,
-      "pass_yards_per_game": 222,
-      "turnover_margin": 2
-    }
-  },
+  "record": "4-8",
+  "points_for": 291,
+  "points_against": 368,
+  "average_score_margin": -6.4167,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/missouri-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/missouri-state.json"
 }

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "UConn",
   "full_name": "UConn Huskies",
   "season": 2026,
   "conference": "FBS Independents",
   "classification": "fbs",
   "tier": "g5",
-  "record": "6-5",
-  "points_for": 371,
-  "points_against": 283,
-  "average_score_margin": 8,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 35.388445,
-    "adv_schedule_strength": 24.206627,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": -0.2514157364123034,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.44186,
-    "control_finish": 0.912281,
-    "control_denial": 0.632479,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 443.1,
-      "yards_per_play": 6.79,
-      "points_per_drive": 2.67,
-      "rush_yards_per_game": 194.6,
-      "pass_yards_per_game": 248.5,
-      "turnover_margin": -2
-    }
-  },
+  "record": "7-5",
+  "points_for": 388,
+  "points_against": 293,
+  "average_score_margin": 7.9167,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/uconn/",
   "data_url": "https://cfpadvantage.com/public-data/teams/uconn.json"
 }

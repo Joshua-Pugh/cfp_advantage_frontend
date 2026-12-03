@@ -1,0 +1,2891 @@
+{
+  "schema_version": "cfp-outlook-public-v3",
+  "season": 2026,
+  "through_week": 13,
+  "status": "post_regular_season_projected_playoff",
+  "committee_snapshot": {
+    "season": 2026,
+    "through_week": 13,
+    "released_at": "2026-12-01",
+    "source": "https://collegefootballplayoff.com/rankings",
+    "status": "official_committee_snapshot",
+    "source_provider": "CFBD archived Playoff Committee Rankings",
+    "source_week": 14,
+    "fetched_at_utc": "2026-12-03T22:08:34.373754+00:00",
+    "source_sha256": "ee59dded5331f77774c9c80e0b64a18a83d35d160ac094ee97e50e81a885cef2",
+    "rankings": [
+      {
+        "rank": 1,
+        "team": "Georgia"
+      },
+      {
+        "rank": 2,
+        "team": "Utah"
+      },
+      {
+        "rank": 3,
+        "team": "Texas"
+      },
+      {
+        "rank": 4,
+        "team": "Notre Dame"
+      },
+      {
+        "rank": 5,
+        "team": "Tennessee"
+      },
+      {
+        "rank": 6,
+        "team": "Miami"
+      },
+      {
+        "rank": 7,
+        "team": "Wake Forest"
+      },
+      {
+        "rank": 8,
+        "team": "BYU"
+      },
+      {
+        "rank": 9,
+        "team": "Texas Tech"
+      },
+      {
+        "rank": 10,
+        "team": "Iowa"
+      },
+      {
+        "rank": 11,
+        "team": "Indiana"
+      },
+      {
+        "rank": 12,
+        "team": "USC"
+      },
+      {
+        "rank": 13,
+        "team": "Alabama"
+      },
+      {
+        "rank": 14,
+        "team": "UCLA"
+      },
+      {
+        "rank": 15,
+        "team": "Oklahoma"
+      },
+      {
+        "rank": 16,
+        "team": "Arizona"
+      },
+      {
+        "rank": 17,
+        "team": "Oregon"
+      },
+      {
+        "rank": 18,
+        "team": "Houston"
+      },
+      {
+        "rank": 19,
+        "team": "Florida"
+      },
+      {
+        "rank": 20,
+        "team": "Ohio State"
+      },
+      {
+        "rank": 21,
+        "team": "Ole Miss"
+      },
+      {
+        "rank": 22,
+        "team": "Washington"
+      },
+      {
+        "rank": 23,
+        "team": "Auburn"
+      },
+      {
+        "rank": 24,
+        "team": "Kentucky"
+      },
+      {
+        "rank": 25,
+        "team": "Wisconsin"
+      }
+    ]
+  },
+  "provisional_bracket": [
+    {
+      "round": "first_round",
+      "higher_seed": 5,
+      "higher_seed_team": "Tennessee",
+      "lower_seed": 12,
+      "lower_seed_team": "USC"
+    },
+    {
+      "round": "first_round",
+      "higher_seed": 6,
+      "higher_seed_team": "Miami",
+      "lower_seed": 11,
+      "lower_seed_team": "Indiana"
+    },
+    {
+      "round": "first_round",
+      "higher_seed": 7,
+      "higher_seed_team": "Wake Forest",
+      "lower_seed": 10,
+      "lower_seed_team": "Iowa"
+    },
+    {
+      "round": "first_round",
+      "higher_seed": 8,
+      "higher_seed_team": "BYU",
+      "lower_seed": 9,
+      "lower_seed_team": "Texas Tech"
+    },
+    {
+      "round": "quarterfinal_bye",
+      "seed": 1,
+      "team": "Georgia"
+    },
+    {
+      "round": "quarterfinal_bye",
+      "seed": 2,
+      "team": "Utah"
+    },
+    {
+      "round": "quarterfinal_bye",
+      "seed": 3,
+      "team": "Texas"
+    },
+    {
+      "round": "quarterfinal_bye",
+      "seed": 4,
+      "team": "Notre Dame"
+    }
+  ],
+  "remaining_games": [
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "401869535",
+      "date": "2026-12-04",
+      "away_team": "Jacksonville State",
+      "home_team": "Liberty",
+      "adv_fair_margin_home": 18.0678,
+      "home_win_probability": 0.844474,
+      "away_win_probability": 0.155526,
+      "confidence_bucket": "14-21",
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "401858318",
+      "date": "2026-12-05",
+      "away_team": "Wake Forest",
+      "home_team": "Miami",
+      "adv_fair_margin_home": 3.036,
+      "home_win_probability": 0.59487,
+      "away_win_probability": 0.40513,
+      "confidence_bucket": "3-7",
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "401869533",
+      "date": "2026-12-05",
+      "away_team": "Texas Tech",
+      "home_team": "Utah",
+      "adv_fair_margin_home": 9.8485,
+      "home_win_probability": 0.726478,
+      "away_win_probability": 0.273522,
+      "confidence_bucket": "7-14",
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "401869536",
+      "date": "2026-12-05",
+      "away_team": "Toledo",
+      "home_team": "Buffalo",
+      "adv_fair_margin_home": -4.627,
+      "home_win_probability": 0.429828,
+      "away_win_probability": 0.570172,
+      "confidence_bucket": "3-7",
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "401869542",
+      "date": "2026-12-05",
+      "away_team": "San Diego State",
+      "home_team": "Boise State",
+      "adv_fair_margin_home": 22.2909,
+      "home_win_probability": 0.886885,
+      "away_win_probability": 0.113115,
+      "confidence_bucket": "21+",
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "401869545",
+      "date": "2026-12-05",
+      "away_team": "Texas",
+      "home_team": "Georgia",
+      "adv_fair_margin_home": 15.7093,
+      "home_win_probability": 0.815584,
+      "away_win_probability": 0.184416,
+      "confidence_bucket": "14-21",
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "401869546",
+      "date": "2026-12-05",
+      "away_team": "Louisiana Tech",
+      "home_team": "Georgia Southern",
+      "adv_fair_margin_home": 6.632,
+      "home_win_probability": 0.667519,
+      "away_win_probability": 0.332481,
+      "confidence_bucket": "3-7",
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "401874049",
+      "date": "2026-12-05",
+      "away_team": "North Dakota State",
+      "home_team": "New Mexico",
+      "adv_fair_margin_home": 11.368,
+      "home_win_probability": 0.751945,
+      "away_win_probability": 0.248055,
+      "confidence_bucket": "7-14",
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "401869532",
+      "date": "2026-12-06",
+      "away_team": "North Texas",
+      "home_team": "UTSA",
+      "adv_fair_margin_home": 2.3848,
+      "home_win_probability": 0.581146,
+      "away_win_probability": 0.418854,
+      "confidence_bucket": "0-3",
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "game_id": "401869534",
+      "date": "2026-12-06",
+      "away_team": "UCLA",
+      "home_team": "Indiana",
+      "adv_fair_margin_home": 7.41,
+      "home_win_probability": 0.682367,
+      "away_win_probability": 0.317633,
+      "confidence_bucket": "7-14",
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+    }
+  ],
+  "team_paths": [
+    {
+      "team": "Utah",
+      "current_record": "12-0",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 12.726,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 1.0,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Texas Tech",
+      "next_game_win_probability": 0.726478,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 1.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Liberty",
+      "current_record": "11-1",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 11.844,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 1.0,
+      "next_game_date": "2026-12-04",
+      "next_opponent": "Jacksonville State",
+      "next_game_win_probability": 0.844474,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 1.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Georgia",
+      "current_record": "11-1",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 11.816,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 1.0,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Texas",
+      "next_game_win_probability": 0.815584,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 1.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Miami",
+      "current_record": "11-1",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 11.595,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 1.0,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Wake Forest",
+      "next_game_win_probability": 0.59487,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 1.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Wake Forest",
+      "current_record": "11-1",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 11.405,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 1.0,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Miami",
+      "next_game_win_probability": 0.40513,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 1.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Texas Tech",
+      "current_record": "11-1",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 11.274,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 1.0,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Utah",
+      "next_game_win_probability": 0.273522,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 1.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Boise State",
+      "current_record": "10-2",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 10.887,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 0.886885,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "San Diego State",
+      "next_game_win_probability": 0.886885,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 1.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "New Mexico",
+      "current_record": "10-2",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 10.752,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 0.751945,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "North Dakota State",
+      "next_game_win_probability": 0.751945,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 1.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Indiana",
+      "current_record": "10-2",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 10.682,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 0.682367,
+      "next_game_date": "2026-12-06",
+      "next_opponent": "UCLA",
+      "next_game_win_probability": 0.682367,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 1.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "UTSA",
+      "current_record": "10-2",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 10.581,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 0.581146,
+      "next_game_date": "2026-12-06",
+      "next_opponent": "North Texas",
+      "next_game_win_probability": 0.581146,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 1.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Toledo",
+      "current_record": "10-2",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 10.57,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 0.570172,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Buffalo",
+      "next_game_win_probability": 0.570172,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 1.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "UCLA",
+      "current_record": "10-2",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 10.318,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 0.317633,
+      "next_game_date": "2026-12-06",
+      "next_opponent": "Indiana",
+      "next_game_win_probability": 0.317633,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 1.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "North Dakota State",
+      "current_record": "10-2",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 10.248,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 0.248055,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "New Mexico",
+      "next_game_win_probability": 0.248055,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 1.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Texas",
+      "current_record": "10-2",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 10.184,
+      "probability_10_plus_wins": 1.0,
+      "probability_two_or_fewer_losses": 0.184416,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Georgia",
+      "next_game_win_probability": 0.184416,
+      "two_loss_path_if_next_win": 1.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 1.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 1.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Buffalo",
+      "current_record": "9-3",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 9.43,
+      "probability_10_plus_wins": 0.429828,
+      "probability_two_or_fewer_losses": 0.0,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Toledo",
+      "next_game_win_probability": 0.429828,
+      "two_loss_path_if_next_win": 0.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 0.0,
+      "ten_win_path_next_game_swing": 1.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Louisiana Tech",
+      "current_record": "9-3",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 9.332,
+      "probability_10_plus_wins": 0.332481,
+      "probability_two_or_fewer_losses": 0.0,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Georgia Southern",
+      "next_game_win_probability": 0.332481,
+      "two_loss_path_if_next_win": 0.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 0.0,
+      "ten_win_path_next_game_swing": 1.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Jacksonville State",
+      "current_record": "9-3",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 9.156,
+      "probability_10_plus_wins": 0.155526,
+      "probability_two_or_fewer_losses": 0.0,
+      "next_game_date": "2026-12-04",
+      "next_opponent": "Liberty",
+      "next_game_win_probability": 0.155526,
+      "two_loss_path_if_next_win": 0.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 1.0,
+      "ten_win_path_if_next_loss": 0.0,
+      "ten_win_path_next_game_swing": 1.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "Georgia Southern",
+      "current_record": "8-4",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 8.668,
+      "probability_10_plus_wins": 0.0,
+      "probability_two_or_fewer_losses": 0.0,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Louisiana Tech",
+      "next_game_win_probability": 0.667519,
+      "two_loss_path_if_next_win": 0.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 0.0,
+      "ten_win_path_if_next_loss": 0.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "North Texas",
+      "current_record": "8-4",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 8.419,
+      "probability_10_plus_wins": 0.0,
+      "probability_two_or_fewer_losses": 0.0,
+      "next_game_date": "2026-12-06",
+      "next_opponent": "UTSA",
+      "next_game_win_probability": 0.418854,
+      "two_loss_path_if_next_win": 0.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 0.0,
+      "ten_win_path_if_next_loss": 0.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    },
+    {
+      "team": "San Diego State",
+      "current_record": "6-6",
+      "remaining_games_modeled": 1,
+      "expected_final_wins": 6.113,
+      "probability_10_plus_wins": 0.0,
+      "probability_two_or_fewer_losses": 0.0,
+      "next_game_date": "2026-12-05",
+      "next_opponent": "Boise State",
+      "next_game_win_probability": 0.113115,
+      "two_loss_path_if_next_win": 0.0,
+      "two_loss_path_if_next_loss": 0.0,
+      "two_loss_path_next_game_swing": 0.0,
+      "ten_win_path_if_next_win": 0.0,
+      "ten_win_path_if_next_loss": 0.0,
+      "ten_win_path_next_game_swing": 0.0,
+      "probability_label": "remaining_record_threshold_not_CFP_selection_probability"
+    }
+  ],
+  "interpretation": {
+    "power_order": "ADV SRS is a neutral-strength signal and does not award head-to-head or resume credit.",
+    "resume_order": "The committee snapshot is the current external selection-order baseline.",
+    "path_probabilities": "The probabilities describe remaining record thresholds, not CFP selection odds.",
+    "selection_odds_status": "withheld_until_committee_proxy_and_auto_bid_logic_are_chronologically_validated"
+  },
+  "generated_at": "2026-12-03T22:17:08.975735+00:00",
+  "entering_week": 14,
+  "ap_snapshot": {
+    "season": 2026,
+    "through_week": 13,
+    "released_at": "2026-11-29",
+    "source": "https://apnews.com/hub/ap-top-25-college-football-poll",
+    "status": "official_ap_snapshot",
+    "source_provider": "CFBD archived AP Top 25",
+    "source_week": 14,
+    "fetched_at_utc": "2026-12-03T22:08:34.373754+00:00",
+    "source_sha256": "ee59dded5331f77774c9c80e0b64a18a83d35d160ac094ee97e50e81a885cef2",
+    "rankings": [
+      {
+        "rank": 1,
+        "team": "Georgia"
+      },
+      {
+        "rank": 2,
+        "team": "Utah"
+      },
+      {
+        "rank": 3,
+        "team": "Notre Dame"
+      },
+      {
+        "rank": 4,
+        "team": "Miami"
+      },
+      {
+        "rank": 5,
+        "team": "Texas"
+      },
+      {
+        "rank": 6,
+        "team": "Tennessee"
+      },
+      {
+        "rank": 7,
+        "team": "Wake Forest"
+      },
+      {
+        "rank": 8,
+        "team": "Texas Tech"
+      },
+      {
+        "rank": 9,
+        "team": "BYU"
+      },
+      {
+        "rank": 10,
+        "team": "Indiana"
+      },
+      {
+        "rank": 11,
+        "team": "Iowa"
+      },
+      {
+        "rank": 12,
+        "team": "USC"
+      },
+      {
+        "rank": 13,
+        "team": "Alabama"
+      },
+      {
+        "rank": 14,
+        "team": "Arizona"
+      },
+      {
+        "rank": 15,
+        "team": "UCLA"
+      },
+      {
+        "rank": 16,
+        "team": "Houston"
+      },
+      {
+        "rank": 17,
+        "team": "Oklahoma"
+      },
+      {
+        "rank": 18,
+        "team": "Florida"
+      },
+      {
+        "rank": 19,
+        "team": "Washington"
+      },
+      {
+        "rank": 20,
+        "team": "Ohio State"
+      },
+      {
+        "rank": 21,
+        "team": "Oregon"
+      },
+      {
+        "rank": 22,
+        "team": "Liberty"
+      },
+      {
+        "rank": 23,
+        "team": "Boise State"
+      },
+      {
+        "rank": 24,
+        "team": "Ole Miss"
+      },
+      {
+        "rank": 25,
+        "team": "Auburn"
+      }
+    ]
+  },
+  "adv_power_board": [
+    {
+      "rank": 1,
+      "team": "Georgia",
+      "neutral_rating": 26.56558834007426,
+      "adv_srs": 125.9947947376853
+    },
+    {
+      "rank": 2,
+      "team": "Notre Dame",
+      "neutral_rating": 21.727210243618533,
+      "adv_srs": 118.13138693570949
+    },
+    {
+      "rank": 3,
+      "team": "Texas",
+      "neutral_rating": 19.317393950207272,
+      "adv_srs": 116.3986069622116
+    },
+    {
+      "rank": 4,
+      "team": "LSU",
+      "neutral_rating": 18.699292045823125,
+      "adv_srs": 108.60520371606614
+    },
+    {
+      "rank": 5,
+      "team": "Tennessee",
+      "neutral_rating": 18.656637868418603,
+      "adv_srs": 112.70908321582556
+    },
+    {
+      "rank": 6,
+      "team": "Ohio State",
+      "neutral_rating": 18.29742247359042,
+      "adv_srs": 102.90472777893626
+    },
+    {
+      "rank": 7,
+      "team": "Utah",
+      "neutral_rating": 17.297209832085226,
+      "adv_srs": 106.16749335529992
+    },
+    {
+      "rank": 8,
+      "team": "Alabama",
+      "neutral_rating": 16.954711294332785,
+      "adv_srs": 101.4291678613377
+    },
+    {
+      "rank": 9,
+      "team": "Wake Forest",
+      "neutral_rating": 15.743097327777566,
+      "adv_srs": 93.90886715165207
+    },
+    {
+      "rank": 10,
+      "team": "Miami",
+      "neutral_rating": 15.524594503891336,
+      "adv_srs": 95.22016773647016
+    },
+    {
+      "rank": 11,
+      "team": "Indiana",
+      "neutral_rating": 14.792785090059002,
+      "adv_srs": 94.2302763462068
+    },
+    {
+      "rank": 12,
+      "team": "Iowa",
+      "neutral_rating": 14.610369996379704,
+      "adv_srs": 94.2243517074511
+    },
+    {
+      "rank": 13,
+      "team": "Ole Miss",
+      "neutral_rating": 14.476002447476944,
+      "adv_srs": 91.80339289799504
+    },
+    {
+      "rank": 14,
+      "team": "Texas Tech",
+      "neutral_rating": 14.051629067252708,
+      "adv_srs": 97.53841487990287
+    },
+    {
+      "rank": 15,
+      "team": "Louisville",
+      "neutral_rating": 13.767316954453072,
+      "adv_srs": 92.00491390725728
+    },
+    {
+      "rank": 16,
+      "team": "Houston",
+      "neutral_rating": 13.536445447281377,
+      "adv_srs": 87.43424269168723
+    },
+    {
+      "rank": 17,
+      "team": "BYU",
+      "neutral_rating": 13.25460530325238,
+      "adv_srs": 92.46471760220216
+    },
+    {
+      "rank": 18,
+      "team": "USC",
+      "neutral_rating": 12.61507539263814,
+      "adv_srs": 83.05532882045942
+    },
+    {
+      "rank": 19,
+      "team": "Boise State",
+      "neutral_rating": 11.813573996089062,
+      "adv_srs": 89.92182417769214
+    },
+    {
+      "rank": 20,
+      "team": "Oklahoma",
+      "neutral_rating": 11.79085276802614,
+      "adv_srs": 82.9121757645925
+    },
+    {
+      "rank": 21,
+      "team": "UCLA",
+      "neutral_rating": 11.679749041013483,
+      "adv_srs": 90.4811819634471
+    },
+    {
+      "rank": 22,
+      "team": "Florida",
+      "neutral_rating": 11.54198080953318,
+      "adv_srs": 76.80122266557325
+    },
+    {
+      "rank": 23,
+      "team": "Oklahoma State",
+      "neutral_rating": 11.119841011647914,
+      "adv_srs": 77.20187370692726
+    },
+    {
+      "rank": 24,
+      "team": "Arizona",
+      "neutral_rating": 10.452548175403972,
+      "adv_srs": 84.91111602652458
+    },
+    {
+      "rank": 25,
+      "team": "Wisconsin",
+      "neutral_rating": 10.435451045448634,
+      "adv_srs": 80.70428710266775
+    },
+    {
+      "rank": 26,
+      "team": "Oregon",
+      "neutral_rating": 10.275269245158771,
+      "adv_srs": 80.39121471098386
+    },
+    {
+      "rank": 27,
+      "team": "Northwestern",
+      "neutral_rating": 10.080342299129205,
+      "adv_srs": 77.8208250787452
+    },
+    {
+      "rank": 28,
+      "team": "Kentucky",
+      "neutral_rating": 9.94624855485505,
+      "adv_srs": 76.61286660265017
+    },
+    {
+      "rank": 29,
+      "team": "Nebraska",
+      "neutral_rating": 9.412279962896356,
+      "adv_srs": 80.18236575806878
+    },
+    {
+      "rank": 30,
+      "team": "Auburn",
+      "neutral_rating": 8.953319175440189,
+      "adv_srs": 72.61749440880317
+    },
+    {
+      "rank": 31,
+      "team": "Liberty",
+      "neutral_rating": 8.22535510823144,
+      "adv_srs": 73.81058895873926
+    },
+    {
+      "rank": 32,
+      "team": "Washington",
+      "neutral_rating": 7.782006651608572,
+      "adv_srs": 73.72343620241006
+    },
+    {
+      "rank": 33,
+      "team": "Penn State",
+      "neutral_rating": 7.609844003830027,
+      "adv_srs": 70.83669151952171
+    },
+    {
+      "rank": 34,
+      "team": "South Carolina",
+      "neutral_rating": 7.546459986705827,
+      "adv_srs": 61.32694939046111
+    },
+    {
+      "rank": 35,
+      "team": "Missouri",
+      "neutral_rating": 7.313500252582905,
+      "adv_srs": 67.99162130842491
+    },
+    {
+      "rank": 36,
+      "team": "Baylor",
+      "neutral_rating": 7.219509662357524,
+      "adv_srs": 73.15149635068327
+    },
+    {
+      "rank": 37,
+      "team": "Oregon State",
+      "neutral_rating": 6.860008158267476,
+      "adv_srs": 72.19386656997821
+    },
+    {
+      "rank": 38,
+      "team": "North Carolina",
+      "neutral_rating": 6.85108900148812,
+      "adv_srs": 65.77429166443427
+    },
+    {
+      "rank": 39,
+      "team": "Texas State",
+      "neutral_rating": 6.7726534673141465,
+      "adv_srs": 67.50732020424212
+    },
+    {
+      "rank": 40,
+      "team": "SMU",
+      "neutral_rating": 6.468902898138616,
+      "adv_srs": 67.4015172385142
+    },
+    {
+      "rank": 41,
+      "team": "Kansas",
+      "neutral_rating": 6.231769955684911,
+      "adv_srs": 62.25047860297259
+    },
+    {
+      "rank": 42,
+      "team": "Texas A&M",
+      "neutral_rating": 5.792198011169397,
+      "adv_srs": 61.15993882162894
+    },
+    {
+      "rank": 43,
+      "team": "Duke",
+      "neutral_rating": 5.192380288345362,
+      "adv_srs": 67.88498293375781
+    },
+    {
+      "rank": 44,
+      "team": "New Mexico",
+      "neutral_rating": 4.980912526639081,
+      "adv_srs": 63.37729949131028
+    },
+    {
+      "rank": 45,
+      "team": "Arizona State",
+      "neutral_rating": 4.402460061020161,
+      "adv_srs": 58.74191824383553
+    },
+    {
+      "rank": 46,
+      "team": "Iowa State",
+      "neutral_rating": 4.3692456846941,
+      "adv_srs": 59.1156884092248
+    },
+    {
+      "rank": 47,
+      "team": "Cincinnati",
+      "neutral_rating": 4.208499239091239,
+      "adv_srs": 59.62687154850013
+    },
+    {
+      "rank": 48,
+      "team": "Georgia Southern",
+      "neutral_rating": 4.0157530782070445,
+      "adv_srs": 63.3003139389399
+    },
+    {
+      "rank": 49,
+      "team": "Clemson",
+      "neutral_rating": 3.833677217508974,
+      "adv_srs": 60.333573060466826
+    },
+    {
+      "rank": 50,
+      "team": "Illinois",
+      "neutral_rating": 3.553964401202826,
+      "adv_srs": 56.49209983446164
+    },
+    {
+      "rank": 51,
+      "team": "James Madison",
+      "neutral_rating": 3.512309545852468,
+      "adv_srs": 60.01987270092661
+    },
+    {
+      "rank": 52,
+      "team": "Memphis",
+      "neutral_rating": 2.8601790051875007,
+      "adv_srs": 56.67424258944734
+    },
+    {
+      "rank": 53,
+      "team": "UCF",
+      "neutral_rating": 2.703840800495943,
+      "adv_srs": 48.98497123242648
+    },
+    {
+      "rank": 54,
+      "team": "TCU",
+      "neutral_rating": 2.547718616301573,
+      "adv_srs": 54.7436924064705
+    },
+    {
+      "rank": 55,
+      "team": "Mississippi State",
+      "neutral_rating": 2.5267815796375963,
+      "adv_srs": 50.21299799887609
+    },
+    {
+      "rank": 56,
+      "team": "Virginia",
+      "neutral_rating": 2.4418146250874884,
+      "adv_srs": 54.87648097102692
+    },
+    {
+      "rank": 57,
+      "team": "Arkansas",
+      "neutral_rating": 2.43201556266581,
+      "adv_srs": 46.27218011401107
+    },
+    {
+      "rank": 58,
+      "team": "Louisiana",
+      "neutral_rating": 1.978573676871175,
+      "adv_srs": 56.50229167387997
+    },
+    {
+      "rank": 59,
+      "team": "West Virginia",
+      "neutral_rating": 1.7016133581996442,
+      "adv_srs": 52.83189832516381
+    },
+    {
+      "rank": 60,
+      "team": "North Texas",
+      "neutral_rating": 1.5668957077219725,
+      "adv_srs": 46.695636055601184
+    },
+    {
+      "rank": 61,
+      "team": "NC State",
+      "neutral_rating": 1.4255371523630949,
+      "adv_srs": 50.12618293821536
+    },
+    {
+      "rank": 62,
+      "team": "Louisiana Tech",
+      "neutral_rating": 1.4218172036599237,
+      "adv_srs": 53.59264254317741
+    },
+    {
+      "rank": 63,
+      "team": "Kansas State",
+      "neutral_rating": 1.2763035583551066,
+      "adv_srs": 49.645917204683016
+    },
+    {
+      "rank": 64,
+      "team": "Air Force",
+      "neutral_rating": 1.2658025921861586,
+      "adv_srs": 46.18600452131172
+    },
+    {
+      "rank": 65,
+      "team": "North Dakota State",
+      "neutral_rating": 1.1956547011908931,
+      "adv_srs": 53.34643629743736
+    },
+    {
+      "rank": 66,
+      "team": "Maryland",
+      "neutral_rating": 1.080441088962015,
+      "adv_srs": 45.98268396323669
+    },
+    {
+      "rank": 67,
+      "team": "Vanderbilt",
+      "neutral_rating": 1.0686742204883224,
+      "adv_srs": 47.737430352698325
+    },
+    {
+      "rank": 68,
+      "team": "Florida State",
+      "neutral_rating": 0.8155521734779363,
+      "adv_srs": 46.053096639352376
+    },
+    {
+      "rank": 69,
+      "team": "Michigan State",
+      "neutral_rating": 0.6156337850606945,
+      "adv_srs": 46.569505484366296
+    },
+    {
+      "rank": 70,
+      "team": "Pittsburgh",
+      "neutral_rating": 0.424246256931859,
+      "adv_srs": 44.38393223209891
+    },
+    {
+      "rank": 71,
+      "team": "Michigan",
+      "neutral_rating": 0.3695866014635989,
+      "adv_srs": 49.91350760780339
+    },
+    {
+      "rank": 72,
+      "team": "Florida Atlantic",
+      "neutral_rating": 0.2648979132183502,
+      "adv_srs": 39.86944281483259
+    },
+    {
+      "rank": 73,
+      "team": "Tulsa",
+      "neutral_rating": 0.1816485789871329,
+      "adv_srs": 46.42174499323299
+    },
+    {
+      "rank": 74,
+      "team": "Minnesota",
+      "neutral_rating": -0.2148508828353783,
+      "adv_srs": 44.42498577100282
+    },
+    {
+      "rank": 75,
+      "team": "Western Michigan",
+      "neutral_rating": -0.3756193287025962,
+      "adv_srs": 48.591697651760704
+    },
+    {
+      "rank": 76,
+      "team": "Syracuse",
+      "neutral_rating": -0.3829075791749883,
+      "adv_srs": 44.73252223489769
+    },
+    {
+      "rank": 77,
+      "team": "UTSA",
+      "neutral_rating": -0.7039168778429801,
+      "adv_srs": 47.403418941597565
+    },
+    {
+      "rank": 78,
+      "team": "Colorado",
+      "neutral_rating": -0.8402758772741414,
+      "adv_srs": 45.55849508557876
+    },
+    {
+      "rank": 79,
+      "team": "Fresno State",
+      "neutral_rating": -1.0032132702433805,
+      "adv_srs": 46.40003592080368
+    },
+    {
+      "rank": 80,
+      "team": "Virginia Tech",
+      "neutral_rating": -1.1429894799001357,
+      "adv_srs": 35.58914253812277
+    },
+    {
+      "rank": 81,
+      "team": "Purdue",
+      "neutral_rating": -1.5532332728728804,
+      "adv_srs": 34.01154571785811
+    },
+    {
+      "rank": 82,
+      "team": "UConn",
+      "neutral_rating": -2.0877964125875543,
+      "adv_srs": 37.81076451237639
+    },
+    {
+      "rank": 83,
+      "team": "Navy",
+      "neutral_rating": -2.272547600954807,
+      "adv_srs": 34.8982631029199
+    },
+    {
+      "rank": 84,
+      "team": "Georgia Tech",
+      "neutral_rating": -3.018183208713092,
+      "adv_srs": 35.40671663119476
+    },
+    {
+      "rank": 85,
+      "team": "Stanford",
+      "neutral_rating": -3.0555320528762486,
+      "adv_srs": 40.98918055201092
+    },
+    {
+      "rank": 86,
+      "team": "Toledo",
+      "neutral_rating": -3.4042722760468287,
+      "adv_srs": 39.66727726104397
+    },
+    {
+      "rank": 87,
+      "team": "Jacksonville State",
+      "neutral_rating": -4.384389666029845,
+      "adv_srs": 34.34764203786916
+    },
+    {
+      "rank": 88,
+      "team": "Army",
+      "neutral_rating": -4.388021765974633,
+      "adv_srs": 28.644653608069664
+    },
+    {
+      "rank": 89,
+      "team": "San Diego State",
+      "neutral_rating": -4.440649518119759,
+      "adv_srs": 34.53244787690983
+    },
+    {
+      "rank": 90,
+      "team": "Utah State",
+      "neutral_rating": -4.483912860314561,
+      "adv_srs": 33.89633934873404
+    },
+    {
+      "rank": 91,
+      "team": "UNLV",
+      "neutral_rating": -4.83140916249935,
+      "adv_srs": 32.954589387287555
+    },
+    {
+      "rank": 92,
+      "team": "Miami (OH)",
+      "neutral_rating": -5.435072782820592,
+      "adv_srs": 29.74054084382789
+    },
+    {
+      "rank": 93,
+      "team": "South Alabama",
+      "neutral_rating": -5.958633542683401,
+      "adv_srs": 30.34619212198627
+    },
+    {
+      "rank": 94,
+      "team": "South Florida",
+      "neutral_rating": -6.511359651114191,
+      "adv_srs": 24.004691125153435
+    },
+    {
+      "rank": 95,
+      "team": "Nevada",
+      "neutral_rating": -6.694088603045071,
+      "adv_srs": 24.090187346075226
+    },
+    {
+      "rank": 96,
+      "team": "Rutgers",
+      "neutral_rating": -6.877120339853388,
+      "adv_srs": 15.417371895890742
+    },
+    {
+      "rank": 97,
+      "team": "East Carolina",
+      "neutral_rating": -6.886630724999922,
+      "adv_srs": 29.93145834731638
+    },
+    {
+      "rank": 98,
+      "team": "Arkansas State",
+      "neutral_rating": -7.066120186588435,
+      "adv_srs": 25.97101353155913
+    },
+    {
+      "rank": 99,
+      "team": "Marshall",
+      "neutral_rating": -7.079033410723898,
+      "adv_srs": 19.64137288509447
+    },
+    {
+      "rank": 100,
+      "team": "UAB",
+      "neutral_rating": -7.213609157403365,
+      "adv_srs": 22.61831280032365
+    },
+    {
+      "rank": 101,
+      "team": "Boston College",
+      "neutral_rating": -7.2782499993908605,
+      "adv_srs": 23.331134055857746
+    },
+    {
+      "rank": 102,
+      "team": "Georgia State",
+      "neutral_rating": -7.4367362091592994,
+      "adv_srs": 19.21961935552648
+    },
+    {
+      "rank": 103,
+      "team": "Central Michigan",
+      "neutral_rating": -7.725022663706566,
+      "adv_srs": 18.625524969059157
+    },
+    {
+      "rank": 104,
+      "team": "Ohio",
+      "neutral_rating": -8.087448771502652,
+      "adv_srs": 15.065867309849937
+    },
+    {
+      "rank": 105,
+      "team": "Kennesaw State",
+      "neutral_rating": -8.267346268909563,
+      "adv_srs": 21.59544362347907
+    },
+    {
+      "rank": 106,
+      "team": "Washington State",
+      "neutral_rating": -8.294397089111023,
+      "adv_srs": 14.623829127433844
+    },
+    {
+      "rank": 107,
+      "team": "Delaware",
+      "neutral_rating": -9.13337216258608,
+      "adv_srs": 17.895080686803784
+    },
+    {
+      "rank": 108,
+      "team": "Middle Tennessee",
+      "neutral_rating": -9.381260720598092,
+      "adv_srs": 15.046343397360612
+    },
+    {
+      "rank": 109,
+      "team": "Wyoming",
+      "neutral_rating": -9.403384494376049,
+      "adv_srs": 15.674852077670128
+    },
+    {
+      "rank": 110,
+      "team": "San Jos\u00e9 State",
+      "neutral_rating": -9.42117636120092,
+      "adv_srs": 18.08974663944653
+    },
+    {
+      "rank": 111,
+      "team": "Tulane",
+      "neutral_rating": -9.629228958260295,
+      "adv_srs": 15.237700503553874
+    },
+    {
+      "rank": 112,
+      "team": "Hawai'i",
+      "neutral_rating": -9.775778361073543,
+      "adv_srs": 8.260299308729751
+    },
+    {
+      "rank": 113,
+      "team": "Buffalo",
+      "neutral_rating": -9.919156241607189,
+      "adv_srs": 15.155801528416404
+    },
+    {
+      "rank": 114,
+      "team": "California",
+      "neutral_rating": -10.036326704207855,
+      "adv_srs": 9.85638919790686
+    },
+    {
+      "rank": 115,
+      "team": "App State",
+      "neutral_rating": -10.12435661765268,
+      "adv_srs": 12.24183954974722
+    },
+    {
+      "rank": 116,
+      "team": "Florida International",
+      "neutral_rating": -10.323153538113775,
+      "adv_srs": 11.750966770828692
+    },
+    {
+      "rank": 117,
+      "team": "Colorado State",
+      "neutral_rating": -10.387286849722225,
+      "adv_srs": 15.001098011164116
+    },
+    {
+      "rank": 118,
+      "team": "Western Kentucky",
+      "neutral_rating": -10.935703810620266,
+      "adv_srs": 9.926585351187168
+    },
+    {
+      "rank": 119,
+      "team": "Temple",
+      "neutral_rating": -11.42256557610222,
+      "adv_srs": 4.439151536416249
+    },
+    {
+      "rank": 120,
+      "team": "Southern Miss",
+      "neutral_rating": -11.797183806061142,
+      "adv_srs": 2.28716289031789
+    },
+    {
+      "rank": 121,
+      "team": "Rice",
+      "neutral_rating": -12.234568184354409,
+      "adv_srs": 3.2295106180940607
+    },
+    {
+      "rank": 122,
+      "team": "Ball State",
+      "neutral_rating": -13.350856020235334,
+      "adv_srs": 5.507380694723108
+    },
+    {
+      "rank": 123,
+      "team": "Massachusetts",
+      "neutral_rating": -13.437182531864334,
+      "adv_srs": 5.069856897414899
+    },
+    {
+      "rank": 124,
+      "team": "Eastern Michigan",
+      "neutral_rating": -13.512577292062977,
+      "adv_srs": 2.1591113346065143
+    },
+    {
+      "rank": 125,
+      "team": "Coastal Carolina",
+      "neutral_rating": -13.531989804707226,
+      "adv_srs": 0.1364272018010301
+    },
+    {
+      "rank": 126,
+      "team": "Troy",
+      "neutral_rating": -14.230687077729186,
+      "adv_srs": 1.8014004255772456
+    },
+    {
+      "rank": 127,
+      "team": "Bowling Green",
+      "neutral_rating": -14.564527726213452,
+      "adv_srs": 5.234153747867263
+    },
+    {
+      "rank": 128,
+      "team": "New Mexico State",
+      "neutral_rating": -15.55113613271467,
+      "adv_srs": -5.946033098294446
+    },
+    {
+      "rank": 129,
+      "team": "UL Monroe",
+      "neutral_rating": -15.554779138915434,
+      "adv_srs": -4.141552555131885
+    },
+    {
+      "rank": 130,
+      "team": "Old Dominion",
+      "neutral_rating": -15.806456681030392,
+      "adv_srs": -5.667965286215519
+    },
+    {
+      "rank": 131,
+      "team": "Akron",
+      "neutral_rating": -15.876740177422455,
+      "adv_srs": -15.193272109504935
+    },
+    {
+      "rank": 132,
+      "team": "Missouri State",
+      "neutral_rating": -16.22620325672406,
+      "adv_srs": -6.612507426732208
+    },
+    {
+      "rank": 133,
+      "team": "Sam Houston",
+      "neutral_rating": -17.502503348978415,
+      "adv_srs": -8.563692498755277
+    },
+    {
+      "rank": 134,
+      "team": "Kent State",
+      "neutral_rating": -18.11899143769306,
+      "adv_srs": -9.34190826342127
+    },
+    {
+      "rank": 135,
+      "team": "Charlotte",
+      "neutral_rating": -18.18606311425564,
+      "adv_srs": -13.635747153659134
+    },
+    {
+      "rank": 136,
+      "team": "Northern Illinois",
+      "neutral_rating": -18.717102337718003,
+      "adv_srs": -17.602748887559503
+    },
+    {
+      "rank": 137,
+      "team": "Sacramento State",
+      "neutral_rating": -21.99254980424236,
+      "adv_srs": -30.694747034634528
+    },
+    {
+      "rank": 138,
+      "team": "UTEP",
+      "neutral_rating": -22.817132858689376,
+      "adv_srs": -24.647089429154843
+    }
+  ],
+  "adv_seed_board": [
+    {
+      "rank": 1,
+      "team": "Utah",
+      "power_rank": 7,
+      "sor_score": 2.18501504331469,
+      "record": "12-0"
+    },
+    {
+      "rank": 2,
+      "team": "Georgia",
+      "power_rank": 1,
+      "sor_score": 1.5600472288114686,
+      "record": "11-1"
+    },
+    {
+      "rank": 3,
+      "team": "Texas",
+      "power_rank": 3,
+      "sor_score": 1.4304963443143355,
+      "record": "10-2"
+    },
+    {
+      "rank": 4,
+      "team": "Notre Dame",
+      "power_rank": 2,
+      "sor_score": 1.2417320837908952,
+      "record": "11-1"
+    },
+    {
+      "rank": 5,
+      "team": "Miami",
+      "power_rank": 10,
+      "sor_score": 1.2942199172539248,
+      "record": "11-1"
+    },
+    {
+      "rank": 6,
+      "team": "Texas Tech",
+      "power_rank": 14,
+      "sor_score": 1.3384348064296203,
+      "record": "11-1"
+    },
+    {
+      "rank": 7,
+      "team": "Tennessee",
+      "power_rank": 5,
+      "sor_score": 1.0063505047171644,
+      "record": "10-2"
+    },
+    {
+      "rank": 8,
+      "team": "Wake Forest",
+      "power_rank": 9,
+      "sor_score": 1.068833660400737,
+      "record": "11-1"
+    },
+    {
+      "rank": 9,
+      "team": "BYU",
+      "power_rank": 17,
+      "sor_score": 0.9144134343629601,
+      "record": "10-2"
+    },
+    {
+      "rank": 10,
+      "team": "Alabama",
+      "power_rank": 8,
+      "sor_score": 0.6965305745415651,
+      "record": "9-3"
+    },
+    {
+      "rank": 11,
+      "team": "Iowa",
+      "power_rank": 12,
+      "sor_score": 0.7652388957517141,
+      "record": "10-2"
+    },
+    {
+      "rank": 12,
+      "team": "Indiana",
+      "power_rank": 11,
+      "sor_score": 0.6643312526565545,
+      "record": "10-2"
+    },
+    {
+      "rank": 13,
+      "team": "USC",
+      "power_rank": 18,
+      "sor_score": 0.5758629940282007,
+      "record": "9-3"
+    },
+    {
+      "rank": 14,
+      "team": "UCLA",
+      "power_rank": 21,
+      "sor_score": 0.5775811420799707,
+      "record": "10-2"
+    },
+    {
+      "rank": 15,
+      "team": "Ohio State",
+      "power_rank": 6,
+      "sor_score": 0.3458874725115621,
+      "record": "8-4"
+    },
+    {
+      "rank": 16,
+      "team": "Houston",
+      "power_rank": 16,
+      "sor_score": 0.509594409137503,
+      "record": "9-3"
+    },
+    {
+      "rank": 17,
+      "team": "Ole Miss",
+      "power_rank": 13,
+      "sor_score": 0.45067212572559734,
+      "record": "8-4"
+    },
+    {
+      "rank": 18,
+      "team": "Oklahoma",
+      "power_rank": 20,
+      "sor_score": 0.43799047101065863,
+      "record": "8-4"
+    },
+    {
+      "rank": 19,
+      "team": "LSU",
+      "power_rank": 4,
+      "sor_score": 0.19322893500649854,
+      "record": "7-5"
+    },
+    {
+      "rank": 20,
+      "team": "Florida",
+      "power_rank": 22,
+      "sor_score": 0.43695874976396504,
+      "record": "8-4"
+    },
+    {
+      "rank": 21,
+      "team": "Boise State",
+      "power_rank": 19,
+      "sor_score": 0.3978632009035534,
+      "record": "10-2"
+    },
+    {
+      "rank": 22,
+      "team": "Kentucky",
+      "power_rank": 28,
+      "sor_score": 0.45209472057556277,
+      "record": "8-4"
+    },
+    {
+      "rank": 23,
+      "team": "Auburn",
+      "power_rank": 30,
+      "sor_score": 0.48577204775959293,
+      "record": "8-4"
+    },
+    {
+      "rank": 24,
+      "team": "Arizona",
+      "power_rank": 24,
+      "sor_score": 0.37909527738800625,
+      "record": "9-3"
+    },
+    {
+      "rank": 25,
+      "team": "Oregon",
+      "power_rank": 26,
+      "sor_score": 0.35580118093877383,
+      "record": "8-4"
+    },
+    {
+      "rank": 26,
+      "team": "Louisville",
+      "power_rank": 15,
+      "sor_score": 0.18842010140718105,
+      "record": "8-4"
+    },
+    {
+      "rank": 27,
+      "team": "Oklahoma State",
+      "power_rank": 23,
+      "sor_score": 0.21269457093288188,
+      "record": "8-4"
+    },
+    {
+      "rank": 28,
+      "team": "Wisconsin",
+      "power_rank": 25,
+      "sor_score": 0.20964770872379704,
+      "record": "8-4"
+    },
+    {
+      "rank": 29,
+      "team": "Liberty",
+      "power_rank": 31,
+      "sor_score": 0.27895456370142596,
+      "record": "11-1"
+    },
+    {
+      "rank": 30,
+      "team": "Washington",
+      "power_rank": 32,
+      "sor_score": 0.21210503715035342,
+      "record": "8-4"
+    },
+    {
+      "rank": 31,
+      "team": "Northwestern",
+      "power_rank": 27,
+      "sor_score": 0.08133362138234924,
+      "record": "7-5"
+    },
+    {
+      "rank": 32,
+      "team": "Missouri",
+      "power_rank": 35,
+      "sor_score": 0.17681205018254134,
+      "record": "7-5"
+    },
+    {
+      "rank": 33,
+      "team": "Nebraska",
+      "power_rank": 29,
+      "sor_score": 0.08043339179003567,
+      "record": "7-5"
+    },
+    {
+      "rank": 34,
+      "team": "New Mexico",
+      "power_rank": 44,
+      "sor_score": 0.1992977958739299,
+      "record": "10-2"
+    },
+    {
+      "rank": 35,
+      "team": "UTSA",
+      "power_rank": 77,
+      "sor_score": 0.3972910132997568,
+      "record": "10-2"
+    },
+    {
+      "rank": 36,
+      "team": "South Carolina",
+      "power_rank": 34,
+      "sor_score": 0.06770955957728994,
+      "record": "6-6"
+    },
+    {
+      "rank": 37,
+      "team": "Penn State",
+      "power_rank": 33,
+      "sor_score": 0.03793231169075484,
+      "record": "7-5"
+    },
+    {
+      "rank": 38,
+      "team": "Clemson",
+      "power_rank": 49,
+      "sor_score": 0.15932068926700446,
+      "record": "8-4"
+    },
+    {
+      "rank": 39,
+      "team": "Baylor",
+      "power_rank": 36,
+      "sor_score": 0.038072974969913846,
+      "record": "6-6"
+    },
+    {
+      "rank": 40,
+      "team": "North Carolina",
+      "power_rank": 38,
+      "sor_score": 0.034433405823924595,
+      "record": "6-6"
+    },
+    {
+      "rank": 41,
+      "team": "Oregon State",
+      "power_rank": 37,
+      "sor_score": 0.030271906497526976,
+      "record": "7-5"
+    },
+    {
+      "rank": 42,
+      "team": "SMU",
+      "power_rank": 40,
+      "sor_score": 0.04267427059403756,
+      "record": "7-5"
+    },
+    {
+      "rank": 43,
+      "team": "Texas State",
+      "power_rank": 39,
+      "sor_score": 0.02555111015618567,
+      "record": "7-5"
+    },
+    {
+      "rank": 44,
+      "team": "Duke",
+      "power_rank": 43,
+      "sor_score": 0.04952405970574507,
+      "record": "7-5"
+    },
+    {
+      "rank": 45,
+      "team": "Kansas",
+      "power_rank": 41,
+      "sor_score": 0.001105917489883232,
+      "record": "4-8"
+    },
+    {
+      "rank": 46,
+      "team": "Texas A&M",
+      "power_rank": 42,
+      "sor_score": 0.004690962323644472,
+      "record": "4-8"
+    },
+    {
+      "rank": 47,
+      "team": "Iowa State",
+      "power_rank": 46,
+      "sor_score": 0.038961471992015655,
+      "record": "6-6"
+    },
+    {
+      "rank": 48,
+      "team": "Arizona State",
+      "power_rank": 45,
+      "sor_score": 0.031553250691211024,
+      "record": "6-6"
+    },
+    {
+      "rank": 49,
+      "team": "North Dakota State",
+      "power_rank": 65,
+      "sor_score": 0.14360644112827853,
+      "record": "10-2"
+    },
+    {
+      "rank": 50,
+      "team": "James Madison",
+      "power_rank": 51,
+      "sor_score": 0.06118464422844724,
+      "record": "9-3"
+    },
+    {
+      "rank": 51,
+      "team": "Cincinnati",
+      "power_rank": 47,
+      "sor_score": 0.031450294998387064,
+      "record": "6-6"
+    },
+    {
+      "rank": 52,
+      "team": "Louisiana Tech",
+      "power_rank": 62,
+      "sor_score": 0.12677527824367285,
+      "record": "9-3"
+    },
+    {
+      "rank": 53,
+      "team": "Georgia Southern",
+      "power_rank": 48,
+      "sor_score": 0.027578093551687007,
+      "record": "8-4"
+    },
+    {
+      "rank": 54,
+      "team": "Illinois",
+      "power_rank": 50,
+      "sor_score": 0.041432285233858064,
+      "record": "6-6"
+    },
+    {
+      "rank": 55,
+      "team": "Louisiana",
+      "power_rank": 58,
+      "sor_score": 0.05161134641633054,
+      "record": "9-3"
+    },
+    {
+      "rank": 56,
+      "team": "Memphis",
+      "power_rank": 52,
+      "sor_score": 0.018998279802212484,
+      "record": "8-4"
+    },
+    {
+      "rank": 57,
+      "team": "UCF",
+      "power_rank": 53,
+      "sor_score": 0.023469621790479688,
+      "record": "6-6"
+    },
+    {
+      "rank": 58,
+      "team": "Virginia",
+      "power_rank": 56,
+      "sor_score": 0.030760506954958817,
+      "record": "7-5"
+    },
+    {
+      "rank": 59,
+      "team": "Mississippi State",
+      "power_rank": 55,
+      "sor_score": 0.018945933332903418,
+      "record": "5-7"
+    },
+    {
+      "rank": 60,
+      "team": "North Texas",
+      "power_rank": 60,
+      "sor_score": 0.04720703752357408,
+      "record": "8-4"
+    },
+    {
+      "rank": 61,
+      "team": "Air Force",
+      "power_rank": 64,
+      "sor_score": 0.05575239565812159,
+      "record": "9-3"
+    },
+    {
+      "rank": 62,
+      "team": "TCU",
+      "power_rank": 54,
+      "sor_score": 0.009004909462306688,
+      "record": "5-7"
+    },
+    {
+      "rank": 63,
+      "team": "Arkansas",
+      "power_rank": 57,
+      "sor_score": 0.010791796216496032,
+      "record": "4-8"
+    },
+    {
+      "rank": 64,
+      "team": "West Virginia",
+      "power_rank": 59,
+      "sor_score": 0.009900606514512042,
+      "record": "5-7"
+    },
+    {
+      "rank": 65,
+      "team": "Michigan",
+      "power_rank": 71,
+      "sor_score": 0.04107924081246389,
+      "record": "6-6"
+    },
+    {
+      "rank": 66,
+      "team": "NC State",
+      "power_rank": 61,
+      "sor_score": 0.00184784889970914,
+      "record": "5-7"
+    },
+    {
+      "rank": 67,
+      "team": "Kansas State",
+      "power_rank": 63,
+      "sor_score": 0.0004781560502894962,
+      "record": "4-8"
+    },
+    {
+      "rank": 68,
+      "team": "Vanderbilt",
+      "power_rank": 67,
+      "sor_score": 0.00567264781569069,
+      "record": "4-8"
+    },
+    {
+      "rank": 69,
+      "team": "Florida Atlantic",
+      "power_rank": 72,
+      "sor_score": 0.03130604411003119,
+      "record": "8-4"
+    },
+    {
+      "rank": 70,
+      "team": "Maryland",
+      "power_rank": 66,
+      "sor_score": 0.000962331722259869,
+      "record": "4-8"
+    },
+    {
+      "rank": 71,
+      "team": "Florida State",
+      "power_rank": 68,
+      "sor_score": 0.004607923621949295,
+      "record": "5-7"
+    },
+    {
+      "rank": 72,
+      "team": "Minnesota",
+      "power_rank": 74,
+      "sor_score": 0.033360768787318446,
+      "record": "6-6"
+    },
+    {
+      "rank": 73,
+      "team": "Michigan State",
+      "power_rank": 69,
+      "sor_score": 0.002049532648830527,
+      "record": "4-8"
+    },
+    {
+      "rank": 74,
+      "team": "Pittsburgh",
+      "power_rank": 70,
+      "sor_score": 0.006102974672093084,
+      "record": "6-6"
+    },
+    {
+      "rank": 75,
+      "team": "Tulsa",
+      "power_rank": 73,
+      "sor_score": 0.006953858880344855,
+      "record": "7-5"
+    },
+    {
+      "rank": 76,
+      "team": "Western Michigan",
+      "power_rank": 75,
+      "sor_score": 0.012715782756093608,
+      "record": "8-4"
+    },
+    {
+      "rank": 77,
+      "team": "Syracuse",
+      "power_rank": 76,
+      "sor_score": 0.003849333499947474,
+      "record": "5-7"
+    },
+    {
+      "rank": 78,
+      "team": "Stanford",
+      "power_rank": 85,
+      "sor_score": 0.09409312598827232,
+      "record": "7-5"
+    },
+    {
+      "rank": 79,
+      "team": "Colorado",
+      "power_rank": 78,
+      "sor_score": 0.016315822059815473,
+      "record": "5-7"
+    },
+    {
+      "rank": 80,
+      "team": "Toledo",
+      "power_rank": 86,
+      "sor_score": 0.09197631010564519,
+      "record": "10-2"
+    },
+    {
+      "rank": 81,
+      "team": "Fresno State",
+      "power_rank": 79,
+      "sor_score": 0.005618654971067629,
+      "record": "6-6"
+    },
+    {
+      "rank": 82,
+      "team": "Virginia Tech",
+      "power_rank": 80,
+      "sor_score": 0.004169314812974144,
+      "record": "6-6"
+    },
+    {
+      "rank": 83,
+      "team": "Purdue",
+      "power_rank": 81,
+      "sor_score": 0.0007693661018183295,
+      "record": "3-9"
+    },
+    {
+      "rank": 84,
+      "team": "UConn",
+      "power_rank": 82,
+      "sor_score": 0.004708649243300693,
+      "record": "7-5"
+    },
+    {
+      "rank": 85,
+      "team": "Navy",
+      "power_rank": 83,
+      "sor_score": 0.0017225545170628362,
+      "record": "5-6"
+    },
+    {
+      "rank": 86,
+      "team": "Georgia Tech",
+      "power_rank": 84,
+      "sor_score": 0.00024543832591243767,
+      "record": "3-9"
+    },
+    {
+      "rank": 87,
+      "team": "Jacksonville State",
+      "power_rank": 87,
+      "sor_score": 0.03688159580567018,
+      "record": "9-3"
+    },
+    {
+      "rank": 88,
+      "team": "UNLV",
+      "power_rank": 91,
+      "sor_score": 0.029985429435001168,
+      "record": "8-4"
+    },
+    {
+      "rank": 89,
+      "team": "San Diego State",
+      "power_rank": 89,
+      "sor_score": 0.00630224948717119,
+      "record": "6-6"
+    },
+    {
+      "rank": 90,
+      "team": "Army",
+      "power_rank": 88,
+      "sor_score": 0.003287108937931801,
+      "record": "6-5"
+    },
+    {
+      "rank": 91,
+      "team": "Utah State",
+      "power_rank": 90,
+      "sor_score": 0.00260382609251511,
+      "record": "5-7"
+    },
+    {
+      "rank": 92,
+      "team": "Miami (OH)",
+      "power_rank": 92,
+      "sor_score": 0.012281130715803558,
+      "record": "8-4"
+    },
+    {
+      "rank": 93,
+      "team": "South Alabama",
+      "power_rank": 93,
+      "sor_score": 0.004430623862065076,
+      "record": "7-5"
+    },
+    {
+      "rank": 94,
+      "team": "South Florida",
+      "power_rank": 94,
+      "sor_score": 0.002012436287363469,
+      "record": "7-5"
+    },
+    {
+      "rank": 95,
+      "team": "Nevada",
+      "power_rank": 95,
+      "sor_score": 0.00017584308445160285,
+      "record": "5-7"
+    },
+    {
+      "rank": 96,
+      "team": "East Carolina",
+      "power_rank": 97,
+      "sor_score": 0.004023058640516421,
+      "record": "7-5"
+    },
+    {
+      "rank": 97,
+      "team": "Rutgers",
+      "power_rank": 96,
+      "sor_score": 4.6190747966730785e-05,
+      "record": "3-9"
+    },
+    {
+      "rank": 98,
+      "team": "Marshall",
+      "power_rank": 99,
+      "sor_score": 0.0028235623197584462,
+      "record": "7-5"
+    },
+    {
+      "rank": 99,
+      "team": "Arkansas State",
+      "power_rank": 98,
+      "sor_score": 7.842983191701967e-05,
+      "record": "5-7"
+    },
+    {
+      "rank": 100,
+      "team": "Boston College",
+      "power_rank": 101,
+      "sor_score": 0.003671766245977953,
+      "record": "5-7"
+    },
+    {
+      "rank": 101,
+      "team": "UAB",
+      "power_rank": 100,
+      "sor_score": 0.001100677294101889,
+      "record": "6-6"
+    },
+    {
+      "rank": 102,
+      "team": "Georgia State",
+      "power_rank": 102,
+      "sor_score": 5.403512894937662e-05,
+      "record": "5-7"
+    },
+    {
+      "rank": 103,
+      "team": "Central Michigan",
+      "power_rank": 103,
+      "sor_score": 0.00032850613941158146,
+      "record": "6-6"
+    },
+    {
+      "rank": 104,
+      "team": "Ohio",
+      "power_rank": 104,
+      "sor_score": 0.007753318465646332,
+      "record": "8-4"
+    },
+    {
+      "rank": 105,
+      "team": "Kennesaw State",
+      "power_rank": 105,
+      "sor_score": 0.0006323999932466617,
+      "record": "6-6"
+    },
+    {
+      "rank": 106,
+      "team": "Washington State",
+      "power_rank": 106,
+      "sor_score": 1.8107427759069707e-05,
+      "record": "3-9"
+    },
+    {
+      "rank": 107,
+      "team": "Buffalo",
+      "power_rank": 113,
+      "sor_score": 0.038518581049821095,
+      "record": "9-3"
+    },
+    {
+      "rank": 108,
+      "team": "Delaware",
+      "power_rank": 107,
+      "sor_score": 0.0003593499358979815,
+      "record": "6-6"
+    },
+    {
+      "rank": 109,
+      "team": "Middle Tennessee",
+      "power_rank": 108,
+      "sor_score": 0.002866958373906957,
+      "record": "7-5"
+    },
+    {
+      "rank": 110,
+      "team": "Wyoming",
+      "power_rank": 109,
+      "sor_score": 0.002896881155362987,
+      "record": "7-5"
+    },
+    {
+      "rank": 111,
+      "team": "San Jos\u00e9 State",
+      "power_rank": 110,
+      "sor_score": 1.793467208490978e-05,
+      "record": "5-8"
+    },
+    {
+      "rank": 112,
+      "team": "Tulane",
+      "power_rank": 111,
+      "sor_score": 0.0020459090356339635,
+      "record": "6-6"
+    },
+    {
+      "rank": 113,
+      "team": "Hawai'i",
+      "power_rank": 112,
+      "sor_score": 2.3808165013236294e-06,
+      "record": "4-8"
+    },
+    {
+      "rank": 114,
+      "team": "California",
+      "power_rank": 114,
+      "sor_score": 0.000320129208604394,
+      "record": "4-8"
+    },
+    {
+      "rank": 115,
+      "team": "App State",
+      "power_rank": 115,
+      "sor_score": 0.002681447676534951,
+      "record": "7-5"
+    },
+    {
+      "rank": 116,
+      "team": "Florida International",
+      "power_rank": 116,
+      "sor_score": 2.0280789409233137e-05,
+      "record": "5-7"
+    },
+    {
+      "rank": 117,
+      "team": "Colorado State",
+      "power_rank": 117,
+      "sor_score": 2.7853688141087162e-05,
+      "record": "3-9"
+    },
+    {
+      "rank": 118,
+      "team": "Western Kentucky",
+      "power_rank": 118,
+      "sor_score": 1.0121457367231077e-05,
+      "record": "4-8"
+    },
+    {
+      "rank": 119,
+      "team": "Temple",
+      "power_rank": 119,
+      "sor_score": 3.982767055505123e-07,
+      "record": "3-9"
+    },
+    {
+      "rank": 120,
+      "team": "Southern Miss",
+      "power_rank": 120,
+      "sor_score": 5.85280921517163e-06,
+      "record": "4-8"
+    },
+    {
+      "rank": 121,
+      "team": "Rice",
+      "power_rank": 121,
+      "sor_score": 6.983091511537545e-08,
+      "record": "2-10"
+    },
+    {
+      "rank": 122,
+      "team": "Ball State",
+      "power_rank": 122,
+      "sor_score": 2.6484257939513417e-07,
+      "record": "3-9"
+    },
+    {
+      "rank": 123,
+      "team": "Massachusetts",
+      "power_rank": 123,
+      "sor_score": 3.366285064404528e-05,
+      "record": "6-6"
+    },
+    {
+      "rank": 124,
+      "team": "Eastern Michigan",
+      "power_rank": 124,
+      "sor_score": 2.932417960894123e-05,
+      "record": "5-7"
+    },
+    {
+      "rank": 125,
+      "team": "Coastal Carolina",
+      "power_rank": 125,
+      "sor_score": 1.628135141538694e-05,
+      "record": "4-8"
+    },
+    {
+      "rank": 126,
+      "team": "Troy",
+      "power_rank": 126,
+      "sor_score": 1.482723725179617e-05,
+      "record": "4-8"
+    },
+    {
+      "rank": 127,
+      "team": "Bowling Green",
+      "power_rank": 127,
+      "sor_score": 2.968929118603559e-07,
+      "record": "3-9"
+    },
+    {
+      "rank": 128,
+      "team": "New Mexico State",
+      "power_rank": 128,
+      "sor_score": 8.458154038844302e-08,
+      "record": "3-9"
+    },
+    {
+      "rank": 129,
+      "team": "UL Monroe",
+      "power_rank": 129,
+      "sor_score": 2.0577119681768456e-08,
+      "record": "2-10"
+    },
+    {
+      "rank": 130,
+      "team": "Old Dominion",
+      "power_rank": 130,
+      "sor_score": 3.5115070378411584e-07,
+      "record": "3-9"
+    },
+    {
+      "rank": 131,
+      "team": "Akron",
+      "power_rank": 131,
+      "sor_score": 2.050507887001059e-09,
+      "record": "2-10"
+    },
+    {
+      "rank": 132,
+      "team": "Missouri State",
+      "power_rank": 132,
+      "sor_score": 5.103389947845947e-06,
+      "record": "4-8"
+    },
+    {
+      "rank": 133,
+      "team": "Sam Houston",
+      "power_rank": 133,
+      "sor_score": 2.3330938726416915e-11,
+      "record": "1-11"
+    },
+    {
+      "rank": 134,
+      "team": "Kent State",
+      "power_rank": 134,
+      "sor_score": 1.088968029875603e-07,
+      "record": "3-9"
+    },
+    {
+      "rank": 135,
+      "team": "Charlotte",
+      "power_rank": 135,
+      "sor_score": 4.241246723653906e-10,
+      "record": "1-11"
+    },
+    {
+      "rank": 136,
+      "team": "Northern Illinois",
+      "power_rank": 136,
+      "sor_score": 5.245013738194283e-10,
+      "record": "1-11"
+    },
+    {
+      "rank": 137,
+      "team": "Sacramento State",
+      "power_rank": 137,
+      "sor_score": 2.5694196769123777e-10,
+      "record": "2-10"
+    },
+    {
+      "rank": 138,
+      "team": "UTEP",
+      "power_rank": 138,
+      "sor_score": 2.2759005754615516e-10,
+      "record": "1-11"
+    }
+  ],
+  "outside_top_12": [
+    {
+      "rank": 13,
+      "team": "Alabama"
+    },
+    {
+      "rank": 14,
+      "team": "UCLA"
+    },
+    {
+      "rank": 16,
+      "team": "Arizona"
+    },
+    {
+      "rank": 18,
+      "team": "Houston"
+    },
+    {
+      "team": "Liberty",
+      "rank": null
+    },
+    {
+      "team": "Boise State",
+      "rank": null
+    }
+  ],
+  "watchlist_note": "CFP- or AP-ranked teams outside the CFP top 12 with three or fewer current losses. This display filter is not a selection model or an elimination list; other conference-title routes may remain.",
+  "current_title_lean": {
+    "team": "Georgia",
+    "basis": "Current neutral-power leader; preliminary, not a championship probability"
+  },
+  "publication_policy": "Same retained ADVPI and seed-read methods; no research challenger promoted.",
+  "championship_pick": {
+    "team": "Georgia",
+    "frozen_at": "2026-12-03T22:17:09.056657+00:00",
+    "basis": "Retained ADV neutral-power picks through the projected field",
+    "status": "first_frozen_post_regular_season_pick",
+    "title_probability": null
+  },
+  "conference_championship_picks": [
+    {
+      "game_id": "401869535",
+      "conference": "Conference USA",
+      "home_team": "Liberty",
+      "away_team": "Jacksonville State",
+      "winner": "Liberty",
+      "kickoff": "2026-12-04T23:00:00.000Z",
+      "published_margin_home": 18.067796
+    },
+    {
+      "game_id": "401869546",
+      "conference": "Sun Belt",
+      "home_team": "Georgia Southern",
+      "away_team": "Louisiana Tech",
+      "winner": "Georgia Southern",
+      "kickoff": "2026-12-05T00:00:00.000Z",
+      "published_margin_home": 6.632018
+    },
+    {
+      "game_id": "401869542",
+      "conference": "Pac-12",
+      "home_team": "Boise State",
+      "away_team": "San Diego State",
+      "winner": "Boise State",
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "published_margin_home": 22.290893
+    },
+    {
+      "game_id": "401869533",
+      "conference": "Big 12",
+      "home_team": "Utah",
+      "away_team": "Texas Tech",
+      "winner": "Utah",
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "published_margin_home": 9.848549
+    },
+    {
+      "game_id": "401874049",
+      "conference": "Mountain West",
+      "home_team": "New Mexico",
+      "away_team": "North Dakota State",
+      "winner": "New Mexico",
+      "kickoff": "2026-12-05T02:00:00.000Z",
+      "published_margin_home": 11.367978
+    },
+    {
+      "game_id": "401869536",
+      "conference": "Mid-American",
+      "home_team": "Buffalo",
+      "away_team": "Toledo",
+      "winner": "Toledo",
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "published_margin_home": -4.627042
+    },
+    {
+      "game_id": "401858318",
+      "conference": "ACC",
+      "home_team": "Miami",
+      "away_team": "Wake Forest",
+      "winner": "Miami",
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "published_margin_home": 3.036014
+    },
+    {
+      "game_id": "401869545",
+      "conference": "SEC",
+      "home_team": "Georgia",
+      "away_team": "Texas",
+      "winner": "Georgia",
+      "kickoff": "2026-12-05T21:00:00.000Z",
+      "published_margin_home": 15.709349
+    },
+    {
+      "game_id": "401869534",
+      "conference": "Big Ten",
+      "home_team": "Indiana",
+      "away_team": "UCLA",
+      "winner": "Indiana",
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "published_margin_home": 7.41002
+    },
+    {
+      "game_id": "401869532",
+      "conference": "American Athletic",
+      "home_team": "UTSA",
+      "away_team": "North Texas",
+      "winner": "UTSA",
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "published_margin_home": 2.384845
+    }
+  ],
+  "projected_field": [
+    {
+      "seed": 1,
+      "team": "Utah",
+      "seed_read_rank": 1,
+      "route": "Projected conference champion",
+      "power_rank": 7
+    },
+    {
+      "seed": 2,
+      "team": "Georgia",
+      "seed_read_rank": 2,
+      "route": "Projected conference champion",
+      "power_rank": 1
+    },
+    {
+      "seed": 3,
+      "team": "Texas",
+      "seed_read_rank": 3,
+      "route": "Projected at-large",
+      "power_rank": 3
+    },
+    {
+      "seed": 4,
+      "team": "Notre Dame",
+      "seed_read_rank": 4,
+      "route": "Projected at-large",
+      "power_rank": 2
+    },
+    {
+      "seed": 5,
+      "team": "Miami",
+      "seed_read_rank": 5,
+      "route": "Projected conference champion",
+      "power_rank": 10
+    },
+    {
+      "seed": 6,
+      "team": "Texas Tech",
+      "seed_read_rank": 6,
+      "route": "Projected at-large",
+      "power_rank": 14
+    },
+    {
+      "seed": 7,
+      "team": "Tennessee",
+      "seed_read_rank": 7,
+      "route": "Projected at-large",
+      "power_rank": 5
+    },
+    {
+      "seed": 8,
+      "team": "Wake Forest",
+      "seed_read_rank": 8,
+      "route": "Projected at-large",
+      "power_rank": 9
+    },
+    {
+      "seed": 9,
+      "team": "BYU",
+      "seed_read_rank": 9,
+      "route": "Projected at-large",
+      "power_rank": 17
+    },
+    {
+      "seed": 10,
+      "team": "Alabama",
+      "seed_read_rank": 10,
+      "route": "Projected at-large",
+      "power_rank": 8
+    },
+    {
+      "seed": 11,
+      "team": "Indiana",
+      "seed_read_rank": 12,
+      "route": "Projected conference champion",
+      "power_rank": 11
+    },
+    {
+      "seed": 12,
+      "team": "Boise State",
+      "seed_read_rank": 21,
+      "route": "Highest projected team from the six access conferences",
+      "power_rank": 19
+    }
+  ],
+  "projected_bracket": [
+    {
+      "round": "First round",
+      "team_a": "Miami",
+      "team_b": "Boise State",
+      "seed_a": 5,
+      "seed_b": 12,
+      "winner": "Miami"
+    },
+    {
+      "round": "First round",
+      "team_a": "Texas Tech",
+      "team_b": "Indiana",
+      "seed_a": 6,
+      "seed_b": 11,
+      "winner": "Indiana"
+    },
+    {
+      "round": "First round",
+      "team_a": "Tennessee",
+      "team_b": "Alabama",
+      "seed_a": 7,
+      "seed_b": 10,
+      "winner": "Tennessee"
+    },
+    {
+      "round": "First round",
+      "team_a": "Wake Forest",
+      "team_b": "BYU",
+      "seed_a": 8,
+      "seed_b": 9,
+      "winner": "Wake Forest"
+    },
+    {
+      "round": "Quarterfinal",
+      "team_a": "Utah",
+      "team_b": "Wake Forest",
+      "seed_a": 1,
+      "seed_b": 8,
+      "winner": "Utah"
+    },
+    {
+      "round": "Quarterfinal",
+      "team_a": "Notre Dame",
+      "team_b": "Miami",
+      "seed_a": 4,
+      "seed_b": 5,
+      "winner": "Notre Dame"
+    },
+    {
+      "round": "Quarterfinal",
+      "team_a": "Georgia",
+      "team_b": "Tennessee",
+      "seed_a": 2,
+      "seed_b": 7,
+      "winner": "Georgia"
+    },
+    {
+      "round": "Quarterfinal",
+      "team_a": "Texas",
+      "team_b": "Indiana",
+      "seed_a": 3,
+      "seed_b": 11,
+      "winner": "Texas"
+    },
+    {
+      "round": "Semifinal",
+      "team_a": "Utah",
+      "team_b": "Notre Dame",
+      "seed_a": 1,
+      "seed_b": 4,
+      "winner": "Notre Dame"
+    },
+    {
+      "round": "Semifinal",
+      "team_a": "Georgia",
+      "team_b": "Texas",
+      "seed_a": 2,
+      "seed_b": 3,
+      "winner": "Georgia"
+    },
+    {
+      "round": "Championship",
+      "team_a": "Notre Dame",
+      "team_b": "Georgia",
+      "seed_a": 4,
+      "seed_b": 2,
+      "winner": "Georgia"
+    }
+  ],
+  "projection_note": "ADV Seed Outlook orders this projected field, with projected ACC, Big Ten, Big 12 and SEC champions and the highest ADV seed-read team from the other six conferences included. This is an ADV scenario, not a forecast of committee voting. Playoff advances use neutral power; first-round home advantage and exact bowl locations are not modeled. No title odds are assigned.",
+  "format_source": "https://collegefootballplayoff.com/news/2026/8/6/sc-aug-2627"
+}

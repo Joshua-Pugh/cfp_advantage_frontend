@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Ohio State",
   "full_name": "Ohio State Buckeyes",
   "season": 2026,
   "conference": "Big Ten",
   "classification": "fbs",
   "tier": "power",
-  "record": "7-4",
-  "points_for": 377,
+  "record": "8-4",
+  "points_for": 422,
   "points_against": 215,
-  "average_score_margin": 14.7273,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 98.988099,
-    "adv_schedule_strength": 65.351736,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": -0.2958638838147345,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.495935,
-    "control_finish": 0.901639,
-    "control_denial": 0.728,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 446.8,
-      "yards_per_play": 6.57,
-      "points_per_drive": 3.07,
-      "rush_yards_per_game": 143,
-      "pass_yards_per_game": 303.8,
-      "turnover_margin": -3
-    }
-  },
+  "average_score_margin": 17.25,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/ohio-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/ohio-state.json"
 }

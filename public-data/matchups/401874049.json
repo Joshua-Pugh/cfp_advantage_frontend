@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-12-03T22:25:24.431Z",
+  "game_id": "401874049",
+  "season": 2026,
+  "week": 14,
+  "date": "2026-12-05",
+  "kickoff_at": "2026-12-05T02:00:00.000Z",
+  "game_type": "Non-Conference",
+  "away_team": "North Dakota State",
+  "away_full_name": "North Dakota State Bison",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "New Mexico",
+  "home_full_name": "New Mexico Lobos",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "New Mexico Lobos",
+  "projected_margin": 11.37,
+  "projection_closeness": 0.4587,
+  "context_label": "Mixed Framework Read",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Supported Edge",
+    "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
+    "historical_model_win_rate": 0.723,
+    "framework_support": {
+      "strength": "Framework Strongly Supports",
+      "support_components": 4,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "New Mexico": [
+      "Stronger Control Creation",
+      "More efficient Control Finish",
+      "Stronger Control Denial",
+      "Higher Control Drive Shutout Rate",
+      "Higher overall ADV strength",
+      "Stronger schedule context",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ],
+    "North Dakota State": []
+  },
+  "away_profile": {
+    "pregame_adv_rating": 53.346436,
+    "adv_schedule_strength": 8.075603,
+    "games_before_target": 12,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": 1.344201389796931,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.385185,
+    "control_finish": 0.807692,
+    "control_denial": 0.564286,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 347.7,
+      "yards_per_play": 5.43,
+      "points_per_drive": 2.31,
+      "rush_yards_per_game": 151.7,
+      "pass_yards_per_game": 196,
+      "turnover_margin": 13
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 63.377299,
+    "adv_schedule_strength": 16.585633,
+    "games_before_target": 12,
+    "recent_form": "Declining",
+    "recent_form_note": "Season-to-date ADV is high while recent results are declining and unstable.",
+    "talent_yield": 1.137548517092167,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.435714,
+    "control_finish": 0.868852,
+    "control_denial": 0.614815,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 369.2,
+      "yards_per_play": 5.78,
+      "points_per_drive": 2.53,
+      "rush_yards_per_game": 208.5,
+      "pass_yards_per_game": 160.8,
+      "turnover_margin": 18
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874049/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874049.json"
+}

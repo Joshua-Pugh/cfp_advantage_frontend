@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Troy",
   "full_name": "Troy Trojans",
   "season": 2026,
   "conference": "Sun Belt",
   "classification": "fbs",
   "tier": "g5",
-  "record": "4-7",
-  "points_for": 222,
-  "points_against": 308,
-  "average_score_margin": -7.8182,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 2.793512,
-    "adv_schedule_strength": 30.47533,
-    "games_before_target": 11,
-    "recent_form": "Declining",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": -0.9916682687880018,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.268116,
-    "control_finish": 0.837838,
-    "control_denial": 0.589744,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 337.1,
-      "yards_per_play": 4.96,
-      "points_per_drive": 1.46,
-      "rush_yards_per_game": 155.8,
-      "pass_yards_per_game": 181.3,
-      "turnover_margin": -3
-    }
-  },
+  "record": "4-8",
+  "points_for": 229,
+  "points_against": 329,
+  "average_score_margin": -8.3333,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/troy/",
   "data_url": "https://cfpadvantage.com/public-data/teams/troy.json"
 }

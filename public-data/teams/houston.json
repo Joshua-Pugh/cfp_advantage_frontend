@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Houston",
   "full_name": "Houston Cougars",
   "season": 2026,
   "conference": "Big 12",
   "classification": "fbs",
   "tier": "power",
-  "record": "8-3",
-  "points_for": 385,
-  "points_against": 265,
-  "average_score_margin": 10.9091,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 86.55303,
-    "adv_schedule_strength": 52.280303,
-    "games_before_target": 11,
-    "recent_form": "Stable, Below Baseline",
-    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
-    "talent_yield": 0.8545597951907585,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.571429,
-    "control_finish": 0.882353,
-    "control_denial": 0.661972,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 472.6,
-      "yards_per_play": 6.72,
-      "points_per_drive": 3.3,
-      "rush_yards_per_game": 208.8,
-      "pass_yards_per_game": 263.8,
-      "turnover_margin": 6
-    }
-  },
+  "record": "9-3",
+  "points_for": 415,
+  "points_against": 292,
+  "average_score_margin": 10.25,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/houston/",
   "data_url": "https://cfpadvantage.com/public-data/teams/houston.json"
 }

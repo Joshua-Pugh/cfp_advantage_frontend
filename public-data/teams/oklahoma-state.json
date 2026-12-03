@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Oklahoma State",
   "full_name": "Oklahoma State Cowboys",
   "season": 2026,
   "conference": "Big 12",
   "classification": "fbs",
   "tier": "power",
-  "record": "7-4",
-  "points_for": 452,
-  "points_against": 324,
-  "average_score_margin": 11.6364,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 79.213753,
-    "adv_schedule_strength": 51.895571,
-    "games_before_target": 11,
-    "recent_form": "Stable, Below Baseline",
-    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
-    "talent_yield": 0.8654679396010873,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.589928,
-    "control_finish": 0.878049,
-    "control_denial": 0.605839,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 515.9,
-      "yards_per_play": 7.07,
-      "points_per_drive": 3.19,
-      "rush_yards_per_game": 184.7,
-      "pass_yards_per_game": 331.2,
-      "turnover_margin": -2
-    }
-  },
+  "record": "8-4",
+  "points_for": 501,
+  "points_against": 371,
+  "average_score_margin": 10.8333,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/oklahoma-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/oklahoma-state.json"
 }

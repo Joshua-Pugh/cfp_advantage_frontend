@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Notre Dame",
   "full_name": "Notre Dame Fighting Irish",
   "season": 2026,
   "conference": "FBS Independents",
   "classification": "fbs",
   "tier": "power",
-  "record": "10-1",
-  "points_for": 419,
-  "points_against": 141,
-  "average_score_margin": 25.2727,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 117.084291,
-    "adv_schedule_strength": 53.607018,
-    "games_before_target": 11,
-    "recent_form": "Improving",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": 0.3231894493490792,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.603448,
-    "control_finish": 0.857143,
-    "control_denial": 0.616541,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 447.1,
-      "yards_per_play": 6.63,
-      "points_per_drive": 3.31,
-      "rush_yards_per_game": 182.6,
-      "pass_yards_per_game": 264.5,
-      "turnover_margin": 15
-    }
-  },
+  "record": "11-1",
+  "points_for": 471,
+  "points_against": 158,
+  "average_score_margin": 26.0833,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/notre-dame/",
   "data_url": "https://cfpadvantage.com/public-data/teams/notre-dame.json"
 }

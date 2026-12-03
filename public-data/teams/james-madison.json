@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "James Madison",
   "full_name": "James Madison Dukes",
   "season": 2026,
   "conference": "Sun Belt",
   "classification": "fbs",
   "tier": "g5",
-  "record": "8-3",
-  "points_for": 428,
-  "points_against": 239,
-  "average_score_margin": 17.1818,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 56.730145,
-    "adv_schedule_strength": 16.082417,
-    "games_before_target": 11,
-    "recent_form": "Declining",
-    "recent_form_note": "Season-to-date ADV is high while recent results are declining and unstable.",
-    "talent_yield": 0.8102026917545795,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.464286,
-    "control_finish": 0.938462,
-    "control_denial": 0.647059,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 444.3,
-      "yards_per_play": 6.39,
-      "points_per_drive": 2.91,
-      "rush_yards_per_game": 189.8,
-      "pass_yards_per_game": 254.5,
-      "turnover_margin": 1
-    }
-  },
+  "record": "9-3",
+  "points_for": 494,
+  "points_against": 249,
+  "average_score_margin": 20.4167,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/james-madison/",
   "data_url": "https://cfpadvantage.com/public-data/teams/james-madison.json"
 }

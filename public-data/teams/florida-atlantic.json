@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Florida Atlantic",
   "full_name": "Florida Atlantic Owls",
   "season": 2026,
   "conference": "American Athletic",
   "classification": "fbs",
   "tier": "g5",
-  "record": "7-4",
-  "points_for": 418,
-  "points_against": 367,
-  "average_score_margin": 4.6364,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 36.525887,
-    "adv_schedule_strength": 24.707705,
-    "games_before_target": 11,
-    "recent_form": "Improving",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": 0.08160396608306247,
-    "talent_yield_label": "Near Expectation",
-    "control_creation": 0.459259,
-    "control_finish": 0.903226,
-    "control_denial": 0.681159,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 455,
-      "yards_per_play": 5.79,
-      "points_per_drive": 2.96,
-      "rush_yards_per_game": 128.5,
-      "pass_yards_per_game": 326.5,
-      "turnover_margin": 7
-    }
-  },
+  "record": "8-4",
+  "points_for": 460,
+  "points_against": 383,
+  "average_score_margin": 6.4167,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/florida-atlantic/",
   "data_url": "https://cfpadvantage.com/public-data/teams/florida-atlantic.json"
 }

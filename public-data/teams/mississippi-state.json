@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Mississippi State",
   "full_name": "Mississippi State Bulldogs",
   "season": 2026,
   "conference": "SEC",
   "classification": "fbs",
   "tier": "power",
-  "record": "5-6",
-  "points_for": 279,
-  "points_against": 307,
-  "average_score_margin": -2.5455,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 55.784718,
-    "adv_schedule_strength": 66.011991,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": -0.704218290225301,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.381679,
-    "control_finish": 0.82,
-    "control_denial": 0.530769,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 389.3,
-      "yards_per_play": 5.85,
-      "points_per_drive": 2.06,
-      "rush_yards_per_game": 146.2,
-      "pass_yards_per_game": 243.1,
-      "turnover_margin": -8
-    }
-  },
+  "record": "5-7",
+  "points_for": 296,
+  "points_against": 348,
+  "average_score_margin": -4.3333,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/mississippi-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/mississippi-state.json"
 }

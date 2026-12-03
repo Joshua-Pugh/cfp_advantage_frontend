@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Colorado",
   "full_name": "Colorado Buffaloes",
   "season": 2026,
   "conference": "Big 12",
   "classification": "fbs",
   "tier": "power",
-  "record": "4-7",
-  "points_for": 248,
-  "points_against": 322,
-  "average_score_margin": -6.7273,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 36.921283,
-    "adv_schedule_strength": 64.171282,
-    "games_before_target": 11,
-    "recent_form": "Cooling, Still Above Baseline",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": -0.6615550983410594,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.311594,
-    "control_finish": 0.883721,
-    "control_denial": 0.577778,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 398.4,
-      "yards_per_play": 5.95,
-      "points_per_drive": 1.85,
-      "rush_yards_per_game": 141.3,
-      "pass_yards_per_game": 257.1,
-      "turnover_margin": -13
-    }
-  },
+  "record": "5-7",
+  "points_for": 295,
+  "points_against": 350,
+  "average_score_margin": -4.5833,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/colorado/",
   "data_url": "https://cfpadvantage.com/public-data/teams/colorado.json"
 }

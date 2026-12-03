@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Arizona",
   "full_name": "Arizona Wildcats",
   "season": 2026,
   "conference": "Big 12",
   "classification": "fbs",
   "tier": "power",
-  "record": "8-3",
-  "points_for": 382,
-  "points_against": 247,
-  "average_score_margin": 12.2727,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 85.809168,
-    "adv_schedule_strength": 52.013713,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": 0.7967127779885534,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.467153,
-    "control_finish": 0.859375,
-    "control_denial": 0.566176,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 446.4,
-      "yards_per_play": 6.41,
-      "points_per_drive": 2.69,
-      "rush_yards_per_game": 122,
-      "pass_yards_per_game": 324.4,
-      "turnover_margin": 1
-    }
-  },
+  "record": "9-3",
+  "points_for": 424,
+  "points_against": 268,
+  "average_score_margin": 13,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/arizona/",
   "data_url": "https://cfpadvantage.com/public-data/teams/arizona.json"
 }

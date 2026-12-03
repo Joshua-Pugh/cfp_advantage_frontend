@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Vanderbilt",
   "full_name": "Vanderbilt Commodores",
   "season": 2026,
   "conference": "SEC",
   "classification": "fbs",
   "tier": "power",
-  "record": "4-7",
-  "points_for": 240,
-  "points_against": 320,
-  "average_score_margin": -7.2727,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 49.601262,
-    "adv_schedule_strength": 67.510352,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": -0.38230436981475896,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.346774,
-    "control_finish": 0.767442,
-    "control_denial": 0.583942,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 334.9,
-      "yards_per_play": 5.2,
-      "points_per_drive": 1.76,
-      "rush_yards_per_game": 109.1,
-      "pass_yards_per_game": 225.8,
-      "turnover_margin": -5
-    }
-  },
+  "record": "4-8",
+  "points_for": 252,
+  "points_against": 346,
+  "average_score_margin": -7.8333,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/vanderbilt/",
   "data_url": "https://cfpadvantage.com/public-data/teams/vanderbilt.json"
 }

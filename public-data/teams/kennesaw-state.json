@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Kennesaw State",
   "full_name": "Kennesaw State Owls",
   "season": 2026,
   "conference": "Conference USA",
   "classification": "fbs",
   "tier": "g5",
-  "record": "5-6",
-  "points_for": 287,
-  "points_against": 274,
-  "average_score_margin": 1.1818,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 21.978614,
-    "adv_schedule_strength": 28.228614,
-    "games_before_target": 11,
-    "recent_form": "Improving",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": 0.2644708322420355,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.380952,
-    "control_finish": 0.895833,
-    "control_denial": 0.644928,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 357.5,
-      "yards_per_play": 5.51,
-      "points_per_drive": 2.02,
-      "rush_yards_per_game": 130.9,
-      "pass_yards_per_game": 226.5,
-      "turnover_margin": 0
-    }
-  },
+  "record": "6-6",
+  "points_for": 322,
+  "points_against": 305,
+  "average_score_margin": 1.4167,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/kennesaw-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/kennesaw-state.json"
 }

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Purdue",
   "full_name": "Purdue Boilermakers",
   "season": 2026,
   "conference": "Big Ten",
   "classification": "fbs",
   "tier": "power",
-  "record": "3-8",
-  "points_for": 282,
-  "points_against": 361,
-  "average_score_margin": -7.1818,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 36.742037,
-    "adv_schedule_strength": 65.719309,
-    "games_before_target": 11,
-    "recent_form": "Declining",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": -0.5220643878465714,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.398305,
-    "control_finish": 0.851064,
-    "control_denial": 0.542636,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 360.5,
-      "yards_per_play": 5.52,
-      "points_per_drive": 2.63,
-      "rush_yards_per_game": 111.5,
-      "pass_yards_per_game": 249.1,
-      "turnover_margin": 0
-    }
-  },
+  "record": "3-9",
+  "points_for": 296,
+  "points_against": 402,
+  "average_score_margin": -8.8333,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/purdue/",
   "data_url": "https://cfpadvantage.com/public-data/teams/purdue.json"
 }

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "South Florida",
   "full_name": "South Florida Bulls",
   "season": 2026,
   "conference": "American Athletic",
   "classification": "fbs",
   "tier": "g5",
-  "record": "6-5",
-  "points_for": 288,
-  "points_against": 223,
-  "average_score_margin": 5.9091,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 24.819921,
-    "adv_schedule_strength": 17.41083,
-    "games_before_target": 11,
-    "recent_form": "Stable, Below Baseline",
-    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
-    "talent_yield": -1.0356218751815547,
-    "talent_yield_label": "Well Below Expectation",
-    "control_creation": 0.391667,
-    "control_finish": 0.914894,
-    "control_denial": 0.669355,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 348,
-      "yards_per_play": 5.5,
-      "points_per_drive": 2.21,
-      "rush_yards_per_game": 150.9,
-      "pass_yards_per_game": 197.1,
-      "turnover_margin": 4
-    }
-  },
+  "record": "7-5",
+  "points_for": 322,
+  "points_against": 247,
+  "average_score_margin": 6.25,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/south-florida/",
   "data_url": "https://cfpadvantage.com/public-data/teams/south-florida.json"
 }

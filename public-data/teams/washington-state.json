@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Washington State",
   "full_name": "Washington State Cougars",
   "season": 2026,
   "conference": "Pac-12",
   "classification": "fbs",
   "tier": "g5",
-  "record": "2-9",
-  "points_for": 258,
-  "points_against": 296,
-  "average_score_margin": -3.4545,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 9.853145,
-    "adv_schedule_strength": 47.466781,
-    "games_before_target": 11,
-    "recent_form": "Improving",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": -0.6966935480074243,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.34127,
-    "control_finish": 0.813953,
-    "control_denial": 0.625,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 335.7,
-      "yards_per_play": 5.08,
-      "points_per_drive": 1.88,
-      "rush_yards_per_game": 151.9,
-      "pass_yards_per_game": 183.8,
-      "turnover_margin": -5
-    }
-  },
+  "record": "3-9",
+  "points_for": 278,
+  "points_against": 310,
+  "average_score_margin": -2.6667,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/washington-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/washington-state.json"
 }

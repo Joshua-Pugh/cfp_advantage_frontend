@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Clemson",
   "full_name": "Clemson Tigers",
   "season": 2026,
   "conference": "ACC",
   "classification": "fbs",
   "tier": "power",
-  "record": "7-4",
-  "points_for": 230,
-  "points_against": 216,
-  "average_score_margin": 1.2727,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 57.53744,
-    "adv_schedule_strength": 47.832895,
-    "games_before_target": 11,
-    "recent_form": "Declining",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": -0.991714892401701,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.355072,
-    "control_finish": 0.734694,
-    "control_denial": 0.535433,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 332.2,
-      "yards_per_play": 4.75,
-      "points_per_drive": 1.57,
-      "rush_yards_per_game": 152.9,
-      "pass_yards_per_game": 179.3,
-      "turnover_margin": 0
-    }
-  },
+  "record": "8-4",
+  "points_for": 251,
+  "points_against": 233,
+  "average_score_margin": 1.5,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/clemson/",
   "data_url": "https://cfpadvantage.com/public-data/teams/clemson.json"
 }

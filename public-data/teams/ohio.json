@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Ohio",
   "full_name": "Ohio Bobcats",
   "season": 2026,
   "conference": "Mid-American",
   "classification": "fbs",
   "tier": "g5",
-  "record": "8-3",
-  "points_for": 317,
-  "points_against": 257,
-  "average_score_margin": 5.4545,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 14.04711,
-    "adv_schedule_strength": 6.388019,
-    "games_before_target": 11,
-    "recent_form": "Declining",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": 0.5643170270697143,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.409836,
-    "control_finish": 0.82,
-    "control_denial": 0.554745,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 369,
-      "yards_per_play": 5.94,
-      "points_per_drive": 2.33,
-      "rush_yards_per_game": 185.3,
-      "pass_yards_per_game": 183.7,
-      "turnover_margin": -3
-    }
-  },
+  "record": "8-4",
+  "points_for": 348,
+  "points_against": 291,
+  "average_score_margin": 4.75,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/ohio/",
   "data_url": "https://cfpadvantage.com/public-data/teams/ohio.json"
 }

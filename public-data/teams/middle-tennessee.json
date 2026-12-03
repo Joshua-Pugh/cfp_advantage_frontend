@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Middle Tennessee",
   "full_name": "Middle Tennessee Blue Raiders",
   "season": 2026,
   "conference": "Conference USA",
   "classification": "fbs",
   "tier": "g5",
-  "record": "6-5",
-  "points_for": 296,
-  "points_against": 335,
-  "average_score_margin": -3.5455,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 12.918635,
-    "adv_schedule_strength": 19.691362,
-    "games_before_target": 11,
-    "recent_form": "Stable, Above Baseline",
-    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
-    "talent_yield": -0.5497158379827966,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.377953,
-    "control_finish": 0.895833,
-    "control_denial": 0.671756,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 363,
-      "yards_per_play": 5.79,
-      "points_per_drive": 2.07,
-      "rush_yards_per_game": 154.8,
-      "pass_yards_per_game": 208.2,
-      "turnover_margin": 3
-    }
-  },
+  "record": "7-5",
+  "points_for": 345,
+  "points_against": 370,
+  "average_score_margin": -2.0833,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/middle-tennessee/",
   "data_url": "https://cfpadvantage.com/public-data/teams/middle-tennessee.json"
 }

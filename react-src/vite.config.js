@@ -1,6 +1,6 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import { copyFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { publicDiscoveryPlugin } from "./scripts/generate-discovery.mjs";
 
 export default defineConfig({
@@ -9,7 +9,7 @@ export default defineConfig({
     {
       name: "github-pages-spa-fallback",
       closeBundle() {
-        copyFileSync("dist/index.html", "dist/404.html");
+        writeFileSync("dist/404.html", readFileSync("dist/index.html", "utf8").replace(/\r/g, ""));
       },
     },
     publicDiscoveryPlugin(),

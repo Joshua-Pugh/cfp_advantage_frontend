@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-03T22:25:24.431Z",
+  "game_id": "401869535",
+  "season": 2026,
+  "week": 14,
+  "date": "2026-12-04",
+  "kickoff_at": "2026-12-04T23:00:00.000Z",
+  "game_type": "Non-Conference",
+  "away_team": "Jacksonville State",
+  "away_full_name": "Jacksonville State Gamecocks",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Liberty",
+  "home_full_name": "Liberty Flames",
+  "home_conference": null,
+  "home_ap_rank": 22,
+  "projected_winner": "Liberty Flames",
+  "projected_margin": 18.07,
+  "projection_closeness": 0.1396,
+  "context_label": "Strong Framework Support",
+  "context_note": "Liberty owns support across control, finishing, denial, and finishing resistance.",
+  "matchup_conviction": {
+    "label": "Strong Separation",
+    "note": "Large baseline separation with non-conflicting matchup context. Historically, this game shape has been much harder to overturn.",
+    "historical_model_win_rate": 0.836,
+    "framework_support": {
+      "strength": "Framework Strongly Supports",
+      "support_components": 5,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "Liberty": [
+      "Stronger Control Creation",
+      "More consistent Control Rate",
+      "More efficient Control Finish",
+      "Stronger Control Denial",
+      "Higher Control Drive Shutout Rate",
+      "Higher overall ADV strength",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ],
+    "Jacksonville State": [
+      "Stronger schedule context"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 34.347642,
+    "adv_schedule_strength": 14.118475,
+    "games_before_target": 12,
+    "recent_form": "Stable",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": -0.07462005420860163,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.457364,
+    "control_finish": 0.762712,
+    "control_denial": 0.448529,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 386,
+      "yards_per_play": 6.32,
+      "points_per_drive": 2.44,
+      "rush_yards_per_game": 157.1,
+      "pass_yards_per_game": 228.9,
+      "turnover_margin": -5
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 73.810589,
+    "adv_schedule_strength": 8.914756,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 0.8245567201984906,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.551471,
+    "control_finish": 0.866667,
+    "control_denial": 0.542636,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 446.6,
+      "yards_per_play": 6.94,
+      "points_per_drive": 2.95,
+      "rush_yards_per_game": 229,
+      "pass_yards_per_game": 217.6,
+      "turnover_margin": 6
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401869535/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401869535.json"
+}

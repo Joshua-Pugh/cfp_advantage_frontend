@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "West Virginia",
   "full_name": "West Virginia Mountaineers",
   "season": 2026,
   "conference": "Big 12",
   "classification": "fbs",
   "tier": "power",
-  "record": "5-6",
-  "points_for": 380,
-  "points_against": 382,
-  "average_score_margin": -0.1818,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 50.762817,
-    "adv_schedule_strength": 57.194635,
-    "games_before_target": 11,
-    "recent_form": "Declining",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": -0.3115417725669847,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.453901,
-    "control_finish": 0.90625,
-    "control_denial": 0.526316,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 458.9,
-      "yards_per_play": 6.12,
-      "points_per_drive": 2.65,
-      "rush_yards_per_game": 248.7,
-      "pass_yards_per_game": 210.2,
-      "turnover_margin": 2
-    }
-  },
+  "record": "5-7",
+  "points_for": 408,
+  "points_against": 434,
+  "average_score_margin": -2.1667,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/west-virginia/",
   "data_url": "https://cfpadvantage.com/public-data/teams/west-virginia.json"
 }

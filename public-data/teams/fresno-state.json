@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Fresno State",
   "full_name": "Fresno State Bulldogs",
   "season": 2026,
   "conference": "Pac-12",
   "classification": "fbs",
   "tier": "g5",
-  "record": "6-5",
-  "points_for": 325,
-  "points_against": 264,
-  "average_score_margin": 5.5455,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 47.751309,
-    "adv_schedule_strength": 35.114945,
-    "games_before_target": 11,
-    "recent_form": "Declining",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": 0.3557390550036146,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.41129,
-    "control_finish": 0.941176,
-    "control_denial": 0.484848,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 356.6,
-      "yards_per_play": 5.92,
-      "points_per_drive": 2.39,
-      "rush_yards_per_game": 137.6,
-      "pass_yards_per_game": 219,
-      "turnover_margin": 8
-    }
-  },
+  "record": "6-6",
+  "points_for": 335,
+  "points_against": 302,
+  "average_score_margin": 2.75,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/fresno-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/fresno-state.json"
 }

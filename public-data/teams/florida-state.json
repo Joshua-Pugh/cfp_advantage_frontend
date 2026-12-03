@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Florida State",
   "full_name": "Florida State Seminoles",
   "season": 2026,
   "conference": "ACC",
   "classification": "fbs",
   "tier": "power",
-  "record": "5-6",
-  "points_for": 302,
-  "points_against": 293,
-  "average_score_margin": 0.8182,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 51.466816,
-    "adv_schedule_strength": 52.796361,
-    "games_before_target": 11,
-    "recent_form": "Stable, Below Baseline",
-    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
-    "talent_yield": -0.8099943449410181,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.372093,
-    "control_finish": 0.958333,
-    "control_denial": 0.504065,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 385.3,
-      "yards_per_play": 6.02,
-      "points_per_drive": 2.34,
-      "rush_yards_per_game": 154.7,
-      "pass_yards_per_game": 230.5,
-      "turnover_margin": -9
-    }
-  },
+  "record": "5-7",
+  "points_for": 312,
+  "points_against": 319,
+  "average_score_margin": -0.5833,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/florida-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/florida-state.json"
 }

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Michigan State",
   "full_name": "Michigan State Spartans",
   "season": 2026,
   "conference": "Big Ten",
   "classification": "fbs",
   "tier": "power",
-  "record": "3-8",
-  "points_for": 195,
-  "points_against": 278,
-  "average_score_margin": -7.5455,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 48.896744,
-    "adv_schedule_strength": 69.283107,
-    "games_before_target": 11,
-    "recent_form": "Stable, Below Baseline",
-    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
-    "talent_yield": -0.012673529215510682,
-    "talent_yield_label": "Near Expectation",
-    "control_creation": 0.33913,
-    "control_finish": 0.794872,
-    "control_denial": 0.622951,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 288.3,
-      "yards_per_play": 4.47,
-      "points_per_drive": 1.7,
-      "rush_yards_per_game": 106.5,
-      "pass_yards_per_game": 181.8,
-      "turnover_margin": -5
-    }
-  },
+  "record": "4-8",
+  "points_for": 220,
+  "points_against": 299,
+  "average_score_margin": -6.5833,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/michigan-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/michigan-state.json"
 }

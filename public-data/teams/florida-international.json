@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Florida International",
   "full_name": "Florida International Panthers",
   "season": 2026,
   "conference": "Conference USA",
   "classification": "fbs",
   "tier": "g5",
-  "record": "4-7",
-  "points_for": 214,
-  "points_against": 242,
-  "average_score_margin": -2.5455,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 10.599839,
-    "adv_schedule_strength": 16.781657,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": -0.7251145528207176,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.364407,
-    "control_finish": 0.860465,
-    "control_denial": 0.773723,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 373.8,
-      "yards_per_play": 5.57,
-      "points_per_drive": 1.78,
-      "rush_yards_per_game": 129,
-      "pass_yards_per_game": 244.8,
-      "turnover_margin": -4
-    }
-  },
+  "record": "5-7",
+  "points_for": 242,
+  "points_against": 258,
+  "average_score_margin": -1.3333,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/florida-international/",
   "data_url": "https://cfpadvantage.com/public-data/teams/florida-international.json"
 }

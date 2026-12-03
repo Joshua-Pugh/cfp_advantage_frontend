@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Kentucky",
   "full_name": "Kentucky Wildcats",
   "season": 2026,
   "conference": "SEC",
   "classification": "fbs",
   "tier": "power",
-  "record": "7-4",
-  "points_for": 297,
-  "points_against": 281,
-  "average_score_margin": 1.4545,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 76.082913,
-    "adv_schedule_strength": 70.173822,
-    "games_before_target": 11,
-    "recent_form": "Stable, Below Baseline",
-    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
-    "talent_yield": -0.05402869752050565,
-    "talent_yield_label": "Near Expectation",
-    "control_creation": 0.404959,
-    "control_finish": 0.857143,
-    "control_denial": 0.492857,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 376.4,
-      "yards_per_play": 5.8,
-      "points_per_drive": 2.51,
-      "rush_yards_per_game": 153.8,
-      "pass_yards_per_game": 222.5,
-      "turnover_margin": 7
-    }
-  },
+  "record": "8-4",
+  "points_for": 321,
+  "points_against": 302,
+  "average_score_margin": 1.5833,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/kentucky/",
   "data_url": "https://cfpadvantage.com/public-data/teams/kentucky.json"
 }

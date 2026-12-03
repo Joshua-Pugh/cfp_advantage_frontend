@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Syracuse",
   "full_name": "Syracuse Orange",
   "season": 2026,
   "conference": "ACC",
   "classification": "fbs",
   "tier": "power",
-  "record": "5-6",
-  "points_for": 313,
-  "points_against": 287,
-  "average_score_margin": 2.3636,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 46.468982,
-    "adv_schedule_strength": 44.514437,
-    "games_before_target": 11,
-    "recent_form": "Stable, Below Baseline",
-    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
-    "talent_yield": -0.6599613643543889,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.383459,
-    "control_finish": 0.882353,
-    "control_denial": 0.396552,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 437.3,
-      "yards_per_play": 5.55,
-      "points_per_drive": 2.49,
-      "rush_yards_per_game": 152.2,
-      "pass_yards_per_game": 285.1,
-      "turnover_margin": 2
-    }
-  },
+  "record": "5-7",
+  "points_for": 330,
+  "points_against": 339,
+  "average_score_margin": -0.75,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/syracuse/",
   "data_url": "https://cfpadvantage.com/public-data/teams/syracuse.json"
 }

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Boston College",
   "full_name": "Boston College Eagles",
   "season": 2026,
   "conference": "ACC",
   "classification": "fbs",
   "tier": "power",
-  "record": "5-6",
-  "points_for": 231,
-  "points_against": 299,
-  "average_score_margin": -6.1818,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 26.777207,
-    "adv_schedule_strength": 46.027207,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
-    "talent_yield": -0.6367204885683635,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.312,
-    "control_finish": 0.846154,
-    "control_denial": 0.428571,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 336.2,
-      "yards_per_play": 5.36,
-      "points_per_drive": 1.76,
-      "rush_yards_per_game": 167.8,
-      "pass_yards_per_game": 168.4,
-      "turnover_margin": 1
-    }
-  },
+  "record": "5-7",
+  "points_for": 242,
+  "points_against": 344,
+  "average_score_margin": -8.5,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/boston-college/",
   "data_url": "https://cfpadvantage.com/public-data/teams/boston-college.json"
 }

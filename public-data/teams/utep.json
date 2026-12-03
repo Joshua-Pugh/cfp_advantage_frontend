@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "UTEP",
   "full_name": "UTEP Miners",
   "season": 2026,
   "conference": "Mountain West",
   "classification": "fbs",
   "tier": "g5",
-  "record": "1-10",
-  "points_for": 145,
-  "points_against": 388,
-  "average_score_margin": -22.0909,
-  "current_pregame_profile": {
-    "pregame_adv_rating": -22.520728,
-    "adv_schedule_strength": 35.956545,
-    "games_before_target": 11,
-    "recent_form": "Stable",
-    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
-    "talent_yield": -1.5857987850579336,
-    "talent_yield_label": "Well Below Expectation",
-    "control_creation": 0.269841,
-    "control_finish": 0.588235,
-    "control_denial": 0.694215,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 268.3,
-      "yards_per_play": 4.85,
-      "points_per_drive": 0.87,
-      "rush_yards_per_game": 137.2,
-      "pass_yards_per_game": 131.1,
-      "turnover_margin": -4
-    }
-  },
+  "record": "1-11",
+  "points_for": 169,
+  "points_against": 419,
+  "average_score_margin": -20.8333,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/utep/",
   "data_url": "https://cfpadvantage.com/public-data/teams/utep.json"
 }

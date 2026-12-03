@@ -1,17 +1,17 @@
 {
   "name": "CFP Advantage Public Model Record",
-  "generated_at": "2026-11-26T00:53:29.945Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "season": 2026,
   "current_season": {
     "scope": "2026 development validation",
-    "updated_at": "2026-11-23T22:08:19.986020+00:00",
+    "updated_at": "2026-12-03T22:14:34.404103+00:00",
     "update_policy": "Updated after certified weekly receipts are published and graded; this is not a live scoreboard.",
     "summary": {
-      "games_published": 762,
-      "games_graded": 693,
-      "games_pending": 69,
-      "winner_accuracy": 0.708514,
-      "margin_mae": 12.80185
+      "games_published": 772,
+      "games_graded": 762,
+      "games_pending": 10,
+      "winner_accuracy": 0.707349,
+      "margin_mae": 12.734097
     },
     "weeks": [
       {
@@ -165,8 +165,20 @@
         "publication_status": "final-public",
         "receipt_version": 1,
         "games_published": 69,
+        "games_graded": 69,
+        "games_pending": 0,
+        "winner_accuracy": 0.695652,
+        "margin_mae": 12.053617
+      },
+      {
+        "week": 14,
+        "published_at_utc": "2026-12-03T22:14:34.404103+00:00",
+        "run_label": "manual-sunday-2026-week-13-to-14",
+        "publication_status": "final-public",
+        "receipt_version": 1,
+        "games_published": 10,
         "games_graded": 0,
-        "games_pending": 69
+        "games_pending": 10
       }
     ],
     "specification_note": "The 2026 specification changed prospectively beginning with Week 4 after rating defects were identified. Weeks 1-3 remain preserved as originally published. Clean prospective validation restarts in 2027."

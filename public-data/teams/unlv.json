@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "UNLV",
   "full_name": "UNLV Rebels",
   "season": 2026,
   "conference": "Mountain West",
   "classification": "fbs",
   "tier": "g5",
-  "record": "7-4",
-  "points_for": 280,
-  "points_against": 270,
-  "average_score_margin": 0.9091,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 26.175835,
-    "adv_schedule_strength": 25.698563,
-    "games_before_target": 11,
-    "recent_form": "Stable",
-    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
-    "talent_yield": -0.7798131512347352,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.365672,
-    "control_finish": 0.816327,
-    "control_denial": 0.694656,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 368.1,
-      "yards_per_play": 5.65,
-      "points_per_drive": 1.9,
-      "rush_yards_per_game": 166.6,
-      "pass_yards_per_game": 201.5,
-      "turnover_margin": -3
-    }
-  },
+  "record": "8-4",
+  "points_for": 314,
+  "points_against": 284,
+  "average_score_margin": 2.5,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/unlv/",
   "data_url": "https://cfpadvantage.com/public-data/teams/unlv.json"
 }

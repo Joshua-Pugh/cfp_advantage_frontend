@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Marshall",
   "full_name": "Marshall Thundering Herd",
   "season": 2026,
   "conference": "Sun Belt",
   "classification": "fbs",
   "tier": "g5",
-  "record": "6-5",
-  "points_for": 245,
-  "points_against": 334,
-  "average_score_margin": -8.0909,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 17.769995,
-    "adv_schedule_strength": 21.860904,
-    "games_before_target": 11,
-    "recent_form": "Cooling, Still Above Baseline",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": 0.0852291584469489,
-    "talent_yield_label": "Near Expectation",
-    "control_creation": 0.4,
-    "control_finish": 0.714286,
-    "control_denial": 0.679389,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 383.9,
-      "yards_per_play": 5.59,
-      "points_per_drive": 1.72,
-      "rush_yards_per_game": 173.4,
-      "pass_yards_per_game": 210.5,
-      "turnover_margin": -5
-    }
-  },
+  "record": "7-5",
+  "points_for": 272,
+  "points_against": 351,
+  "average_score_margin": -6.5833,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/marshall/",
   "data_url": "https://cfpadvantage.com/public-data/teams/marshall.json"
 }

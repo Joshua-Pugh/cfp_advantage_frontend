@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Charlotte",
   "full_name": "Charlotte 49ers",
   "season": 2026,
   "conference": "American Athletic",
   "classification": "fbs",
   "tier": "g5",
-  "record": "1-10",
-  "points_for": 207,
-  "points_against": 404,
-  "average_score_margin": -17.9091,
-  "current_pregame_profile": {
-    "pregame_adv_rating": -18.006032,
-    "adv_schedule_strength": 32.255332,
-    "games_before_target": 11,
-    "recent_form": "Cooling, Still Above Baseline",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": -1.279210670909932,
-    "talent_yield_label": "Well Below Expectation",
-    "control_creation": 0.257353,
-    "control_finish": 0.857143,
-    "control_denial": 0.53913,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 302.2,
-      "yards_per_play": 5,
-      "points_per_drive": 1.82,
-      "rush_yards_per_game": 114.9,
-      "pass_yards_per_game": 187.3,
-      "turnover_margin": -4
-    }
-  },
+  "record": "1-11",
+  "points_for": 233,
+  "points_against": 432,
+  "average_score_margin": -16.5833,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/charlotte/",
   "data_url": "https://cfpadvantage.com/public-data/teams/charlotte.json"
 }

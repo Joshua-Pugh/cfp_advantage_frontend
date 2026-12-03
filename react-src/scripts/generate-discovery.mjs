@@ -204,7 +204,7 @@ export function publicDiscoveryPlugin() {
     apply: "build",
     async closeBundle() {
       const distDir = path.resolve("dist");
-      const baseHtml = await readFile(path.join(distDir, "index.html"), "utf8");
+      const baseHtml = (await readFile(path.join(distDir, "index.html"), "utf8")).replace(/\r\n?/g, "\n");
       const generatedAt = new Date().toISOString();
 
       const seasonsPayload = await fetchJson("/api/seasons");

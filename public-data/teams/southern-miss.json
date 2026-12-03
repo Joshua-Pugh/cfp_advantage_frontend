@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-11-23T23:06:49.595Z",
+  "generated_at": "2026-12-03T22:25:24.431Z",
   "team": "Southern Miss",
   "full_name": "Southern Miss Golden Eagles",
   "season": 2026,
   "conference": "Sun Belt",
   "classification": "fbs",
   "tier": "g5",
-  "record": "3-8",
-  "points_for": 304,
-  "points_against": 405,
-  "average_score_margin": -9.1818,
-  "current_pregame_profile": {
-    "pregame_adv_rating": -1.719581,
-    "adv_schedule_strength": 26.303147,
-    "games_before_target": 11,
-    "recent_form": "Declining",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": -0.6196564935173395,
-    "talent_yield_label": "Below Expectation",
-    "control_creation": 0.321918,
-    "control_finish": 0.851064,
-    "control_denial": 0.809859,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 397.4,
-      "yards_per_play": 5.64,
-      "points_per_drive": 1.99,
-      "rush_yards_per_game": 157.5,
-      "pass_yards_per_game": 239.9,
-      "turnover_margin": -4
-    }
-  },
+  "record": "4-8",
+  "points_for": 331,
+  "points_against": 415,
+  "average_score_margin": -7,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/southern-miss/",
   "data_url": "https://cfpadvantage.com/public-data/teams/southern-miss.json"
 }
