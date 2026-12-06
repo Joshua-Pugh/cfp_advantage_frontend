@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "North Dakota State",
   "full_name": "North Dakota State Bison",
   "season": 2026,
   "conference": "Mountain West",
   "classification": "fbs",
   "tier": "g5",
-  "record": "10-2",
-  "points_for": 343,
-  "points_against": 176,
-  "average_score_margin": 13.9167,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 53.346436,
-    "adv_schedule_strength": 8.075603,
-    "games_before_target": 12,
-    "recent_form": "Declining",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": 1.344201389796931,
-    "talent_yield_label": "Well Above Expectation",
-    "control_creation": 0.385185,
-    "control_finish": 0.807692,
-    "control_denial": 0.564286,
-    "comparison_stats": {
-      "games_available": 12,
-      "yards_per_game": 347.7,
-      "yards_per_play": 5.43,
-      "points_per_drive": 2.31,
-      "rush_yards_per_game": 151.7,
-      "pass_yards_per_game": 196,
-      "turnover_margin": 13
-    }
-  },
+  "record": "10-3",
+  "points_for": 370,
+  "points_against": 206,
+  "average_score_margin": 12.6154,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/north-dakota-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/north-dakota-state.json"
 }

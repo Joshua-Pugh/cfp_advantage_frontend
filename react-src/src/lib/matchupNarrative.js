@@ -44,6 +44,7 @@ function joinReasons(reasons) {
 }
 
 export function matchupNarrative(matchup) {
+  if(matchup?.cfp_live)return {why:`The frozen Fair Line favors ${matchup.projected_winner} after opponent and venue adjustment.`,risk:"Playoff outcomes remain uncertain; live personnel adjustments are not included in this frozen forecast.",conviction:"Frozen CFP forecast"};
   const side = projectedSide(matchup);
   const winner = matchup?.projected_winner_full_name || matchup?.projected_winner || "The projected winner";
   if (!side) {

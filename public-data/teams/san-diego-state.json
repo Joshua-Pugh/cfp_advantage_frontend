@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "San Diego State",
   "full_name": "San Diego State Aztecs",
   "season": 2026,
   "conference": "Pac-12",
   "classification": "fbs",
   "tier": "g5",
-  "record": "6-6",
-  "points_for": 304,
-  "points_against": 362,
-  "average_score_margin": -4.8333,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 34.532448,
-    "adv_schedule_strength": 40.761615,
-    "games_before_target": 12,
-    "recent_form": "Cooling, Still Above Baseline",
-    "recent_form_note": "Recent ADV has declined with manageable volatility.",
-    "talent_yield": 0.37612738944987234,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.360544,
-    "control_finish": 0.886792,
-    "control_denial": 0.432836,
-    "comparison_stats": {
-      "games_available": 12,
-      "yards_per_game": 329.9,
-      "yards_per_play": 5.24,
-      "points_per_drive": 1.79,
-      "rush_yards_per_game": 158.9,
-      "pass_yards_per_game": 171,
-      "turnover_margin": -1
-    }
-  },
+  "record": "6-7",
+  "points_for": 321,
+  "points_against": 390,
+  "average_score_margin": -5.3077,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/san-diego-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/san-diego-state.json"
 }

@@ -1,0 +1,4698 @@
+{
+  "official_tree": [
+    {
+      "game_key": "first-5-12",
+      "round_name": "cfp_first_round",
+      "team_a": {
+        "team": "Texas",
+        "seed": 5,
+        "display": "Texas"
+      },
+      "team_b": {
+        "team": "Boise State",
+        "seed": 12,
+        "display": "Boise State"
+      },
+      "probability": {
+        "team_a": "Texas",
+        "team_b": "Boise State",
+        "projected_margin_team_a": 6.737558832511834,
+        "favorite": "Texas",
+        "team_a_win_probability": 0.580163,
+        "team_b_win_probability": 0.419837,
+        "favorite_win_probability": 0.580163,
+        "upset_risk": 0.419837,
+        "winner_confidence_bucket": "3-7",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Higher seed campus",
+      "diagnostic": {
+        "team_a": {
+          "team": "Texas",
+          "seed": 5,
+          "adv_srs": 111.04721970955555,
+          "adv_srs_rank": 4,
+          "adv_schedule_rating": 80.04721969968021,
+          "control_profile": {
+            "team": "Texas",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Average",
+                "percentile": 46.01,
+                "value": 0.38961038961038963
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.7261146496815287
+              },
+              "control_finish": {
+                "label": "Above Average",
+                "percentile": 74.64,
+                "value": 0.9
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.3023255813953488
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 48.19,
+                "value": 2.1103896103896105
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 1.0318471337579616
+              }
+            },
+            "control_rate": 0.438525,
+            "offensive_drives": 154.0,
+            "defensive_drives": 157.0,
+            "creation_waste": 0.6103896103896104,
+            "finish_waste": 0.09999999999999998,
+            "talent_yield": {
+              "label": "Near Expectation"
+            },
+            "recent_form": {
+              "label": "Stable, Below Baseline"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Boise State",
+          "seed": 12,
+          "adv_srs": 89.74608866236919,
+          "adv_srs_rank": 17,
+          "adv_schedule_rating": 40.707627114691086,
+          "control_profile": {
+            "team": "Boise State",
+            "available": true,
+            "identity": "Control Creation Team",
+            "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 0.5625
+              },
+              "control_denial": {
+                "label": "Average",
+                "percentile": 43.12,
+                "value": 0.619718309859155
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 75.72,
+                "value": 0.9012345679012346
+              },
+              "control_drive_shutout": {
+                "label": "Limited",
+                "percentile": 22.1,
+                "value": 0.11111111111111116
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 3.166666666666667
+              },
+              "defensive_control_production_allowed": {
+                "label": "Developing",
+                "percentile": 35.87,
+                "value": 2.0915492957746475
+              }
+            },
+            "control_rate": 0.518936,
+            "offensive_drives": 144.0,
+            "defensive_drives": 142.0,
+            "creation_waste": 0.4375,
+            "finish_waste": 0.09876543209876543,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving, Still Below Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "first-8-9",
+      "round_name": "cfp_first_round",
+      "team_a": {
+        "team": "BYU",
+        "seed": 8,
+        "display": "BYU"
+      },
+      "team_b": {
+        "team": "Indiana",
+        "seed": 9,
+        "display": "Indiana"
+      },
+      "probability": {
+        "team_a": "BYU",
+        "team_b": "Indiana",
+        "projected_margin_team_a": 6.208015239980696,
+        "favorite": "BYU",
+        "team_a_win_probability": 0.580163,
+        "team_b_win_probability": 0.419837,
+        "favorite_win_probability": 0.580163,
+        "upset_risk": 0.419837,
+        "winner_confidence_bucket": "3-7",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Higher seed campus",
+      "diagnostic": {
+        "team_a": {
+          "team": "BYU",
+          "seed": 8,
+          "adv_srs": 92.50038448197176,
+          "adv_srs_rank": 14,
+          "adv_schedule_rating": 60.15663447334572,
+          "control_profile": {
+            "team": "BYU",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 82.25,
+                "value": 0.47761194029850745
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 86.59,
+                "value": 0.7111111111111111
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 46.01,
+                "value": 0.859375
+              },
+              "control_drive_shutout": {
+                "label": "Above Average",
+                "percentile": 70.65,
+                "value": 0.17948717948717952
+              },
+              "control_production": {
+                "label": "Strong",
+                "percentile": 80.07,
+                "value": 2.5970149253731343
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 85.14,
+                "value": 1.385185185185185
+              }
+            },
+            "control_rate": 0.476415,
+            "offensive_drives": 134.0,
+            "defensive_drives": 135.0,
+            "creation_waste": 0.5223880597014925,
+            "finish_waste": 0.140625,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving, Still Below Baseline"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Indiana",
+          "seed": 9,
+          "adv_srs": 98.37160068329942,
+          "adv_srs_rank": 9,
+          "adv_schedule_rating": 49.361985288840145,
+          "control_profile": {
+            "team": "Indiana",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 80.8,
+                "value": 0.4675324675324675
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 93.12,
+                "value": 0.738562091503268
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 90.22,
+                "value": 0.9166666666666666
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 91.67,
+                "value": 0.22499999999999998
+              },
+              "control_production": {
+                "label": "Strong",
+                "percentile": 77.9,
+                "value": 2.538961038961039
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 96.01,
+                "value": 1.071895424836601
+              }
+            },
+            "control_rate": 0.440265,
+            "offensive_drives": 154.0,
+            "defensive_drives": 153.0,
+            "creation_waste": 0.5324675324675325,
+            "finish_waste": 0.08333333333333337,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving, Still Below Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "first-6-11",
+      "round_name": "cfp_first_round",
+      "team_a": {
+        "team": "Tennessee",
+        "seed": 6,
+        "display": "Tennessee"
+      },
+      "team_b": {
+        "team": "Iowa",
+        "seed": 11,
+        "display": "Iowa"
+      },
+      "probability": {
+        "team_a": "Tennessee",
+        "team_b": "Iowa",
+        "projected_margin_team_a": 8.623673207425966,
+        "favorite": "Tennessee",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Higher seed campus",
+      "diagnostic": {
+        "team_a": {
+          "team": "Tennessee",
+          "seed": 6,
+          "adv_srs": 112.30736164152543,
+          "adv_srs_rank": 3,
+          "adv_schedule_rating": 60.328194966091786,
+          "control_profile": {
+            "team": "Tennessee",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Above Average",
+                "percentile": 62.68,
+                "value": 0.42
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.78
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 55.07,
+                "value": 0.873015873015873
+              },
+              "control_drive_shutout": {
+                "label": "Above Average",
+                "percentile": 72.46,
+                "value": 0.18181818181818177
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 55.43,
+                "value": 2.1666666666666665
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 0.9333333333333331
+              }
+            },
+            "control_rate": 0.444788,
+            "offensive_drives": 150.0,
+            "defensive_drives": 150.0,
+            "creation_waste": 0.5800000000000001,
+            "finish_waste": 0.12698412698412698,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Cooling, Still Above Baseline"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Iowa",
+          "seed": 11,
+          "adv_srs": 94.19912301394214,
+          "adv_srs_rank": 13,
+          "adv_schedule_rating": 52.74078967097483,
+          "control_profile": {
+            "team": "Iowa",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Above Average",
+                "percentile": 64.13,
+                "value": 0.4264705882352941
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 0.7664233576642336
+              },
+              "control_finish": {
+                "label": "Developing",
+                "percentile": 35.51,
+                "value": 0.8448275862068966
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 0.28125
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 54.71,
+                "value": 2.1470588235294117
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.9562043795620435
+              }
+            },
+            "control_rate": 0.452787,
+            "offensive_drives": 136.0,
+            "defensive_drives": 137.0,
+            "creation_waste": 0.5735294117647058,
+            "finish_waste": 0.15517241379310343,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Stable"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "first-7-10",
+      "round_name": "cfp_first_round",
+      "team_a": {
+        "team": "Miami",
+        "seed": 7,
+        "display": "Miami"
+      },
+      "team_b": {
+        "team": "Texas Tech",
+        "seed": 10,
+        "display": "Texas Tech"
+      },
+      "probability": {
+        "team_a": "Miami",
+        "team_b": "Texas Tech",
+        "projected_margin_team_a": 14.44630415359746,
+        "favorite": "Miami",
+        "team_a_win_probability": 0.788796,
+        "team_b_win_probability": 0.21120399999999995,
+        "favorite_win_probability": 0.788796,
+        "upset_risk": 0.21120399999999995,
+        "winner_confidence_bucket": "14-21",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Higher seed campus",
+      "diagnostic": {
+        "team_a": {
+          "team": "Miami",
+          "seed": 7,
+          "adv_srs": 94.21517285619608,
+          "adv_srs_rank": 12,
+          "adv_schedule_rating": 48.494019001235195,
+          "control_profile": {
+            "team": "Miami",
+            "available": true,
+            "identity": "Control Creation Team",
+            "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.5902777777777778
+              },
+              "control_denial": {
+                "label": "Average",
+                "percentile": 44.57,
+                "value": 0.625
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.9176470588235294
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.2222222222222222
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 3.5069444444444446
+              },
+              "defensive_control_production_allowed": {
+                "label": "Above Average",
+                "percentile": 63.41,
+                "value": 1.7222222222222223
+              }
+            },
+            "control_rate": 0.517034,
+            "offensive_drives": 144.0,
+            "defensive_drives": 144.0,
+            "creation_waste": 0.4097222222222222,
+            "finish_waste": 0.08235294117647063,
+            "talent_yield": {
+              "label": "Near Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Texas Tech",
+          "seed": 10,
+          "adv_srs": 95.6950085079201,
+          "adv_srs_rank": 10,
+          "adv_schedule_rating": 61.82962388396384,
+          "control_profile": {
+            "team": "Texas Tech",
+            "available": true,
+            "identity": "Conversion-Driven Profile",
+            "summary": "Conversion-Driven Profile. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Above Average",
+                "percentile": 67.75,
+                "value": 0.4327485380116959
+              },
+              "control_denial": {
+                "label": "Above Average",
+                "percentile": 65.58,
+                "value": 0.6573033707865168
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 80.07,
+                "value": 0.9054054054054054
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 88.04,
+                "value": 0.21311475409836067
+              },
+              "control_production": {
+                "label": "Above Average",
+                "percentile": 67.75,
+                "value": 2.3625730994152048
+              },
+              "defensive_control_production_allowed": {
+                "label": "Above Average",
+                "percentile": 70.65,
+                "value": 1.6348314606741576
+              }
+            },
+            "control_rate": 0.446766,
+            "offensive_drives": 171.0,
+            "defensive_drives": 178.0,
+            "creation_waste": 0.5672514619883041,
+            "finish_waste": 0.09459459459459463,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "quarter-1",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Georgia",
+        "seed": 1,
+        "display": "Georgia"
+      },
+      "team_b": {
+        "team": null,
+        "seed": null,
+        "display": "Winner of 8 / 9"
+      },
+      "probability": null,
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": false,
+      "venue": "Neutral site"
+    },
+    {
+      "game_key": "quarter-4",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Wake Forest",
+        "seed": 4,
+        "display": "Wake Forest"
+      },
+      "team_b": {
+        "team": null,
+        "seed": null,
+        "display": "Winner of 5 / 12"
+      },
+      "probability": null,
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": false,
+      "venue": "Neutral site"
+    },
+    {
+      "game_key": "quarter-2",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Utah",
+        "seed": 2,
+        "display": "Utah"
+      },
+      "team_b": {
+        "team": null,
+        "seed": null,
+        "display": "Winner of 7 / 10"
+      },
+      "probability": null,
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": false,
+      "venue": "Neutral site"
+    },
+    {
+      "game_key": "quarter-3",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Notre Dame",
+        "seed": 3,
+        "display": "Notre Dame"
+      },
+      "team_b": {
+        "team": null,
+        "seed": null,
+        "display": "Winner of 6 / 11"
+      },
+      "probability": null,
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": false,
+      "venue": "Neutral site"
+    },
+    {
+      "game_key": "semi-1",
+      "round_name": "cfp_semifinal",
+      "team_a": {
+        "team": null,
+        "display": "Winner of quarterfinal 1"
+      },
+      "team_b": {
+        "team": null,
+        "display": "Winner of quarterfinal 2"
+      },
+      "probability": null,
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": false,
+      "venue": "Neutral site"
+    },
+    {
+      "game_key": "semi-2",
+      "round_name": "cfp_semifinal",
+      "team_a": {
+        "team": null,
+        "display": "Winner of quarterfinal 3"
+      },
+      "team_b": {
+        "team": null,
+        "display": "Winner of quarterfinal 4"
+      },
+      "probability": null,
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": false,
+      "venue": "Neutral site"
+    },
+    {
+      "game_key": "final",
+      "round_name": "national_championship",
+      "team_a": {
+        "team": null,
+        "display": "Winner of semifinal 1"
+      },
+      "team_b": {
+        "team": null,
+        "display": "Winner of semifinal 2"
+      },
+      "probability": null,
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": false,
+      "venue": "Neutral site"
+    }
+  ],
+  "projected_tree": [
+    {
+      "game_key": "first-5-12",
+      "round_name": "cfp_first_round",
+      "team_a": {
+        "team": "Texas",
+        "seed": 5,
+        "display": "Texas"
+      },
+      "team_b": {
+        "team": "Boise State",
+        "seed": 12,
+        "display": "Boise State"
+      },
+      "probability": {
+        "team_a": "Texas",
+        "team_b": "Boise State",
+        "projected_margin_team_a": 6.737558832511834,
+        "favorite": "Texas",
+        "team_a_win_probability": 0.580163,
+        "team_b_win_probability": 0.419837,
+        "favorite_win_probability": 0.580163,
+        "upset_risk": 0.419837,
+        "winner_confidence_bucket": "3-7",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Higher seed campus",
+      "diagnostic": {
+        "team_a": {
+          "team": "Texas",
+          "seed": 5,
+          "adv_srs": 111.04721970955555,
+          "adv_srs_rank": 4,
+          "adv_schedule_rating": 80.04721969968021,
+          "control_profile": {
+            "team": "Texas",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Average",
+                "percentile": 46.01,
+                "value": 0.38961038961038963
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.7261146496815287
+              },
+              "control_finish": {
+                "label": "Above Average",
+                "percentile": 74.64,
+                "value": 0.9
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.3023255813953488
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 48.19,
+                "value": 2.1103896103896105
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 1.0318471337579616
+              }
+            },
+            "control_rate": 0.438525,
+            "offensive_drives": 154.0,
+            "defensive_drives": 157.0,
+            "creation_waste": 0.6103896103896104,
+            "finish_waste": 0.09999999999999998,
+            "talent_yield": {
+              "label": "Near Expectation"
+            },
+            "recent_form": {
+              "label": "Stable, Below Baseline"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Boise State",
+          "seed": 12,
+          "adv_srs": 89.74608866236919,
+          "adv_srs_rank": 17,
+          "adv_schedule_rating": 40.707627114691086,
+          "control_profile": {
+            "team": "Boise State",
+            "available": true,
+            "identity": "Control Creation Team",
+            "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 0.5625
+              },
+              "control_denial": {
+                "label": "Average",
+                "percentile": 43.12,
+                "value": 0.619718309859155
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 75.72,
+                "value": 0.9012345679012346
+              },
+              "control_drive_shutout": {
+                "label": "Limited",
+                "percentile": 22.1,
+                "value": 0.11111111111111116
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 3.166666666666667
+              },
+              "defensive_control_production_allowed": {
+                "label": "Developing",
+                "percentile": 35.87,
+                "value": 2.0915492957746475
+              }
+            },
+            "control_rate": 0.518936,
+            "offensive_drives": 144.0,
+            "defensive_drives": 142.0,
+            "creation_waste": 0.4375,
+            "finish_waste": 0.09876543209876543,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving, Still Below Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "first-8-9",
+      "round_name": "cfp_first_round",
+      "team_a": {
+        "team": "BYU",
+        "seed": 8,
+        "display": "BYU"
+      },
+      "team_b": {
+        "team": "Indiana",
+        "seed": 9,
+        "display": "Indiana"
+      },
+      "probability": {
+        "team_a": "BYU",
+        "team_b": "Indiana",
+        "projected_margin_team_a": 6.208015239980696,
+        "favorite": "BYU",
+        "team_a_win_probability": 0.580163,
+        "team_b_win_probability": 0.419837,
+        "favorite_win_probability": 0.580163,
+        "upset_risk": 0.419837,
+        "winner_confidence_bucket": "3-7",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Higher seed campus",
+      "diagnostic": {
+        "team_a": {
+          "team": "BYU",
+          "seed": 8,
+          "adv_srs": 92.50038448197176,
+          "adv_srs_rank": 14,
+          "adv_schedule_rating": 60.15663447334572,
+          "control_profile": {
+            "team": "BYU",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 82.25,
+                "value": 0.47761194029850745
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 86.59,
+                "value": 0.7111111111111111
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 46.01,
+                "value": 0.859375
+              },
+              "control_drive_shutout": {
+                "label": "Above Average",
+                "percentile": 70.65,
+                "value": 0.17948717948717952
+              },
+              "control_production": {
+                "label": "Strong",
+                "percentile": 80.07,
+                "value": 2.5970149253731343
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 85.14,
+                "value": 1.385185185185185
+              }
+            },
+            "control_rate": 0.476415,
+            "offensive_drives": 134.0,
+            "defensive_drives": 135.0,
+            "creation_waste": 0.5223880597014925,
+            "finish_waste": 0.140625,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving, Still Below Baseline"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Indiana",
+          "seed": 9,
+          "adv_srs": 98.37160068329942,
+          "adv_srs_rank": 9,
+          "adv_schedule_rating": 49.361985288840145,
+          "control_profile": {
+            "team": "Indiana",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 80.8,
+                "value": 0.4675324675324675
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 93.12,
+                "value": 0.738562091503268
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 90.22,
+                "value": 0.9166666666666666
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 91.67,
+                "value": 0.22499999999999998
+              },
+              "control_production": {
+                "label": "Strong",
+                "percentile": 77.9,
+                "value": 2.538961038961039
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 96.01,
+                "value": 1.071895424836601
+              }
+            },
+            "control_rate": 0.440265,
+            "offensive_drives": 154.0,
+            "defensive_drives": 153.0,
+            "creation_waste": 0.5324675324675325,
+            "finish_waste": 0.08333333333333337,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving, Still Below Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "first-6-11",
+      "round_name": "cfp_first_round",
+      "team_a": {
+        "team": "Tennessee",
+        "seed": 6,
+        "display": "Tennessee"
+      },
+      "team_b": {
+        "team": "Iowa",
+        "seed": 11,
+        "display": "Iowa"
+      },
+      "probability": {
+        "team_a": "Tennessee",
+        "team_b": "Iowa",
+        "projected_margin_team_a": 8.623673207425966,
+        "favorite": "Tennessee",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Higher seed campus",
+      "diagnostic": {
+        "team_a": {
+          "team": "Tennessee",
+          "seed": 6,
+          "adv_srs": 112.30736164152543,
+          "adv_srs_rank": 3,
+          "adv_schedule_rating": 60.328194966091786,
+          "control_profile": {
+            "team": "Tennessee",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Above Average",
+                "percentile": 62.68,
+                "value": 0.42
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.78
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 55.07,
+                "value": 0.873015873015873
+              },
+              "control_drive_shutout": {
+                "label": "Above Average",
+                "percentile": 72.46,
+                "value": 0.18181818181818177
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 55.43,
+                "value": 2.1666666666666665
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 0.9333333333333331
+              }
+            },
+            "control_rate": 0.444788,
+            "offensive_drives": 150.0,
+            "defensive_drives": 150.0,
+            "creation_waste": 0.5800000000000001,
+            "finish_waste": 0.12698412698412698,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Cooling, Still Above Baseline"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Iowa",
+          "seed": 11,
+          "adv_srs": 94.19912301394214,
+          "adv_srs_rank": 13,
+          "adv_schedule_rating": 52.74078967097483,
+          "control_profile": {
+            "team": "Iowa",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Above Average",
+                "percentile": 64.13,
+                "value": 0.4264705882352941
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 0.7664233576642336
+              },
+              "control_finish": {
+                "label": "Developing",
+                "percentile": 35.51,
+                "value": 0.8448275862068966
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 0.28125
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 54.71,
+                "value": 2.1470588235294117
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.9562043795620435
+              }
+            },
+            "control_rate": 0.452787,
+            "offensive_drives": 136.0,
+            "defensive_drives": 137.0,
+            "creation_waste": 0.5735294117647058,
+            "finish_waste": 0.15517241379310343,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Stable"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "first-7-10",
+      "round_name": "cfp_first_round",
+      "team_a": {
+        "team": "Miami",
+        "seed": 7,
+        "display": "Miami"
+      },
+      "team_b": {
+        "team": "Texas Tech",
+        "seed": 10,
+        "display": "Texas Tech"
+      },
+      "probability": {
+        "team_a": "Miami",
+        "team_b": "Texas Tech",
+        "projected_margin_team_a": 14.44630415359746,
+        "favorite": "Miami",
+        "team_a_win_probability": 0.788796,
+        "team_b_win_probability": 0.21120399999999995,
+        "favorite_win_probability": 0.788796,
+        "upset_risk": 0.21120399999999995,
+        "winner_confidence_bucket": "14-21",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Higher seed campus",
+      "diagnostic": {
+        "team_a": {
+          "team": "Miami",
+          "seed": 7,
+          "adv_srs": 94.21517285619608,
+          "adv_srs_rank": 12,
+          "adv_schedule_rating": 48.494019001235195,
+          "control_profile": {
+            "team": "Miami",
+            "available": true,
+            "identity": "Control Creation Team",
+            "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.5902777777777778
+              },
+              "control_denial": {
+                "label": "Average",
+                "percentile": 44.57,
+                "value": 0.625
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.9176470588235294
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.2222222222222222
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 3.5069444444444446
+              },
+              "defensive_control_production_allowed": {
+                "label": "Above Average",
+                "percentile": 63.41,
+                "value": 1.7222222222222223
+              }
+            },
+            "control_rate": 0.517034,
+            "offensive_drives": 144.0,
+            "defensive_drives": 144.0,
+            "creation_waste": 0.4097222222222222,
+            "finish_waste": 0.08235294117647063,
+            "talent_yield": {
+              "label": "Near Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Texas Tech",
+          "seed": 10,
+          "adv_srs": 95.6950085079201,
+          "adv_srs_rank": 10,
+          "adv_schedule_rating": 61.82962388396384,
+          "control_profile": {
+            "team": "Texas Tech",
+            "available": true,
+            "identity": "Conversion-Driven Profile",
+            "summary": "Conversion-Driven Profile. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Above Average",
+                "percentile": 67.75,
+                "value": 0.4327485380116959
+              },
+              "control_denial": {
+                "label": "Above Average",
+                "percentile": 65.58,
+                "value": 0.6573033707865168
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 80.07,
+                "value": 0.9054054054054054
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 88.04,
+                "value": 0.21311475409836067
+              },
+              "control_production": {
+                "label": "Above Average",
+                "percentile": 67.75,
+                "value": 2.3625730994152048
+              },
+              "defensive_control_production_allowed": {
+                "label": "Above Average",
+                "percentile": 70.65,
+                "value": 1.6348314606741576
+              }
+            },
+            "control_rate": 0.446766,
+            "offensive_drives": 171.0,
+            "defensive_drives": 178.0,
+            "creation_waste": 0.5672514619883041,
+            "finish_waste": 0.09459459459459463,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "quarter-1",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Georgia",
+        "seed": 1,
+        "display": "Georgia"
+      },
+      "team_b": {
+        "team": "BYU",
+        "seed": 8,
+        "display": "BYU"
+      },
+      "probability": {
+        "team_a": "Georgia",
+        "team_b": "BYU",
+        "projected_margin_team_a": 17.891690710493503,
+        "favorite": "Georgia",
+        "team_a_win_probability": 0.788796,
+        "team_b_win_probability": 0.21120399999999995,
+        "favorite_win_probability": 0.788796,
+        "upset_risk": 0.21120399999999995,
+        "winner_confidence_bucket": "14-21",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Georgia",
+          "seed": 1,
+          "adv_srs": 130.97671012073232,
+          "adv_srs_rank": 1,
+          "adv_schedule_rating": 57.89978703484406,
+          "control_profile": {
+            "team": "Georgia",
+            "available": true,
+            "identity": "Complete Control Team",
+            "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 95.29,
+                "value": 0.5540540540540541
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 90.22,
+                "value": 0.7248322147651007
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 77.17,
+                "value": 0.9024390243902439
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.31707317073170727
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 3.2837837837837838
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 94.57,
+                "value": 1.1140939597315433
+              }
+            },
+            "control_rate": 0.538293,
+            "offensive_drives": 148.0,
+            "defensive_drives": 149.0,
+            "creation_waste": 0.44594594594594594,
+            "finish_waste": 0.09756097560975607,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving"
+            }
+          }
+        },
+        "team_b": {
+          "team": "BYU",
+          "seed": 8,
+          "adv_srs": 92.50038448197176,
+          "adv_srs_rank": 14,
+          "adv_schedule_rating": 60.15663447334572,
+          "control_profile": {
+            "team": "BYU",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 82.25,
+                "value": 0.47761194029850745
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 86.59,
+                "value": 0.7111111111111111
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 46.01,
+                "value": 0.859375
+              },
+              "control_drive_shutout": {
+                "label": "Above Average",
+                "percentile": 70.65,
+                "value": 0.17948717948717952
+              },
+              "control_production": {
+                "label": "Strong",
+                "percentile": 80.07,
+                "value": 2.5970149253731343
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 85.14,
+                "value": 1.385185185185185
+              }
+            },
+            "control_rate": 0.476415,
+            "offensive_drives": 134.0,
+            "defensive_drives": 135.0,
+            "creation_waste": 0.5223880597014925,
+            "finish_waste": 0.140625,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving, Still Below Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "quarter-4",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Wake Forest",
+        "seed": 4,
+        "display": "Wake Forest"
+      },
+      "team_b": {
+        "team": "Texas",
+        "seed": 5,
+        "display": "Texas"
+      },
+      "probability": {
+        "team_a": "Wake Forest",
+        "team_b": "Texas",
+        "projected_margin_team_a": 7.948386451977729,
+        "favorite": "Wake Forest",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Wake Forest",
+          "seed": 4,
+          "adv_srs": 94.89224040403383,
+          "adv_srs_rank": 11,
+          "adv_schedule_rating": 43.60377885676452,
+          "control_profile": {
+            "team": "Wake Forest",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.6126760563380281
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 82.25,
+                "value": 0.7006802721088435
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 0.9425287356321839
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 83.7,
+                "value": 0.20454545454545459
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 3.5985915492957745
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 81.52,
+                "value": 1.435374149659864
+              }
+            },
+            "control_rate": 0.503619,
+            "offensive_drives": 142.0,
+            "defensive_drives": 147.0,
+            "creation_waste": 0.38732394366197187,
+            "finish_waste": 0.05747126436781613,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Texas",
+          "seed": 5,
+          "adv_srs": 111.04721970955555,
+          "adv_srs_rank": 4,
+          "adv_schedule_rating": 80.04721969968021,
+          "control_profile": {
+            "team": "Texas",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Average",
+                "percentile": 46.01,
+                "value": 0.38961038961038963
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.7261146496815287
+              },
+              "control_finish": {
+                "label": "Above Average",
+                "percentile": 74.64,
+                "value": 0.9
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.3023255813953488
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 48.19,
+                "value": 2.1103896103896105
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 1.0318471337579616
+              }
+            },
+            "control_rate": 0.438525,
+            "offensive_drives": 154.0,
+            "defensive_drives": 157.0,
+            "creation_waste": 0.6103896103896104,
+            "finish_waste": 0.09999999999999998,
+            "talent_yield": {
+              "label": "Near Expectation"
+            },
+            "recent_form": {
+              "label": "Stable, Below Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "quarter-2",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Utah",
+        "seed": 2,
+        "display": "Utah"
+      },
+      "team_b": {
+        "team": "Miami",
+        "seed": 7,
+        "display": "Miami"
+      },
+      "probability": {
+        "team_a": "Utah",
+        "team_b": "Miami",
+        "projected_margin_team_a": 1.0093095815608386,
+        "favorite": "Utah",
+        "team_a_win_probability": 0.523138,
+        "team_b_win_probability": 0.476862,
+        "favorite_win_probability": 0.523138,
+        "upset_risk": 0.476862,
+        "winner_confidence_bucket": "0-3",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Utah",
+          "seed": 2,
+          "adv_srs": 107.89858183032027,
+          "adv_srs_rank": 5,
+          "adv_schedule_rating": 59.64858182173009,
+          "control_profile": {
+            "team": "Utah",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 83.7,
+                "value": 0.484472049689441
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 87.32,
+                "value": 0.7151898734177216
+              },
+              "control_finish": {
+                "label": "Above Average",
+                "percentile": 71.38,
+                "value": 0.8974358974358975
+              },
+              "control_drive_shutout": {
+                "label": "Average",
+                "percentile": 53.26,
+                "value": 0.15555555555555556
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 91.67,
+                "value": 2.894409937888199
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 79.35,
+                "value": 1.4620253164556962
+              }
+            },
+            "control_rate": 0.483582,
+            "offensive_drives": 161.0,
+            "defensive_drives": 158.0,
+            "creation_waste": 0.515527950310559,
+            "finish_waste": 0.10256410256410253,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Stable, Below Baseline"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Miami",
+          "seed": 7,
+          "adv_srs": 94.21517285619608,
+          "adv_srs_rank": 12,
+          "adv_schedule_rating": 48.494019001235195,
+          "control_profile": {
+            "team": "Miami",
+            "available": true,
+            "identity": "Control Creation Team",
+            "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.5902777777777778
+              },
+              "control_denial": {
+                "label": "Average",
+                "percentile": 44.57,
+                "value": 0.625
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.9176470588235294
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.2222222222222222
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 3.5069444444444446
+              },
+              "defensive_control_production_allowed": {
+                "label": "Above Average",
+                "percentile": 63.41,
+                "value": 1.7222222222222223
+              }
+            },
+            "control_rate": 0.517034,
+            "offensive_drives": 144.0,
+            "defensive_drives": 144.0,
+            "creation_waste": 0.4097222222222222,
+            "finish_waste": 0.08235294117647063,
+            "talent_yield": {
+              "label": "Near Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "quarter-3",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Notre Dame",
+        "seed": 3,
+        "display": "Notre Dame"
+      },
+      "team_b": {
+        "team": "Tennessee",
+        "seed": 6,
+        "display": "Tennessee"
+      },
+      "probability": {
+        "team_a": "Notre Dame",
+        "team_b": "Tennessee",
+        "projected_margin_team_a": 11.007332500972186,
+        "favorite": "Notre Dame",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Notre Dame",
+          "seed": 3,
+          "adv_srs": 117.97009594189257,
+          "adv_srs_rank": 2,
+          "adv_schedule_rating": 52.28259593205655,
+          "control_profile": {
+            "team": "Notre Dame",
+            "available": true,
+            "identity": "Complete Control Team",
+            "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 0.624
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.7716535433070866
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 45.29,
+                "value": 0.8589743589743589
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 84.42,
+                "value": 0.2068965517241379
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 3.3840000000000003
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 95.29,
+                "value": 1.1023622047244097
+              }
+            },
+            "control_rate": 0.528129,
+            "offensive_drives": 125.0,
+            "defensive_drives": 127.0,
+            "creation_waste": 0.376,
+            "finish_waste": 0.14102564102564108,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Tennessee",
+          "seed": 6,
+          "adv_srs": 112.30736164152543,
+          "adv_srs_rank": 3,
+          "adv_schedule_rating": 60.328194966091786,
+          "control_profile": {
+            "team": "Tennessee",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Above Average",
+                "percentile": 62.68,
+                "value": 0.42
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.78
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 55.07,
+                "value": 0.873015873015873
+              },
+              "control_drive_shutout": {
+                "label": "Above Average",
+                "percentile": 72.46,
+                "value": 0.18181818181818177
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 55.43,
+                "value": 2.1666666666666665
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 0.9333333333333331
+              }
+            },
+            "control_rate": 0.444788,
+            "offensive_drives": 150.0,
+            "defensive_drives": 150.0,
+            "creation_waste": 0.5800000000000001,
+            "finish_waste": 0.12698412698412698,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Cooling, Still Above Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "semi-1",
+      "round_name": "cfp_semifinal",
+      "team_a": {
+        "team": "Georgia",
+        "seed": 1,
+        "display": "Georgia"
+      },
+      "team_b": {
+        "team": "Wake Forest",
+        "seed": 4,
+        "display": "Wake Forest"
+      },
+      "probability": {
+        "team_a": "Georgia",
+        "team_b": "Wake Forest",
+        "projected_margin_team_a": 11.69151064829408,
+        "favorite": "Georgia",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Georgia",
+          "seed": 1,
+          "adv_srs": 130.97671012073232,
+          "adv_srs_rank": 1,
+          "adv_schedule_rating": 57.89978703484406,
+          "control_profile": {
+            "team": "Georgia",
+            "available": true,
+            "identity": "Complete Control Team",
+            "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 95.29,
+                "value": 0.5540540540540541
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 90.22,
+                "value": 0.7248322147651007
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 77.17,
+                "value": 0.9024390243902439
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.31707317073170727
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 3.2837837837837838
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 94.57,
+                "value": 1.1140939597315433
+              }
+            },
+            "control_rate": 0.538293,
+            "offensive_drives": 148.0,
+            "defensive_drives": 149.0,
+            "creation_waste": 0.44594594594594594,
+            "finish_waste": 0.09756097560975607,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Wake Forest",
+          "seed": 4,
+          "adv_srs": 94.89224040403383,
+          "adv_srs_rank": 11,
+          "adv_schedule_rating": 43.60377885676452,
+          "control_profile": {
+            "team": "Wake Forest",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.6126760563380281
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 82.25,
+                "value": 0.7006802721088435
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 0.9425287356321839
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 83.7,
+                "value": 0.20454545454545459
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 3.5985915492957745
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 81.52,
+                "value": 1.435374149659864
+              }
+            },
+            "control_rate": 0.503619,
+            "offensive_drives": 142.0,
+            "defensive_drives": 147.0,
+            "creation_waste": 0.38732394366197187,
+            "finish_waste": 0.05747126436781613,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "semi-2",
+      "round_name": "cfp_semifinal",
+      "team_a": {
+        "team": "Utah",
+        "seed": 2,
+        "display": "Utah"
+      },
+      "team_b": {
+        "team": "Notre Dame",
+        "seed": 3,
+        "display": "Notre Dame"
+      },
+      "probability": {
+        "team_a": "Utah",
+        "team_b": "Notre Dame",
+        "projected_margin_team_a": -1.4233064913668336,
+        "favorite": "Notre Dame",
+        "team_a_win_probability": 0.476862,
+        "team_b_win_probability": 0.523138,
+        "favorite_win_probability": 0.523138,
+        "upset_risk": 0.476862,
+        "winner_confidence_bucket": "0-3",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Utah",
+          "seed": 2,
+          "adv_srs": 107.89858183032027,
+          "adv_srs_rank": 5,
+          "adv_schedule_rating": 59.64858182173009,
+          "control_profile": {
+            "team": "Utah",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 83.7,
+                "value": 0.484472049689441
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 87.32,
+                "value": 0.7151898734177216
+              },
+              "control_finish": {
+                "label": "Above Average",
+                "percentile": 71.38,
+                "value": 0.8974358974358975
+              },
+              "control_drive_shutout": {
+                "label": "Average",
+                "percentile": 53.26,
+                "value": 0.15555555555555556
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 91.67,
+                "value": 2.894409937888199
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 79.35,
+                "value": 1.4620253164556962
+              }
+            },
+            "control_rate": 0.483582,
+            "offensive_drives": 161.0,
+            "defensive_drives": 158.0,
+            "creation_waste": 0.515527950310559,
+            "finish_waste": 0.10256410256410253,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Stable, Below Baseline"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Notre Dame",
+          "seed": 3,
+          "adv_srs": 117.97009594189257,
+          "adv_srs_rank": 2,
+          "adv_schedule_rating": 52.28259593205655,
+          "control_profile": {
+            "team": "Notre Dame",
+            "available": true,
+            "identity": "Complete Control Team",
+            "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 0.624
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.7716535433070866
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 45.29,
+                "value": 0.8589743589743589
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 84.42,
+                "value": 0.2068965517241379
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 3.3840000000000003
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 95.29,
+                "value": 1.1023622047244097
+              }
+            },
+            "control_rate": 0.528129,
+            "offensive_drives": 125.0,
+            "defensive_drives": 127.0,
+            "creation_waste": 0.376,
+            "finish_waste": 0.14102564102564108,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "final",
+      "round_name": "national_championship",
+      "team_a": {
+        "team": "Georgia",
+        "seed": 1,
+        "display": "Georgia"
+      },
+      "team_b": {
+        "team": "Notre Dame",
+        "seed": 3,
+        "display": "Notre Dame"
+      },
+      "probability": {
+        "team_a": "Georgia",
+        "team_b": "Notre Dame",
+        "projected_margin_team_a": 9.28349498811577,
+        "favorite": "Georgia",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Georgia",
+          "seed": 1,
+          "adv_srs": 130.97671012073232,
+          "adv_srs_rank": 1,
+          "adv_schedule_rating": 57.89978703484406,
+          "control_profile": {
+            "team": "Georgia",
+            "available": true,
+            "identity": "Complete Control Team",
+            "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 95.29,
+                "value": 0.5540540540540541
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 90.22,
+                "value": 0.7248322147651007
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 77.17,
+                "value": 0.9024390243902439
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.31707317073170727
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 3.2837837837837838
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 94.57,
+                "value": 1.1140939597315433
+              }
+            },
+            "control_rate": 0.538293,
+            "offensive_drives": 148.0,
+            "defensive_drives": 149.0,
+            "creation_waste": 0.44594594594594594,
+            "finish_waste": 0.09756097560975607,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Notre Dame",
+          "seed": 3,
+          "adv_srs": 117.97009594189257,
+          "adv_srs_rank": 2,
+          "adv_schedule_rating": 52.28259593205655,
+          "control_profile": {
+            "team": "Notre Dame",
+            "available": true,
+            "identity": "Complete Control Team",
+            "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 0.624
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.7716535433070866
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 45.29,
+                "value": 0.8589743589743589
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 84.42,
+                "value": 0.2068965517241379
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 3.3840000000000003
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 95.29,
+                "value": 1.1023622047244097
+              }
+            },
+            "control_rate": 0.528129,
+            "offensive_drives": 125.0,
+            "defensive_drives": 127.0,
+            "creation_waste": 0.376,
+            "finish_waste": 0.14102564102564108,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    }
+  ],
+  "bye_scenarios": [
+    {
+      "game_key": "if-1-8",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Georgia",
+        "seed": 1,
+        "display": "Georgia"
+      },
+      "team_b": {
+        "team": "BYU",
+        "seed": 8,
+        "display": "BYU"
+      },
+      "probability": {
+        "team_a": "Georgia",
+        "team_b": "BYU",
+        "projected_margin_team_a": 17.891690710493503,
+        "favorite": "Georgia",
+        "team_a_win_probability": 0.788796,
+        "team_b_win_probability": 0.21120399999999995,
+        "favorite_win_probability": 0.788796,
+        "upset_risk": 0.21120399999999995,
+        "winner_confidence_bucket": "14-21",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Georgia",
+          "seed": 1,
+          "adv_srs": 130.97671012073232,
+          "adv_srs_rank": 1,
+          "adv_schedule_rating": 57.89978703484406,
+          "control_profile": {
+            "team": "Georgia",
+            "available": true,
+            "identity": "Complete Control Team",
+            "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 95.29,
+                "value": 0.5540540540540541
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 90.22,
+                "value": 0.7248322147651007
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 77.17,
+                "value": 0.9024390243902439
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.31707317073170727
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 3.2837837837837838
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 94.57,
+                "value": 1.1140939597315433
+              }
+            },
+            "control_rate": 0.538293,
+            "offensive_drives": 148.0,
+            "defensive_drives": 149.0,
+            "creation_waste": 0.44594594594594594,
+            "finish_waste": 0.09756097560975607,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving"
+            }
+          }
+        },
+        "team_b": {
+          "team": "BYU",
+          "seed": 8,
+          "adv_srs": 92.50038448197176,
+          "adv_srs_rank": 14,
+          "adv_schedule_rating": 60.15663447334572,
+          "control_profile": {
+            "team": "BYU",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 82.25,
+                "value": 0.47761194029850745
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 86.59,
+                "value": 0.7111111111111111
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 46.01,
+                "value": 0.859375
+              },
+              "control_drive_shutout": {
+                "label": "Above Average",
+                "percentile": 70.65,
+                "value": 0.17948717948717952
+              },
+              "control_production": {
+                "label": "Strong",
+                "percentile": 80.07,
+                "value": 2.5970149253731343
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 85.14,
+                "value": 1.385185185185185
+              }
+            },
+            "control_rate": 0.476415,
+            "offensive_drives": 134.0,
+            "defensive_drives": 135.0,
+            "creation_waste": 0.5223880597014925,
+            "finish_waste": 0.140625,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving, Still Below Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "if-1-9",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Georgia",
+        "seed": 1,
+        "display": "Georgia"
+      },
+      "team_b": {
+        "team": "Indiana",
+        "seed": 9,
+        "display": "Indiana"
+      },
+      "probability": {
+        "team_a": "Georgia",
+        "team_b": "Indiana",
+        "projected_margin_team_a": 18.648641200592742,
+        "favorite": "Georgia",
+        "team_a_win_probability": 0.788796,
+        "team_b_win_probability": 0.21120399999999995,
+        "favorite_win_probability": 0.788796,
+        "upset_risk": 0.21120399999999995,
+        "winner_confidence_bucket": "14-21",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Georgia",
+          "seed": 1,
+          "adv_srs": 130.97671012073232,
+          "adv_srs_rank": 1,
+          "adv_schedule_rating": 57.89978703484406,
+          "control_profile": {
+            "team": "Georgia",
+            "available": true,
+            "identity": "Complete Control Team",
+            "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 95.29,
+                "value": 0.5540540540540541
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 90.22,
+                "value": 0.7248322147651007
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 77.17,
+                "value": 0.9024390243902439
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.31707317073170727
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 3.2837837837837838
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 94.57,
+                "value": 1.1140939597315433
+              }
+            },
+            "control_rate": 0.538293,
+            "offensive_drives": 148.0,
+            "defensive_drives": 149.0,
+            "creation_waste": 0.44594594594594594,
+            "finish_waste": 0.09756097560975607,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Indiana",
+          "seed": 9,
+          "adv_srs": 98.37160068329942,
+          "adv_srs_rank": 9,
+          "adv_schedule_rating": 49.361985288840145,
+          "control_profile": {
+            "team": "Indiana",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 80.8,
+                "value": 0.4675324675324675
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 93.12,
+                "value": 0.738562091503268
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 90.22,
+                "value": 0.9166666666666666
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 91.67,
+                "value": 0.22499999999999998
+              },
+              "control_production": {
+                "label": "Strong",
+                "percentile": 77.9,
+                "value": 2.538961038961039
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 96.01,
+                "value": 1.071895424836601
+              }
+            },
+            "control_rate": 0.440265,
+            "offensive_drives": 154.0,
+            "defensive_drives": 153.0,
+            "creation_waste": 0.5324675324675325,
+            "finish_waste": 0.08333333333333337,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving, Still Below Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "if-4-5",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Wake Forest",
+        "seed": 4,
+        "display": "Wake Forest"
+      },
+      "team_b": {
+        "team": "Texas",
+        "seed": 5,
+        "display": "Texas"
+      },
+      "probability": {
+        "team_a": "Wake Forest",
+        "team_b": "Texas",
+        "projected_margin_team_a": 7.948386451977729,
+        "favorite": "Wake Forest",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Wake Forest",
+          "seed": 4,
+          "adv_srs": 94.89224040403383,
+          "adv_srs_rank": 11,
+          "adv_schedule_rating": 43.60377885676452,
+          "control_profile": {
+            "team": "Wake Forest",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.6126760563380281
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 82.25,
+                "value": 0.7006802721088435
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 0.9425287356321839
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 83.7,
+                "value": 0.20454545454545459
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 3.5985915492957745
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 81.52,
+                "value": 1.435374149659864
+              }
+            },
+            "control_rate": 0.503619,
+            "offensive_drives": 142.0,
+            "defensive_drives": 147.0,
+            "creation_waste": 0.38732394366197187,
+            "finish_waste": 0.05747126436781613,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Texas",
+          "seed": 5,
+          "adv_srs": 111.04721970955555,
+          "adv_srs_rank": 4,
+          "adv_schedule_rating": 80.04721969968021,
+          "control_profile": {
+            "team": "Texas",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Average",
+                "percentile": 46.01,
+                "value": 0.38961038961038963
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.7261146496815287
+              },
+              "control_finish": {
+                "label": "Above Average",
+                "percentile": 74.64,
+                "value": 0.9
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.3023255813953488
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 48.19,
+                "value": 2.1103896103896105
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 1.0318471337579616
+              }
+            },
+            "control_rate": 0.438525,
+            "offensive_drives": 154.0,
+            "defensive_drives": 157.0,
+            "creation_waste": 0.6103896103896104,
+            "finish_waste": 0.09999999999999998,
+            "talent_yield": {
+              "label": "Near Expectation"
+            },
+            "recent_form": {
+              "label": "Stable, Below Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "if-4-12",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Wake Forest",
+        "seed": 4,
+        "display": "Wake Forest"
+      },
+      "team_b": {
+        "team": "Boise State",
+        "seed": 12,
+        "display": "Boise State"
+      },
+      "probability": {
+        "team_a": "Wake Forest",
+        "team_b": "Boise State",
+        "projected_margin_team_a": 8.579202081379158,
+        "favorite": "Wake Forest",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Wake Forest",
+          "seed": 4,
+          "adv_srs": 94.89224040403383,
+          "adv_srs_rank": 11,
+          "adv_schedule_rating": 43.60377885676452,
+          "control_profile": {
+            "team": "Wake Forest",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.6126760563380281
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 82.25,
+                "value": 0.7006802721088435
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 0.9425287356321839
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 83.7,
+                "value": 0.20454545454545459
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 3.5985915492957745
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 81.52,
+                "value": 1.435374149659864
+              }
+            },
+            "control_rate": 0.503619,
+            "offensive_drives": 142.0,
+            "defensive_drives": 147.0,
+            "creation_waste": 0.38732394366197187,
+            "finish_waste": 0.05747126436781613,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Boise State",
+          "seed": 12,
+          "adv_srs": 89.74608866236919,
+          "adv_srs_rank": 17,
+          "adv_schedule_rating": 40.707627114691086,
+          "control_profile": {
+            "team": "Boise State",
+            "available": true,
+            "identity": "Control Creation Team",
+            "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 0.5625
+              },
+              "control_denial": {
+                "label": "Average",
+                "percentile": 43.12,
+                "value": 0.619718309859155
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 75.72,
+                "value": 0.9012345679012346
+              },
+              "control_drive_shutout": {
+                "label": "Limited",
+                "percentile": 22.1,
+                "value": 0.11111111111111116
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 3.166666666666667
+              },
+              "defensive_control_production_allowed": {
+                "label": "Developing",
+                "percentile": 35.87,
+                "value": 2.0915492957746475
+              }
+            },
+            "control_rate": 0.518936,
+            "offensive_drives": 144.0,
+            "defensive_drives": 142.0,
+            "creation_waste": 0.4375,
+            "finish_waste": 0.09876543209876543,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving, Still Below Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "if-2-7",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Utah",
+        "seed": 2,
+        "display": "Utah"
+      },
+      "team_b": {
+        "team": "Miami",
+        "seed": 7,
+        "display": "Miami"
+      },
+      "probability": {
+        "team_a": "Utah",
+        "team_b": "Miami",
+        "projected_margin_team_a": 1.0093095815608386,
+        "favorite": "Utah",
+        "team_a_win_probability": 0.523138,
+        "team_b_win_probability": 0.476862,
+        "favorite_win_probability": 0.523138,
+        "upset_risk": 0.476862,
+        "winner_confidence_bucket": "0-3",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Utah",
+          "seed": 2,
+          "adv_srs": 107.89858183032027,
+          "adv_srs_rank": 5,
+          "adv_schedule_rating": 59.64858182173009,
+          "control_profile": {
+            "team": "Utah",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 83.7,
+                "value": 0.484472049689441
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 87.32,
+                "value": 0.7151898734177216
+              },
+              "control_finish": {
+                "label": "Above Average",
+                "percentile": 71.38,
+                "value": 0.8974358974358975
+              },
+              "control_drive_shutout": {
+                "label": "Average",
+                "percentile": 53.26,
+                "value": 0.15555555555555556
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 91.67,
+                "value": 2.894409937888199
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 79.35,
+                "value": 1.4620253164556962
+              }
+            },
+            "control_rate": 0.483582,
+            "offensive_drives": 161.0,
+            "defensive_drives": 158.0,
+            "creation_waste": 0.515527950310559,
+            "finish_waste": 0.10256410256410253,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Stable, Below Baseline"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Miami",
+          "seed": 7,
+          "adv_srs": 94.21517285619608,
+          "adv_srs_rank": 12,
+          "adv_schedule_rating": 48.494019001235195,
+          "control_profile": {
+            "team": "Miami",
+            "available": true,
+            "identity": "Control Creation Team",
+            "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Elite"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.5902777777777778
+              },
+              "control_denial": {
+                "label": "Average",
+                "percentile": 44.57,
+                "value": 0.625
+              },
+              "control_finish": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.9176470588235294
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.2222222222222222
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 3.5069444444444446
+              },
+              "defensive_control_production_allowed": {
+                "label": "Above Average",
+                "percentile": 63.41,
+                "value": 1.7222222222222223
+              }
+            },
+            "control_rate": 0.517034,
+            "offensive_drives": 144.0,
+            "defensive_drives": 144.0,
+            "creation_waste": 0.4097222222222222,
+            "finish_waste": 0.08235294117647063,
+            "talent_yield": {
+              "label": "Near Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "if-2-10",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Utah",
+        "seed": 2,
+        "display": "Utah"
+      },
+      "team_b": {
+        "team": "Texas Tech",
+        "seed": 10,
+        "display": "Texas Tech"
+      },
+      "probability": {
+        "team_a": "Utah",
+        "team_b": "Texas Tech",
+        "projected_margin_team_a": 10.037371894835843,
+        "favorite": "Utah",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Utah",
+          "seed": 2,
+          "adv_srs": 107.89858183032027,
+          "adv_srs_rank": 5,
+          "adv_schedule_rating": 59.64858182173009,
+          "control_profile": {
+            "team": "Utah",
+            "available": true,
+            "identity": "Balanced Control Team",
+            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Strong",
+                "percentile": 83.7,
+                "value": 0.484472049689441
+              },
+              "control_denial": {
+                "label": "Strong",
+                "percentile": 87.32,
+                "value": 0.7151898734177216
+              },
+              "control_finish": {
+                "label": "Above Average",
+                "percentile": 71.38,
+                "value": 0.8974358974358975
+              },
+              "control_drive_shutout": {
+                "label": "Average",
+                "percentile": 53.26,
+                "value": 0.15555555555555556
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 91.67,
+                "value": 2.894409937888199
+              },
+              "defensive_control_production_allowed": {
+                "label": "Strong",
+                "percentile": 79.35,
+                "value": 1.4620253164556962
+              }
+            },
+            "control_rate": 0.483582,
+            "offensive_drives": 161.0,
+            "defensive_drives": 158.0,
+            "creation_waste": 0.515527950310559,
+            "finish_waste": 0.10256410256410253,
+            "talent_yield": {
+              "label": "Well Above Expectation"
+            },
+            "recent_form": {
+              "label": "Stable, Below Baseline"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Texas Tech",
+          "seed": 10,
+          "adv_srs": 95.6950085079201,
+          "adv_srs_rank": 10,
+          "adv_schedule_rating": 61.82962388396384,
+          "control_profile": {
+            "team": "Texas Tech",
+            "available": true,
+            "identity": "Conversion-Driven Profile",
+            "summary": "Conversion-Driven Profile. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Above Average"
+            },
+            "conversion": {
+              "label": "Strong"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Above Average",
+                "percentile": 67.75,
+                "value": 0.4327485380116959
+              },
+              "control_denial": {
+                "label": "Above Average",
+                "percentile": 65.58,
+                "value": 0.6573033707865168
+              },
+              "control_finish": {
+                "label": "Strong",
+                "percentile": 80.07,
+                "value": 0.9054054054054054
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 88.04,
+                "value": 0.21311475409836067
+              },
+              "control_production": {
+                "label": "Above Average",
+                "percentile": 67.75,
+                "value": 2.3625730994152048
+              },
+              "defensive_control_production_allowed": {
+                "label": "Above Average",
+                "percentile": 70.65,
+                "value": 1.6348314606741576
+              }
+            },
+            "control_rate": 0.446766,
+            "offensive_drives": 171.0,
+            "defensive_drives": 178.0,
+            "creation_waste": 0.5672514619883041,
+            "finish_waste": 0.09459459459459463,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Declining"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "if-3-6",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Notre Dame",
+        "seed": 3,
+        "display": "Notre Dame"
+      },
+      "team_b": {
+        "team": "Tennessee",
+        "seed": 6,
+        "display": "Tennessee"
+      },
+      "probability": {
+        "team_a": "Notre Dame",
+        "team_b": "Tennessee",
+        "projected_margin_team_a": 11.007332500972186,
+        "favorite": "Notre Dame",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Notre Dame",
+          "seed": 3,
+          "adv_srs": 117.97009594189257,
+          "adv_srs_rank": 2,
+          "adv_schedule_rating": 52.28259593205655,
+          "control_profile": {
+            "team": "Notre Dame",
+            "available": true,
+            "identity": "Complete Control Team",
+            "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 0.624
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.7716535433070866
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 45.29,
+                "value": 0.8589743589743589
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 84.42,
+                "value": 0.2068965517241379
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 3.3840000000000003
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 95.29,
+                "value": 1.1023622047244097
+              }
+            },
+            "control_rate": 0.528129,
+            "offensive_drives": 125.0,
+            "defensive_drives": 127.0,
+            "creation_waste": 0.376,
+            "finish_waste": 0.14102564102564108,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Tennessee",
+          "seed": 6,
+          "adv_srs": 112.30736164152543,
+          "adv_srs_rank": 3,
+          "adv_schedule_rating": 60.328194966091786,
+          "control_profile": {
+            "team": "Tennessee",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Above Average",
+                "percentile": 62.68,
+                "value": 0.42
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.78
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 55.07,
+                "value": 0.873015873015873
+              },
+              "control_drive_shutout": {
+                "label": "Above Average",
+                "percentile": 72.46,
+                "value": 0.18181818181818177
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 55.43,
+                "value": 2.1666666666666665
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 0.9333333333333331
+              }
+            },
+            "control_rate": 0.444788,
+            "offensive_drives": 150.0,
+            "defensive_drives": 150.0,
+            "creation_waste": 0.5800000000000001,
+            "finish_waste": 0.12698412698412698,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Cooling, Still Above Baseline"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    },
+    {
+      "game_key": "if-3-11",
+      "round_name": "cfp_quarterfinal",
+      "team_a": {
+        "team": "Notre Dame",
+        "seed": 3,
+        "display": "Notre Dame"
+      },
+      "team_b": {
+        "team": "Iowa",
+        "seed": 11,
+        "display": "Iowa"
+      },
+      "probability": {
+        "team_a": "Notre Dame",
+        "team_b": "Iowa",
+        "projected_margin_team_a": 13.25717293375816,
+        "favorite": "Notre Dame",
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201,
+        "winner_confidence_bucket": "7-14",
+        "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1"
+      },
+      "actual_winner": null,
+      "actual_score": null,
+      "status": "pending",
+      "projection": true,
+      "venue": "Neutral site",
+      "diagnostic": {
+        "team_a": {
+          "team": "Notre Dame",
+          "seed": 3,
+          "adv_srs": 117.97009594189257,
+          "adv_srs_rank": 2,
+          "adv_schedule_rating": 52.28259593205655,
+          "control_profile": {
+            "team": "Notre Dame",
+            "available": true,
+            "identity": "Complete Control Team",
+            "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Elite"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Elite",
+                "percentile": 99.64,
+                "value": 0.624
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.7716535433070866
+              },
+              "control_finish": {
+                "label": "Average",
+                "percentile": 45.29,
+                "value": 0.8589743589743589
+              },
+              "control_drive_shutout": {
+                "label": "Strong",
+                "percentile": 84.42,
+                "value": 0.2068965517241379
+              },
+              "control_production": {
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 3.3840000000000003
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 95.29,
+                "value": 1.1023622047244097
+              }
+            },
+            "control_rate": 0.528129,
+            "offensive_drives": 125.0,
+            "defensive_drives": 127.0,
+            "creation_waste": 0.376,
+            "finish_waste": 0.14102564102564108,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Improving"
+            }
+          }
+        },
+        "team_b": {
+          "team": "Iowa",
+          "seed": 11,
+          "adv_srs": 94.19912301394214,
+          "adv_srs_rank": 13,
+          "adv_schedule_rating": 52.74078967097483,
+          "control_profile": {
+            "team": "Iowa",
+            "available": true,
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "foundation": {
+              "label": "Strong"
+            },
+            "conversion": {
+              "label": "Above Average"
+            },
+            "metrics": {
+              "control_creation": {
+                "label": "Above Average",
+                "percentile": 64.13,
+                "value": 0.4264705882352941
+              },
+              "control_denial": {
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 0.7664233576642336
+              },
+              "control_finish": {
+                "label": "Developing",
+                "percentile": 35.51,
+                "value": 0.8448275862068966
+              },
+              "control_drive_shutout": {
+                "label": "Elite",
+                "percentile": 96.74,
+                "value": 0.28125
+              },
+              "control_production": {
+                "label": "Average",
+                "percentile": 54.71,
+                "value": 2.1470588235294117
+              },
+              "defensive_control_production_allowed": {
+                "label": "Elite",
+                "percentile": 98.91,
+                "value": 0.9562043795620435
+              }
+            },
+            "control_rate": 0.452787,
+            "offensive_drives": 136.0,
+            "defensive_drives": 137.0,
+            "creation_waste": 0.5735294117647058,
+            "finish_waste": 0.15517241379310343,
+            "talent_yield": {
+              "label": "Above Expectation"
+            },
+            "recent_form": {
+              "label": "Stable"
+            }
+          }
+        },
+        "framework_read": {
+          "label": "Current team profiles",
+          "note": "Certified team profiles explain the matchup; these display traits do not override the frozen Fair Line.",
+          "advantages": {}
+        }
+      }
+    }
+  ],
+  "title_probabilities": [
+    {
+      "seed": 1,
+      "team": "Georgia",
+      "title_probability": 0.3992202368321416,
+      "title_probability_rank": 1,
+      "adv_srs": 130.97671012073232,
+      "record": "12-1",
+      "control_profile": {
+        "team": "Georgia",
+        "available": true,
+        "identity": "Complete Control Team",
+        "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Elite"
+        },
+        "conversion": {
+          "label": "Strong"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Elite",
+            "percentile": 95.29,
+            "value": 0.5540540540540541
+          },
+          "control_denial": {
+            "label": "Elite",
+            "percentile": 90.22,
+            "value": 0.7248322147651007
+          },
+          "control_finish": {
+            "label": "Strong",
+            "percentile": 77.17,
+            "value": 0.9024390243902439
+          },
+          "control_drive_shutout": {
+            "label": "Elite",
+            "percentile": 98.91,
+            "value": 0.31707317073170727
+          },
+          "control_production": {
+            "label": "Elite",
+            "percentile": 97.46,
+            "value": 3.2837837837837838
+          },
+          "defensive_control_production_allowed": {
+            "label": "Elite",
+            "percentile": 94.57,
+            "value": 1.1140939597315433
+          }
+        },
+        "control_rate": 0.538293,
+        "offensive_drives": 148.0,
+        "defensive_drives": 149.0,
+        "creation_waste": 0.44594594594594594,
+        "finish_waste": 0.09756097560975607,
+        "talent_yield": {
+          "label": "Above Expectation"
+        },
+        "recent_form": {
+          "label": "Improving"
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "team": "Notre Dame",
+      "title_probability": 0.17139233483081331,
+      "title_probability_rank": 2,
+      "adv_srs": 117.97009594189257,
+      "record": "11-1",
+      "control_profile": {
+        "team": "Notre Dame",
+        "available": true,
+        "identity": "Complete Control Team",
+        "summary": "Complete Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Elite"
+        },
+        "conversion": {
+          "label": "Above Average"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Elite",
+            "percentile": 99.64,
+            "value": 0.624
+          },
+          "control_denial": {
+            "label": "Elite",
+            "percentile": 98.19,
+            "value": 0.7716535433070866
+          },
+          "control_finish": {
+            "label": "Average",
+            "percentile": 45.29,
+            "value": 0.8589743589743589
+          },
+          "control_drive_shutout": {
+            "label": "Strong",
+            "percentile": 84.42,
+            "value": 0.2068965517241379
+          },
+          "control_production": {
+            "label": "Elite",
+            "percentile": 98.19,
+            "value": 3.3840000000000003
+          },
+          "defensive_control_production_allowed": {
+            "label": "Elite",
+            "percentile": 95.29,
+            "value": 1.1023622047244097
+          }
+        },
+        "control_rate": 0.528129,
+        "offensive_drives": 125.0,
+        "defensive_drives": 127.0,
+        "creation_waste": 0.376,
+        "finish_waste": 0.14102564102564108,
+        "talent_yield": {
+          "label": "Above Expectation"
+        },
+        "recent_form": {
+          "label": "Improving"
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "team": "Wake Forest",
+      "title_probability": 0.13231333332289716,
+      "title_probability_rank": 3,
+      "adv_srs": 94.89224040403383,
+      "record": "12-1",
+      "control_profile": {
+        "team": "Wake Forest",
+        "available": true,
+        "identity": "Balanced Control Team",
+        "summary": "Balanced Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Elite"
+        },
+        "conversion": {
+          "label": "Elite"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Elite",
+            "percentile": 98.91,
+            "value": 0.6126760563380281
+          },
+          "control_denial": {
+            "label": "Strong",
+            "percentile": 82.25,
+            "value": 0.7006802721088435
+          },
+          "control_finish": {
+            "label": "Elite",
+            "percentile": 96.74,
+            "value": 0.9425287356321839
+          },
+          "control_drive_shutout": {
+            "label": "Strong",
+            "percentile": 83.7,
+            "value": 0.20454545454545459
+          },
+          "control_production": {
+            "label": "Elite",
+            "percentile": 99.64,
+            "value": 3.5985915492957745
+          },
+          "defensive_control_production_allowed": {
+            "label": "Strong",
+            "percentile": 81.52,
+            "value": 1.435374149659864
+          }
+        },
+        "control_rate": 0.503619,
+        "offensive_drives": 142.0,
+        "defensive_drives": 147.0,
+        "creation_waste": 0.38732394366197187,
+        "finish_waste": 0.05747126436781613,
+        "talent_yield": {
+          "label": "Well Above Expectation"
+        },
+        "recent_form": {
+          "label": "Declining"
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "team": "Utah",
+      "title_probability": 0.10900260135463634,
+      "title_probability_rank": 4,
+      "adv_srs": 107.89858183032027,
+      "record": "13-0",
+      "control_profile": {
+        "team": "Utah",
+        "available": true,
+        "identity": "Balanced Control Team",
+        "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Strong"
+        },
+        "conversion": {
+          "label": "Above Average"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Strong",
+            "percentile": 83.7,
+            "value": 0.484472049689441
+          },
+          "control_denial": {
+            "label": "Strong",
+            "percentile": 87.32,
+            "value": 0.7151898734177216
+          },
+          "control_finish": {
+            "label": "Above Average",
+            "percentile": 71.38,
+            "value": 0.8974358974358975
+          },
+          "control_drive_shutout": {
+            "label": "Average",
+            "percentile": 53.26,
+            "value": 0.15555555555555556
+          },
+          "control_production": {
+            "label": "Elite",
+            "percentile": 91.67,
+            "value": 2.894409937888199
+          },
+          "defensive_control_production_allowed": {
+            "label": "Strong",
+            "percentile": 79.35,
+            "value": 1.4620253164556962
+          }
+        },
+        "control_rate": 0.483582,
+        "offensive_drives": 161.0,
+        "defensive_drives": 158.0,
+        "creation_waste": 0.515527950310559,
+        "finish_waste": 0.10256410256410253,
+        "talent_yield": {
+          "label": "Well Above Expectation"
+        },
+        "recent_form": {
+          "label": "Stable, Below Baseline"
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "team": "Miami",
+      "title_probability": 0.07544272176729369,
+      "title_probability_rank": 5,
+      "adv_srs": 94.21517285619608,
+      "record": "11-2",
+      "control_profile": {
+        "team": "Miami",
+        "available": true,
+        "identity": "Control Creation Team",
+        "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Above Average"
+        },
+        "conversion": {
+          "label": "Elite"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Elite",
+            "percentile": 98.19,
+            "value": 0.5902777777777778
+          },
+          "control_denial": {
+            "label": "Average",
+            "percentile": 44.57,
+            "value": 0.625
+          },
+          "control_finish": {
+            "label": "Elite",
+            "percentile": 90.94,
+            "value": 0.9176470588235294
+          },
+          "control_drive_shutout": {
+            "label": "Elite",
+            "percentile": 90.94,
+            "value": 0.2222222222222222
+          },
+          "control_production": {
+            "label": "Elite",
+            "percentile": 98.91,
+            "value": 3.5069444444444446
+          },
+          "defensive_control_production_allowed": {
+            "label": "Above Average",
+            "percentile": 63.41,
+            "value": 1.7222222222222223
+          }
+        },
+        "control_rate": 0.517034,
+        "offensive_drives": 144.0,
+        "defensive_drives": 144.0,
+        "creation_waste": 0.4097222222222222,
+        "finish_waste": 0.08235294117647063,
+        "talent_yield": {
+          "label": "Near Expectation"
+        },
+        "recent_form": {
+          "label": "Declining"
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "team": "Tennessee",
+      "title_probability": 0.02780180801183731,
+      "title_probability_rank": 6,
+      "adv_srs": 112.30736164152543,
+      "record": "10-2",
+      "control_profile": {
+        "team": "Tennessee",
+        "available": true,
+        "identity": "Control Denial Team",
+        "summary": "Control Denial Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Strong"
+        },
+        "conversion": {
+          "label": "Above Average"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Above Average",
+            "percentile": 62.68,
+            "value": 0.42
+          },
+          "control_denial": {
+            "label": "Elite",
+            "percentile": 98.91,
+            "value": 0.78
+          },
+          "control_finish": {
+            "label": "Average",
+            "percentile": 55.07,
+            "value": 0.873015873015873
+          },
+          "control_drive_shutout": {
+            "label": "Above Average",
+            "percentile": 72.46,
+            "value": 0.18181818181818177
+          },
+          "control_production": {
+            "label": "Average",
+            "percentile": 55.43,
+            "value": 2.1666666666666665
+          },
+          "defensive_control_production_allowed": {
+            "label": "Elite",
+            "percentile": 99.64,
+            "value": 0.9333333333333331
+          }
+        },
+        "control_rate": 0.444788,
+        "offensive_drives": 150.0,
+        "defensive_drives": 150.0,
+        "creation_waste": 0.5800000000000001,
+        "finish_waste": 0.12698412698412698,
+        "talent_yield": {
+          "label": "Above Expectation"
+        },
+        "recent_form": {
+          "label": "Cooling, Still Above Baseline"
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "team": "Texas",
+      "title_probability": 0.02434964351804234,
+      "title_probability_rank": 7,
+      "adv_srs": 111.04721970955555,
+      "record": "10-3",
+      "control_profile": {
+        "team": "Texas",
+        "available": true,
+        "identity": "Control Denial Team",
+        "summary": "Control Denial Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Above Average"
+        },
+        "conversion": {
+          "label": "Strong"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Average",
+            "percentile": 46.01,
+            "value": 0.38961038961038963
+          },
+          "control_denial": {
+            "label": "Elite",
+            "percentile": 90.94,
+            "value": 0.7261146496815287
+          },
+          "control_finish": {
+            "label": "Above Average",
+            "percentile": 74.64,
+            "value": 0.9
+          },
+          "control_drive_shutout": {
+            "label": "Elite",
+            "percentile": 98.19,
+            "value": 0.3023255813953488
+          },
+          "control_production": {
+            "label": "Average",
+            "percentile": 48.19,
+            "value": 2.1103896103896105
+          },
+          "defensive_control_production_allowed": {
+            "label": "Elite",
+            "percentile": 97.46,
+            "value": 1.0318471337579616
+          }
+        },
+        "control_rate": 0.438525,
+        "offensive_drives": 154.0,
+        "defensive_drives": 157.0,
+        "creation_waste": 0.6103896103896104,
+        "finish_waste": 0.09999999999999998,
+        "talent_yield": {
+          "label": "Near Expectation"
+        },
+        "recent_form": {
+          "label": "Stable, Below Baseline"
+        }
+      }
+    },
+    {
+      "seed": 8,
+      "team": "BYU",
+      "title_probability": 0.01704079589393856,
+      "title_probability_rank": 8,
+      "adv_srs": 92.50038448197176,
+      "record": "10-2",
+      "control_profile": {
+        "team": "BYU",
+        "available": true,
+        "identity": "Balanced Control Team",
+        "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Strong"
+        },
+        "conversion": {
+          "label": "Average"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Strong",
+            "percentile": 82.25,
+            "value": 0.47761194029850745
+          },
+          "control_denial": {
+            "label": "Strong",
+            "percentile": 86.59,
+            "value": 0.7111111111111111
+          },
+          "control_finish": {
+            "label": "Average",
+            "percentile": 46.01,
+            "value": 0.859375
+          },
+          "control_drive_shutout": {
+            "label": "Above Average",
+            "percentile": 70.65,
+            "value": 0.17948717948717952
+          },
+          "control_production": {
+            "label": "Strong",
+            "percentile": 80.07,
+            "value": 2.5970149253731343
+          },
+          "defensive_control_production_allowed": {
+            "label": "Strong",
+            "percentile": 85.14,
+            "value": 1.385185185185185
+          }
+        },
+        "control_rate": 0.476415,
+        "offensive_drives": 134.0,
+        "defensive_drives": 135.0,
+        "creation_waste": 0.5223880597014925,
+        "finish_waste": 0.140625,
+        "talent_yield": {
+          "label": "Well Above Expectation"
+        },
+        "recent_form": {
+          "label": "Improving, Still Below Baseline"
+        }
+      }
+    },
+    {
+      "seed": 12,
+      "team": "Boise State",
+      "title_probability": 0.01456037880506266,
+      "title_probability_rank": 9,
+      "adv_srs": 89.74608866236919,
+      "record": "11-2",
+      "control_profile": {
+        "team": "Boise State",
+        "available": true,
+        "identity": "Control Creation Team",
+        "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Above Average"
+        },
+        "conversion": {
+          "label": "Average"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Elite",
+            "percentile": 96.74,
+            "value": 0.5625
+          },
+          "control_denial": {
+            "label": "Average",
+            "percentile": 43.12,
+            "value": 0.619718309859155
+          },
+          "control_finish": {
+            "label": "Strong",
+            "percentile": 75.72,
+            "value": 0.9012345679012346
+          },
+          "control_drive_shutout": {
+            "label": "Limited",
+            "percentile": 22.1,
+            "value": 0.11111111111111116
+          },
+          "control_production": {
+            "label": "Elite",
+            "percentile": 96.74,
+            "value": 3.166666666666667
+          },
+          "defensive_control_production_allowed": {
+            "label": "Developing",
+            "percentile": 35.87,
+            "value": 2.0915492957746475
+          }
+        },
+        "control_rate": 0.518936,
+        "offensive_drives": 144.0,
+        "defensive_drives": 142.0,
+        "creation_waste": 0.4375,
+        "finish_waste": 0.09876543209876543,
+        "talent_yield": {
+          "label": "Well Above Expectation"
+        },
+        "recent_form": {
+          "label": "Improving, Still Below Baseline"
+        }
+      }
+    },
+    {
+      "seed": 9,
+      "team": "Indiana",
+      "title_probability": 0.01233163201673234,
+      "title_probability_rank": 10,
+      "adv_srs": 98.37160068329942,
+      "record": "11-2",
+      "control_profile": {
+        "team": "Indiana",
+        "available": true,
+        "identity": "Balanced Control Team",
+        "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Strong"
+        },
+        "conversion": {
+          "label": "Elite"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Strong",
+            "percentile": 80.8,
+            "value": 0.4675324675324675
+          },
+          "control_denial": {
+            "label": "Elite",
+            "percentile": 93.12,
+            "value": 0.738562091503268
+          },
+          "control_finish": {
+            "label": "Elite",
+            "percentile": 90.22,
+            "value": 0.9166666666666666
+          },
+          "control_drive_shutout": {
+            "label": "Elite",
+            "percentile": 91.67,
+            "value": 0.22499999999999998
+          },
+          "control_production": {
+            "label": "Strong",
+            "percentile": 77.9,
+            "value": 2.538961038961039
+          },
+          "defensive_control_production_allowed": {
+            "label": "Elite",
+            "percentile": 96.01,
+            "value": 1.071895424836601
+          }
+        },
+        "control_rate": 0.440265,
+        "offensive_drives": 154.0,
+        "defensive_drives": 153.0,
+        "creation_waste": 0.5324675324675325,
+        "finish_waste": 0.08333333333333337,
+        "talent_yield": {
+          "label": "Above Expectation"
+        },
+        "recent_form": {
+          "label": "Improving, Still Below Baseline"
+        }
+      }
+    },
+    {
+      "seed": 11,
+      "team": "Iowa",
+      "title_probability": 0.011586489177106642,
+      "title_probability_rank": 11,
+      "adv_srs": 94.19912301394214,
+      "record": "10-2",
+      "control_profile": {
+        "team": "Iowa",
+        "available": true,
+        "identity": "Control Denial Team",
+        "summary": "Control Denial Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Strong"
+        },
+        "conversion": {
+          "label": "Above Average"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Above Average",
+            "percentile": 64.13,
+            "value": 0.4264705882352941
+          },
+          "control_denial": {
+            "label": "Elite",
+            "percentile": 97.46,
+            "value": 0.7664233576642336
+          },
+          "control_finish": {
+            "label": "Developing",
+            "percentile": 35.51,
+            "value": 0.8448275862068966
+          },
+          "control_drive_shutout": {
+            "label": "Elite",
+            "percentile": 96.74,
+            "value": 0.28125
+          },
+          "control_production": {
+            "label": "Average",
+            "percentile": 54.71,
+            "value": 2.1470588235294117
+          },
+          "defensive_control_production_allowed": {
+            "label": "Elite",
+            "percentile": 98.91,
+            "value": 0.9562043795620435
+          }
+        },
+        "control_rate": 0.452787,
+        "offensive_drives": 136.0,
+        "defensive_drives": 137.0,
+        "creation_waste": 0.5735294117647058,
+        "finish_waste": 0.15517241379310343,
+        "talent_yield": {
+          "label": "Above Expectation"
+        },
+        "recent_form": {
+          "label": "Stable"
+        }
+      }
+    },
+    {
+      "seed": 10,
+      "team": "Texas Tech",
+      "title_probability": 0.004958024469498046,
+      "title_probability_rank": 12,
+      "adv_srs": 95.6950085079201,
+      "record": "11-2",
+      "control_profile": {
+        "team": "Texas Tech",
+        "available": true,
+        "identity": "Conversion-Driven Profile",
+        "summary": "Conversion-Driven Profile. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Above Average"
+        },
+        "conversion": {
+          "label": "Strong"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Above Average",
+            "percentile": 67.75,
+            "value": 0.4327485380116959
+          },
+          "control_denial": {
+            "label": "Above Average",
+            "percentile": 65.58,
+            "value": 0.6573033707865168
+          },
+          "control_finish": {
+            "label": "Strong",
+            "percentile": 80.07,
+            "value": 0.9054054054054054
+          },
+          "control_drive_shutout": {
+            "label": "Strong",
+            "percentile": 88.04,
+            "value": 0.21311475409836067
+          },
+          "control_production": {
+            "label": "Above Average",
+            "percentile": 67.75,
+            "value": 2.3625730994152048
+          },
+          "defensive_control_production_allowed": {
+            "label": "Above Average",
+            "percentile": 70.65,
+            "value": 1.6348314606741576
+          }
+        },
+        "control_rate": 0.446766,
+        "offensive_drives": 171.0,
+        "defensive_drives": 178.0,
+        "creation_waste": 0.5672514619883041,
+        "finish_waste": 0.09459459459459463,
+        "talent_yield": {
+          "label": "Above Expectation"
+        },
+        "recent_form": {
+          "label": "Declining"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "field_size": 12,
+    "games_played": 0,
+    "total_games": 11,
+    "actual_champion": null,
+    "title_favorite": "Georgia",
+    "title_favorite_probability": 0.3992202368321416,
+    "projected_path_champion": "Georgia"
+  },
+  "schema_version": "live-cfp-room-v1",
+  "season": 2026,
+  "status": "selection_day_frozen_no_playoff_games_played",
+  "generated_at": "2026-12-06T17:53:21.747219+00:00",
+  "source": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds",
+  "official_field": [
+    {
+      "seed": 1,
+      "team": "Georgia"
+    },
+    {
+      "seed": 2,
+      "team": "Utah"
+    },
+    {
+      "seed": 3,
+      "team": "Notre Dame"
+    },
+    {
+      "seed": 4,
+      "team": "Wake Forest"
+    },
+    {
+      "seed": 5,
+      "team": "Texas"
+    },
+    {
+      "seed": 6,
+      "team": "Tennessee"
+    },
+    {
+      "seed": 7,
+      "team": "Miami"
+    },
+    {
+      "seed": 8,
+      "team": "BYU"
+    },
+    {
+      "seed": 9,
+      "team": "Indiana"
+    },
+    {
+      "seed": 10,
+      "team": "Texas Tech"
+    },
+    {
+      "seed": 11,
+      "team": "Iowa"
+    },
+    {
+      "seed": 12,
+      "team": "Boise State"
+    }
+  ],
+  "first_round_dates": "December 18\u201319, 2026",
+  "championship_pick": {
+    "team": "Georgia",
+    "frozen_at": "2026-12-06T17:53:21.747219+00:00",
+    "basis": "Official bracket with retained Fair Line matchup forecasts and historical confidence buckets"
+  },
+  "projection_note": "Projected advances are model forecasts, not played results. Campus advantage applies in the first round; later rounds use neutral sites. Title probabilities compose historical confidence-bucket estimates across the official path; they are not certified prospective title odds.",
+  "availability_note": "Completed evidence fetched and certified before this freeze; current-day completed finals are included. No playoff results or future roster news are inputs."
+}

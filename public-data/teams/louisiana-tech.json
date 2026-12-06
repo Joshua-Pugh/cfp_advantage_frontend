@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "Louisiana Tech",
   "full_name": "Louisiana Tech Bulldogs",
   "season": 2026,
   "conference": "Sun Belt",
   "classification": "fbs",
   "tier": "g5",
-  "record": "9-3",
-  "points_for": 416,
-  "points_against": 259,
-  "average_score_margin": 13.0833,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 53.592643,
-    "adv_schedule_strength": 24.155143,
-    "games_before_target": 12,
-    "recent_form": "Stable",
-    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
-    "talent_yield": 0.8948263579686366,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.439189,
-    "control_finish": 0.876923,
-    "control_denial": 0.558824,
-    "comparison_stats": {
-      "games_available": 12,
-      "yards_per_game": 394.7,
-      "yards_per_play": 6,
-      "points_per_drive": 2.55,
-      "rush_yards_per_game": 139.3,
-      "pass_yards_per_game": 255.3,
-      "turnover_margin": 13
-    }
-  },
+  "record": "9-4",
+  "points_for": 433,
+  "points_against": 300,
+  "average_score_margin": 10.2308,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/louisiana-tech/",
   "data_url": "https://cfpadvantage.com/public-data/teams/louisiana-tech.json"
 }

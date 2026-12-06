@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "Army",
   "full_name": "Army Black Knights",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 331,
   "points_against": 255,
   "average_score_margin": 6.9091,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 28.331165,
+    "adv_schedule_strength": 23.422075,
+    "games_before_target": 11,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 2.858482498334893,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.486486,
+    "control_finish": 0.925926,
+    "control_denial": 0.536585,
+    "comparison_stats": {
+      "games_available": 11,
+      "yards_per_game": 375.1,
+      "yards_per_play": 5.95,
+      "points_per_drive": 3,
+      "rush_yards_per_game": 311.5,
+      "pass_yards_per_game": 63.6,
+      "turnover_margin": 3
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/army/",
   "data_url": "https://cfpadvantage.com/public-data/teams/army.json"
 }

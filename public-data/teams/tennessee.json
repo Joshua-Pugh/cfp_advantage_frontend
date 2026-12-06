@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "Tennessee",
   "full_name": "Tennessee Volunteers",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 367,
   "points_against": 168,
   "average_score_margin": 16.5833,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 112.30736164152543,
+    "adv_schedule_strength": null,
+    "games_before_target": null,
+    "recent_form": null,
+    "recent_form_note": null,
+    "talent_yield": null,
+    "talent_yield_label": null,
+    "control_creation": null,
+    "control_finish": null,
+    "control_denial": null,
+    "comparison_stats": {
+      "games_available": null,
+      "yards_per_game": null,
+      "yards_per_play": null,
+      "points_per_drive": null,
+      "rush_yards_per_game": null,
+      "pass_yards_per_game": null,
+      "turnover_margin": null
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/tennessee/",
   "data_url": "https://cfpadvantage.com/public-data/teams/tennessee.json"
 }

@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "New Mexico",
   "full_name": "New Mexico Lobos",
   "season": 2026,
   "conference": "Mountain West",
   "classification": "fbs",
   "tier": "g5",
-  "record": "10-2",
-  "points_for": 394,
-  "points_against": 155,
-  "average_score_margin": 19.9167,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 63.377299,
-    "adv_schedule_strength": 16.585633,
-    "games_before_target": 12,
-    "recent_form": "Declining",
-    "recent_form_note": "Season-to-date ADV is high while recent results are declining and unstable.",
-    "talent_yield": 1.137548517092167,
-    "talent_yield_label": "Well Above Expectation",
-    "control_creation": 0.435714,
-    "control_finish": 0.868852,
-    "control_denial": 0.614815,
-    "comparison_stats": {
-      "games_available": 12,
-      "yards_per_game": 369.2,
-      "yards_per_play": 5.78,
-      "points_per_drive": 2.53,
-      "rush_yards_per_game": 208.5,
-      "pass_yards_per_game": 160.8,
-      "turnover_margin": 18
-    }
-  },
+  "record": "11-2",
+  "points_for": 424,
+  "points_against": 182,
+  "average_score_margin": 18.6154,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/new-mexico/",
   "data_url": "https://cfpadvantage.com/public-data/teams/new-mexico.json"
 }

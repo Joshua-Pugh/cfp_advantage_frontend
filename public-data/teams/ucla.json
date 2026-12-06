@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "UCLA",
   "full_name": "UCLA Bruins",
   "season": 2026,
   "conference": "Big Ten",
   "classification": "fbs",
   "tier": "power",
-  "record": "10-2",
-  "points_for": 350,
-  "points_against": 204,
-  "average_score_margin": 12.1667,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 90.481182,
-    "adv_schedule_strength": 49.168682,
-    "games_before_target": 12,
-    "recent_form": "Stable, Below Baseline",
-    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
-    "talent_yield": 0.47381226766265394,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.406667,
-    "control_finish": 0.803279,
-    "control_denial": 0.524823,
-    "comparison_stats": {
-      "games_available": 12,
-      "yards_per_game": 398.9,
-      "yards_per_play": 6.04,
-      "points_per_drive": 2.09,
-      "rush_yards_per_game": 181.8,
-      "pass_yards_per_game": 217.2,
-      "turnover_margin": 10
-    }
-  },
+  "record": "10-3",
+  "points_for": 371,
+  "points_against": 235,
+  "average_score_margin": 10.4615,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/ucla/",
   "data_url": "https://cfpadvantage.com/public-data/teams/ucla.json"
 }

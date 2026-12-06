@@ -1,3 +1,4 @@
+import { withLiveCfp } from "../src/lib/cfp-rounds.mjs";
 import { fetchArchiveTracker } from "../src/lib/model-record.mjs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -84,6 +85,9 @@ function cleanMatchup(game) {
     date: game.date || null,
     kickoff_at: game.kickoff_at || null,
     game_type: game.game_type || null,
+    cfp_round: game.cfp_round || null,
+    round_label: game.round_label || null,
+    date_range: game.date_range || null,
     away_team: game.away_team,
     away_full_name: game.away_full_name || game.away_team,
     away_conference: game.away_conference || null,
@@ -212,12 +216,16 @@ export function publicDiscoveryPlugin() {
       const season = seasons.at(-1);
       if (!season) throw new Error("No public season is available for discovery generation.");
 
-      const [weeklyPayload, teamPayload, liveTrackerPayload] = await Promise.all([
+      const [weeklyRaw, teamPayload, liveTrackerPayload] = await Promise.all([
         fetchJson("/api/product-a/current-week?limit=150&include_schedule_only=true"),
         fetchJson(`/api/teams?season=${encodeURIComponent(season)}&tier=fbs`),
         fetchArchiveTracker(),
       ]);
 
+      let liveRoom=null;
+      try { liveRoom=JSON.parse(await readFile(path.join(distDir,"public-data/live-cfp-2026-current.json"),"utf8")); }
+      catch(error) { if(error.code!=="ENOENT")throw error; }
+      const weeklyPayload=withLiveCfp(weeklyRaw,liveRoom);
       const games = (weeklyPayload.matchups || []).map(cleanMatchup);
       const teamRows = teamPayload.team_options || [];
       if (teamRows.length < 100) throw new Error(`Expected a complete FBS catalog; received ${teamRows.length} teams.`);

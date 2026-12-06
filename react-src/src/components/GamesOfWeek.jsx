@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-import { api } from "../lib/api";
+import { currentSlate as api } from "../lib/api";
 
 import LoadingDots from "./LoadingDots";
 import MatchupCard from "./MatchupCard";

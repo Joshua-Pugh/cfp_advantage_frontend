@@ -33,6 +33,7 @@ export function formatProjectionMargin(value) {
 }
 
 export function matchupDateLabel(matchup) {
+  if (matchup?.cfp_round && matchup?.date_range) return matchup.date_range;
   const kickoff =
     !matchup.kickoff_time_tbd && matchup.kickoff_at
       ? new Date(matchup.kickoff_at)

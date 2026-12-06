@@ -112,13 +112,12 @@ function MatchupCard({ matchup, logos }) {
 
         <div>
           <span title="How close the projected margin is, not model confidence">
-            Projection Closeness
+            {matchup.cfp_live ? "Estimated Win Chance" : "Projection Closeness"}
           </span>
 
           <strong>
             {formatPercent(
-              matchup.projection_closeness ??
-                matchup.close_matchup_risk,
+              matchup.cfp_live ? matchup.favorite_win_probability : (matchup.projection_closeness ?? matchup.close_matchup_risk),
               0
             )}
           </strong>

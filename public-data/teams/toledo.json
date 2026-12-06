@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "Toledo",
   "full_name": "Toledo Rockets",
   "season": 2026,
   "conference": "Mid-American",
   "classification": "fbs",
   "tier": "g5",
-  "record": "10-2",
-  "points_for": 396,
-  "points_against": 251,
-  "average_score_margin": 12.0833,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 39.667277,
-    "adv_schedule_strength": 8.781861,
-    "games_before_target": 12,
-    "recent_form": "Stable",
-    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
-    "talent_yield": 0.9009537467014636,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.446667,
-    "control_finish": 0.850746,
-    "control_denial": 0.633333,
-    "comparison_stats": {
-      "games_available": 12,
-      "yards_per_game": 438.4,
-      "yards_per_play": 6.32,
-      "points_per_drive": 2.84,
-      "rush_yards_per_game": 191.4,
-      "pass_yards_per_game": 247,
-      "turnover_margin": 3
-    }
-  },
+  "record": "11-2",
+  "points_for": 413,
+  "points_against": 267,
+  "average_score_margin": 11.2308,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/toledo/",
   "data_url": "https://cfpadvantage.com/public-data/teams/toledo.json"
 }

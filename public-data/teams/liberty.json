@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "Liberty",
   "full_name": "Liberty Flames",
   "season": 2026,
   "conference": "Conference USA",
   "classification": "fbs",
   "tier": "g5",
-  "record": "11-1",
-  "points_for": 425,
-  "points_against": 188,
-  "average_score_margin": 19.75,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 73.810589,
-    "adv_schedule_strength": 8.914756,
-    "games_before_target": 12,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": 0.8245567201984906,
-    "talent_yield_label": "Above Expectation",
-    "control_creation": 0.551471,
-    "control_finish": 0.866667,
-    "control_denial": 0.542636,
-    "comparison_stats": {
-      "games_available": 12,
-      "yards_per_game": 446.6,
-      "yards_per_play": 6.94,
-      "points_per_drive": 2.95,
-      "rush_yards_per_game": 229,
-      "pass_yards_per_game": 217.6,
-      "turnover_margin": 6
-    }
-  },
+  "record": "11-2",
+  "points_for": 442,
+  "points_against": 208,
+  "average_score_margin": 18,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/liberty/",
   "data_url": "https://cfpadvantage.com/public-data/teams/liberty.json"
 }

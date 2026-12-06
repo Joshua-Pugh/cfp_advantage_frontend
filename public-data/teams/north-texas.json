@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "North Texas",
   "full_name": "North Texas Mean Green",
   "season": 2026,
   "conference": "American Athletic",
   "classification": "fbs",
   "tier": "g5",
-  "record": "8-4",
-  "points_for": 465,
-  "points_against": 349,
-  "average_score_margin": 9.6667,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 46.695636,
-    "adv_schedule_strength": 25.289386,
-    "games_before_target": 12,
-    "recent_form": "Stable, Below Baseline",
-    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
-    "talent_yield": 0.1996628278746052,
-    "talent_yield_label": "Near Expectation",
-    "control_creation": 0.510204,
-    "control_finish": 0.92,
-    "control_denial": 0.605442,
-    "comparison_stats": {
-      "games_available": 12,
-      "yards_per_game": 495,
-      "yards_per_play": 6.88,
-      "points_per_drive": 2.91,
-      "rush_yards_per_game": 195.9,
-      "pass_yards_per_game": 299.1,
-      "turnover_margin": 5
-    }
-  },
+  "record": "8-5",
+  "points_for": 503,
+  "points_against": 388,
+  "average_score_margin": 8.8462,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/north-texas/",
   "data_url": "https://cfpadvantage.com/public-data/teams/north-texas.json"
 }

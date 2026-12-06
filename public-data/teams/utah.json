@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-03T22:25:24.431Z",
+  "generated_at": "2026-12-06T18:01:58.300Z",
   "team": "Utah",
   "full_name": "Utah Utes",
   "season": 2026,
   "conference": "Big 12",
   "classification": "fbs",
   "tier": "power",
-  "record": "12-0",
-  "points_for": 469,
-  "points_against": 231,
-  "average_score_margin": 19.8333,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 106.167493,
-    "adv_schedule_strength": 56.64666,
-    "games_before_target": 12,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": 1.5806534835337278,
-    "talent_yield_label": "Well Above Expectation",
-    "control_creation": 0.479452,
-    "control_finish": 0.928571,
-    "control_denial": 0.559748,
-    "comparison_stats": {
-      "games_available": 12,
-      "yards_per_game": 472.2,
-      "yards_per_play": 6.88,
-      "points_per_drive": 3.17,
-      "rush_yards_per_game": 207.5,
-      "pass_yards_per_game": 264.7,
-      "turnover_margin": 3
-    }
-  },
+  "record": "13-0",
+  "points_for": 503,
+  "points_against": 264,
+  "average_score_margin": 18.3846,
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/utah/",
   "data_url": "https://cfpadvantage.com/public-data/teams/utah.json"
 }
