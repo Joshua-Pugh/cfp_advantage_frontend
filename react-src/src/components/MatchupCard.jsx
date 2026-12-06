@@ -40,6 +40,7 @@ function MatchupCard({ matchup, logos }) {
       <div className="featured-matchup-title">
         <div className="featured-matchup-team">
           <span>Away</span>
+          <strong>{awayName}</strong>
 
           <span className="featured-team-mark">
             <TeamLogo
@@ -79,6 +80,7 @@ function MatchupCard({ matchup, logos }) {
 
         <div className="featured-matchup-team">
           <span>Home</span>
+          <strong>{homeName}</strong>
 
           <span className="featured-team-mark">
             <TeamLogo
