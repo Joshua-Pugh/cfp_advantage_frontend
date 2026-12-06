@@ -100,8 +100,7 @@ function GamesOfWeek() {
           </h2>
 
           <p className="panel-note">
-            Certified pregame outlooks for the games
-            that define the week.
+            {payload?.display_scope === "cfp_only" ? "Preliminary CFP forecasts. Certified picks await confirmed game data." : "Certified pregame outlooks for the games that define the week."}
           </p>
         </div>
 
@@ -204,7 +203,7 @@ function GamesOfWeek() {
               className="primary-action"
               href={`/matchups?full_slate=1#full-slate`}
             >
-              Explore All Week {week} Matchups
+              {payload?.display_scope === "cfp_only" ? "Explore CFP Matchups" : `Explore All Week ${week} Matchups`}
             </a>
           </div>
         </>

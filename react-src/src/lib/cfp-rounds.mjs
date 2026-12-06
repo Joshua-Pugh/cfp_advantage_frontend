@@ -16,7 +16,6 @@ export function withLiveCfp(weekly,room) {
     cfp_live:true,cfp_game:g,home_context:{pregame_adv_rating:g.diagnostic?.team_a?.adv_srs},
     away_context:{pregame_adv_rating:g.diagnostic?.team_b?.adv_srs},
   }));
-  const ids=new Set(playoff.map(g=>g.game_id));
-  return {...weekly,weekly_snapshot_available:true,status:{...weekly?.status,label:"CFP First Round & Upcoming Games"},
-    matchups:[...playoff,...(weekly?.matchups||[]).filter(g=>!ids.has(g.game_id))]};
+  return {...weekly,weekly_snapshot_available:true,display_scope:"cfp_only",status:{...weekly?.status,label:"CFP First Round"},
+    matchups:playoff};
 }

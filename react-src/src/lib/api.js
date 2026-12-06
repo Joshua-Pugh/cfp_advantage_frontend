@@ -1,3 +1,4 @@
+import liveRoom from "./live-cfp";
 import { withLiveCfp } from "./cfp-rounds.mjs";
 const API_BASE = import.meta.env.DEV
   ? ""
@@ -21,7 +22,6 @@ export async function api(path, options) {
 }
 
 export async function currentSlate(path) {
-  const [weekly,live]=await Promise.allSettled([api(path),fetch("/public-data/live-cfp-2026-current.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("No live playoff snapshot");return r.json()})]);
-  if(weekly.status!=="fulfilled"&&live.status!=="fulfilled")throw weekly.reason;
-  return withLiveCfp(weekly.status==="fulfilled"?weekly.value:{matchups:[],status:{season:2026}},live.status==="fulfilled"?live.value:null);
+  if (liveRoom?.official_tree) return withLiveCfp({matchups:[]},liveRoom);
+  return api(path);
 }

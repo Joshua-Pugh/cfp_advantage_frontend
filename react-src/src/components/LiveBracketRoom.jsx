@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
-import LoadingDots from "./LoadingDots";
+import { useState } from "react";
+import room from "../lib/live-cfp";
 import TeamLogo from "./TeamLogo";
 import { ROUND_LABELS, number, percent, sideLabel, DiagnosticTeam } from "./BracketDiagnostics";
 
@@ -9,10 +9,9 @@ export function LiveCfpForecast({ game, logos }) {
 }
 
 export default function LiveBracketRoom({ logos, seasons, onChangeSeason, onSelectGame }) {
-  const [room,setRoom]=useState(null);const [error,setError]=useState("");const [projected,setProjected]=useState(false);
-  useEffect(()=>{let active=true;fetch("/public-data/live-cfp-2026-current.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Live bracket unavailable");return r.json()}).then(r=>{if(active)setRoom(r)}).catch(()=>{if(active)setError("The live CFP bracket is temporarily unavailable.")});return()=>{active=false}},[]);
+  const [projected,setProjected]=useState(false);
   const name=team=><span className="team-name-with-logo"><TeamLogo team={team} logos={logos}/>{team}</span>;
-  return <section className="workspace-view static-page"><div className="panel-heading"><div><p className="eyebrow">Official CFP Field · Live Forecasts</p><h2>2026 Bracket Room</h2></div><p className="panel-note">Official paths, projected advances and current team profiles.</p></div><div className="page-controls compact-controls"><label><span>Season</span><select value="2026" onChange={e=>onChangeSeason(e.target.value)}>{seasons.map(s=><option key={s} value={s}>{s}</option>)}</select></label></div>{error?<p className="status-line warn">{error}</p>:!room?<LoadingDots text="Loading the live playoff bracket"/>:<>
+  return <section className="workspace-view static-page"><div className="panel-heading"><div><p className="eyebrow">Official CFP Field · Live Forecasts</p><h2>2026 Bracket Room</h2></div><p className="panel-note">Official paths, projected advances and current team profiles.</p></div><div className="page-controls compact-controls"><label><span>Season</span><select value="2026" onChange={e=>onChangeSeason(e.target.value)}>{seasons.map(s=><option key={s} value={s}>{s}</option>)}</select></label></div>{<>
     <div className="context-callout bracket-scope-note"><h3>Selection Day Snapshot</h3><p>The official 12-team field is set. No playoff games have been played. Switch to the projected path to see the model's picks advance; those are forecasts, not results. <a href={room.source} target="_blank" rel="noreferrer">Official bracket and seeds</a>.</p></div>
     <div className="summary-grid bracket-summary-grid"><div><span>Official ADV Championship Pick</span><strong>{room.championship_pick.team}</strong><small>Frozen December 6</small></div><div><span>Estimated Title Chance</span><strong>{percent(room.summary.title_favorite_probability)}</strong></div><div><span>Playoff Games Played</span><strong>{room.summary.games_played} / {room.summary.total_games}</strong></div><div><span>First Round</span><strong>December 18–19</strong><small>Higher seed hosts</small></div></div>
     <div className="panel-heading"><div><p className="eyebrow">Official Path</p><h2>Bracket Tree</h2></div><div className="page-controls"><button type="button" aria-pressed={!projected} onClick={()=>setProjected(false)}>Official Bracket</button><button type="button" aria-pressed={projected} onClick={()=>setProjected(true)}>Model Projected Path</button></div></div>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:11:40.266Z",
+  "generated_at": "2026-12-06T18:23:26.822Z",
   "team": "Navy",
   "full_name": "Navy Midshipmen",
   "season": 2026,
@@ -10,27 +10,7 @@
   "points_for": 329,
   "points_against": 334,
   "average_score_margin": -0.4545,
-  "current_pregame_profile": {
-    "pregame_adv_rating": 34.815531,
-    "adv_schedule_strength": 33.951895,
-    "games_before_target": 11,
-    "recent_form": "Improving, Still Below Baseline",
-    "recent_form_note": "Recent ADV has improved with manageable volatility.",
-    "talent_yield": 3.022287555288207,
-    "talent_yield_label": "Well Above Expectation",
-    "control_creation": 0.463415,
-    "control_finish": 0.877193,
-    "control_denial": 0.513514,
-    "comparison_stats": {
-      "games_available": 11,
-      "yards_per_game": 412.5,
-      "yards_per_play": 6.17,
-      "points_per_drive": 2.66,
-      "rush_yards_per_game": 299.1,
-      "pass_yards_per_game": 113.4,
-      "turnover_margin": -5
-    }
-  },
+  "current_pregame_profile": null,
   "canonical_url": "https://cfpadvantage.com/teams/2026/navy/",
   "data_url": "https://cfpadvantage.com/public-data/teams/navy.json"
 }
