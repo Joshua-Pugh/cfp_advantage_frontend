@@ -40,11 +40,12 @@ export function matchupDateLabel(matchup) {
       : null;
 
   if (kickoff && Number.isFinite(kickoff.getTime())) {
-    return kickoff.toLocaleDateString("en-US", {
-      month: "short",
-      day: "numeric",
-      timeZone: "America/New_York",
+    const day = kickoff.toLocaleDateString("en-US", {
+      month: "short", day: "numeric", timeZone: "America/New_York",
     });
+    return matchup.game_phase ? `${day} · ${kickoff.toLocaleTimeString("en-US", {
+      hour: "numeric", minute: "2-digit", timeZone: "America/New_York", timeZoneName: "short",
+    })}` : day;
   }
 
   const date = matchup.date

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "App State",
   "full_name": "App State Mountaineers",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 287,
   "points_against": 272,
   "average_score_margin": 1.25,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 12.443711,
+    "adv_schedule_strength": 16.964544,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": -0.33607325192234927,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.383562,
+    "control_finish": 0.803571,
+    "control_denial": 0.607143,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 375.2,
+      "yards_per_play": 5.59,
+      "points_per_drive": 1.94,
+      "rush_yards_per_game": 127.3,
+      "pass_yards_per_game": 247.9,
+      "turnover_margin": -3
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/app-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/app-state.json"
 }

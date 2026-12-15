@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "South Alabama",
   "full_name": "South Alabama Jaguars",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 379,
   "points_against": 352,
   "average_score_margin": 2.25,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 30.113063,
+    "adv_schedule_strength": 24.717229,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 0.7565163470238208,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.428571,
+    "control_finish": 0.9,
+    "control_denial": 0.592593,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 412.3,
+      "yards_per_play": 5.93,
+      "points_per_drive": 2.5,
+      "rush_yards_per_game": 207.8,
+      "pass_yards_per_game": 204.6,
+      "turnover_margin": 6
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/south-alabama/",
   "data_url": "https://cfpadvantage.com/public-data/teams/south-alabama.json"
 }

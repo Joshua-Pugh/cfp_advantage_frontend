@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874423",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-28",
+  "kickoff_at": "2026-12-28T19:00:00.000Z",
+  "game_type": "Freedom Mortgage Military Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "Army",
+  "away_full_name": "Army Black Knights",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Virginia Tech",
+  "home_full_name": "Virginia Tech Hokies",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "Virginia Tech Hokies",
+  "projected_margin": 1.07,
+  "projection_closeness": 0.9492,
+  "context_label": "Freedom Mortgage Military Bowl",
+  "context_note": "The baseline favors Virginia Tech, but the opponent owns the stronger control-and-finish profile.",
+  "matchup_conviction": {
+    "label": "Context Pushback",
+    "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
+    "historical_model_win_rate": 0.525,
+    "framework_support": {
+      "strength": "Framework Conflicts",
+      "support_components": 0,
+      "conflict_components": 5
+    }
+  },
+  "key_advantages": {
+    "Virginia Tech": [
+      "Stronger schedule context"
+    ],
+    "Army": [
+      "Stronger Control Creation",
+      "More consistent Control Rate",
+      "More efficient Control Finish",
+      "Stronger Control Denial",
+      "Higher Control Drive Shutout Rate",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 30.597846,
+    "adv_schedule_strength": 24.264512,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 2.858482498334893,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.508475,
+    "control_finish": 0.916667,
+    "control_denial": 0.589041,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 373.2,
+      "yards_per_play": 6,
+      "points_per_drive": 3.05,
+      "rush_yards_per_game": 309.2,
+      "pass_yards_per_game": 64,
+      "turnover_margin": 4
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 35.483016,
+    "adv_schedule_strength": 30.795516,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": -1.0884724846934486,
+    "talent_yield_label": "Well Below Expectation",
+    "control_creation": 0.410959,
+    "control_finish": 0.85,
+    "control_denial": 0.491525,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 393,
+      "yards_per_play": 5.56,
+      "points_per_drive": 2.27,
+      "rush_yards_per_game": 121,
+      "pass_yards_per_game": 272,
+      "turnover_margin": -9
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874423/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874423.json"
+}

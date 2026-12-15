@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874420",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-26",
+  "kickoff_at": "2026-12-26T22:30:00.000Z",
+  "game_type": "68 Ventures Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "Marshall",
+  "away_full_name": "Marshall Thundering Herd",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Central Michigan",
+  "home_full_name": "Central Michigan Chippewas",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "Central Michigan Chippewas",
+  "projected_margin": 3.04,
+  "projection_closeness": 0.8554,
+  "context_label": "68 Ventures Bowl",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Context Pushback",
+    "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
+    "historical_model_win_rate": 0.606,
+    "framework_support": {
+      "strength": "Framework Leans Against",
+      "support_components": 2,
+      "conflict_components": 3
+    }
+  },
+  "key_advantages": {
+    "Central Michigan": [
+      "More efficient Control Finish",
+      "Higher Control Drive Shutout Rate",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ],
+    "Marshall": [
+      "Stronger Control Creation",
+      "Stronger Control Denial"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 19.827117,
+    "adv_schedule_strength": 20.264617,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 0.14873942443211408,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.403974,
+    "control_finish": 0.721311,
+    "control_denial": 0.632,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 384.9,
+      "yards_per_play": 5.58,
+      "points_per_drive": 1.77,
+      "rush_yards_per_game": 179.9,
+      "pass_yards_per_game": 205,
+      "turnover_margin": -5
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 18.327349,
+    "adv_schedule_strength": 16.285683,
+    "games_before_target": 12,
+    "recent_form": "Stable, Above Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 0.01844227788869135,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.368,
+    "control_finish": 0.782609,
+    "control_denial": 0.596026,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 323.6,
+      "yards_per_play": 5.07,
+      "points_per_drive": 1.9,
+      "rush_yards_per_game": 195.1,
+      "pass_yards_per_game": 128.5,
+      "turnover_margin": 1
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874420/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874420.json"
+}

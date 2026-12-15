@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Virginia Tech",
   "full_name": "Virginia Tech Hokies",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 363,
   "points_against": 320,
   "average_score_margin": 3.5833,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 35.483016,
+    "adv_schedule_strength": 30.795516,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": -1.0884724846934486,
+    "talent_yield_label": "Well Below Expectation",
+    "control_creation": 0.410959,
+    "control_finish": 0.85,
+    "control_denial": 0.491525,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 393,
+      "yards_per_play": 5.56,
+      "points_per_drive": 2.27,
+      "rush_yards_per_game": 121,
+      "pass_yards_per_game": 272,
+      "turnover_margin": -9
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/virginia-tech/",
   "data_url": "https://cfpadvantage.com/public-data/teams/virginia-tech.json"
 }

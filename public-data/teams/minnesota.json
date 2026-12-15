@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Minnesota",
   "full_name": "Minnesota Golden Gophers",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 261,
   "points_against": 285,
   "average_score_margin": -2,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 44.347964,
+    "adv_schedule_strength": 55.295881,
+    "games_before_target": 12,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
+    "talent_yield": -0.6458310127458285,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.307692,
+    "control_finish": 0.840909,
+    "control_denial": 0.590604,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 290.7,
+      "yards_per_play": 4.78,
+      "points_per_drive": 1.52,
+      "rush_yards_per_game": 91.2,
+      "pass_yards_per_game": 199.5,
+      "turnover_margin": 8
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/minnesota/",
   "data_url": "https://cfpadvantage.com/public-data/teams/minnesota.json"
 }

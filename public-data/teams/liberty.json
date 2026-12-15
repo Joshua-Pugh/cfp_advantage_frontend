@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Liberty",
   "full_name": "Liberty Flames",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 442,
   "points_against": 208,
   "average_score_margin": 18,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 70.348898,
+    "adv_schedule_strength": 11.233513,
+    "games_before_target": 13,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": 0.724229469361477,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.538462,
+    "control_finish": 0.87013,
+    "control_denial": 0.583333,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 433.2,
+      "yards_per_play": 6.88,
+      "points_per_drive": 2.92,
+      "rush_yards_per_game": 223.8,
+      "pass_yards_per_game": 209.5,
+      "turnover_margin": 7
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/liberty/",
   "data_url": "https://cfpadvantage.com/public-data/teams/liberty.json"
 }

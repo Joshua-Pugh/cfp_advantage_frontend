@@ -100,7 +100,7 @@ function GamesOfWeek() {
           </h2>
 
           <p className="panel-note">
-            {payload?.display_scope === "cfp_only" ? "Preliminary CFP forecasts. Certified picks await confirmed game data." : "Certified pregame outlooks for the games that define the week."}
+            {payload?.display_scope === "postseason" ? "Frozen bowl and CFP forecasts. Late opt-outs and lineup changes are not automatically included." : payload?.display_scope === "cfp_only" ? "Preliminary CFP forecasts. Certified picks await confirmed game data." : "Certified pregame outlooks for the games that define the week."}
           </p>
         </div>
 
@@ -176,7 +176,7 @@ function GamesOfWeek() {
             className="featured-matchup-grid matchup-rail"
             aria-label="Games of the week"
           >
-            {matchups.map((matchup) => (
+            {matchups.slice(0, 8).map((matchup) => (
               <MatchupCard
                 key={matchup.game_id}
                 matchup={matchup}
@@ -203,7 +203,7 @@ function GamesOfWeek() {
               className="primary-action"
               href={`/matchups?full_slate=1#full-slate`}
             >
-              {payload?.display_scope === "cfp_only" ? "Explore CFP Matchups" : `Explore All Week ${week} Matchups`}
+              {payload?.display_scope === "postseason" ? "Explore Bowl & CFP Matchups" : payload?.display_scope === "cfp_only" ? "Explore CFP Matchups" : `Explore All Week ${week} Matchups`}
             </a>
           </div>
         </>

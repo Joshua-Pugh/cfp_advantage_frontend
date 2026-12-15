@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Wisconsin",
   "full_name": "Wisconsin Badgers",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 311,
   "points_against": 186,
   "average_score_margin": 10.4167,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 80.264083,
+    "adv_schedule_strength": 49.951583,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 0.2397877410562056,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.390244,
+    "control_finish": 0.895833,
+    "control_denial": 0.620438,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 341.7,
+      "yards_per_play": 5.77,
+      "points_per_drive": 2.26,
+      "rush_yards_per_game": 164.8,
+      "pass_yards_per_game": 176.9,
+      "turnover_margin": -4
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/wisconsin/",
   "data_url": "https://cfpadvantage.com/public-data/teams/wisconsin.json"
 }

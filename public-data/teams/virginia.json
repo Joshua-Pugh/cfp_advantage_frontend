@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Virginia",
   "full_name": "Virginia Cavaliers",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 347,
   "points_against": 252,
   "average_score_margin": 7.9167,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 54.933287,
+    "adv_schedule_strength": 39.849954,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": -0.09178521124968386,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.410072,
+    "control_finish": 0.894737,
+    "control_denial": 0.538462,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 371.3,
+      "yards_per_play": 5.55,
+      "points_per_drive": 2.19,
+      "rush_yards_per_game": 159.2,
+      "pass_yards_per_game": 212.1,
+      "turnover_margin": 11
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/virginia/",
   "data_url": "https://cfpadvantage.com/public-data/teams/virginia.json"
 }

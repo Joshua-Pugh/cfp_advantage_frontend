@@ -216,8 +216,11 @@ export function publicDiscoveryPlugin() {
       const season = seasons.at(-1);
       if (!season) throw new Error("No public season is available for discovery generation.");
 
+      let postseason=null;
+      try { postseason=JSON.parse(await readFile(path.join(distDir,"public-data/postseason-current.json"),"utf8")); }
+      catch(error) { if(error.code!=="ENOENT")throw error; }
       const [weeklyRaw, teamPayload, liveTrackerPayload] = await Promise.all([
-        fetchJson("/api/product-a/current-week?limit=150&include_schedule_only=true"),
+        postseason?.matchups?.length ? Promise.resolve(postseason) : fetchJson("/api/product-a/current-week?limit=150&include_schedule_only=true"),
         fetchJson(`/api/teams?season=${encodeURIComponent(season)}&tier=fbs`),
         fetchArchiveTracker(),
       ]);

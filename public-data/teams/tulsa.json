@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Tulsa",
   "full_name": "Tulsa Golden Hurricane",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 400,
   "points_against": 268,
   "average_score_margin": 11,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 46.292016,
+    "adv_schedule_strength": 23.573266,
+    "games_before_target": 12,
+    "recent_form": "Stable, Above Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 0.20044834881660947,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.435374,
+    "control_finish": 0.90625,
+    "control_denial": 0.621429,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 398.1,
+      "yards_per_play": 6.11,
+      "points_per_drive": 2.63,
+      "rush_yards_per_game": 161.2,
+      "pass_yards_per_game": 236.8,
+      "turnover_margin": 11
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/tulsa/",
   "data_url": "https://cfpadvantage.com/public-data/teams/tulsa.json"
 }

@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874415",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-24",
+  "kickoff_at": "2026-12-24T19:30:00.000Z",
+  "game_type": "Isleta New Mexico Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "Wyoming",
+  "away_full_name": "Wyoming Cowboys",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Tulane",
+  "home_full_name": "Tulane Green Wave",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "Tulane Green Wave",
+  "projected_margin": 0.71,
+  "projection_closeness": 0.9663,
+  "context_label": "Isleta New Mexico Bowl",
+  "context_note": "The baseline favors Tulane, but the opponent owns the stronger control-and-finish profile.",
+  "matchup_conviction": {
+    "label": "Context Pushback",
+    "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
+    "historical_model_win_rate": 0.606,
+    "framework_support": {
+      "strength": "Framework Leans Against",
+      "support_components": 0,
+      "conflict_components": 3
+    }
+  },
+  "key_advantages": {
+    "Tulane": [
+      "Stronger schedule context"
+    ],
+    "Wyoming": [
+      "More consistent Control Rate",
+      "More efficient Control Finish",
+      "Higher Control Drive Shutout Rate",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 15.652094,
+    "adv_schedule_strength": 19.058344,
+    "games_before_target": 12,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": -0.09197753476177595,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.357143,
+    "control_finish": 0.888889,
+    "control_denial": 0.654412,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 332.7,
+      "yards_per_play": 5.72,
+      "points_per_drive": 2.07,
+      "rush_yards_per_game": 177,
+      "pass_yards_per_game": 155.7,
+      "turnover_margin": -3
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 15.253688,
+    "adv_schedule_strength": 32.482854,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": -1.038726281052097,
+    "talent_yield_label": "Well Below Expectation",
+    "control_creation": 0.345588,
+    "control_finish": 0.787234,
+    "control_denial": 0.642857,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 343.2,
+      "yards_per_play": 5.52,
+      "points_per_drive": 1.77,
+      "rush_yards_per_game": 139.2,
+      "pass_yards_per_game": 204,
+      "turnover_margin": -8
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874415/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874415.json"
+}

@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874414",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-24",
+  "kickoff_at": "2026-12-24T02:00:00.000Z",
+  "game_type": "Frisco Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "Liberty",
+  "away_full_name": "Liberty Flames",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "New Mexico",
+  "home_full_name": "New Mexico Lobos",
+  "home_conference": null,
+  "home_ap_rank": 25,
+  "projected_winner": "Liberty Flames",
+  "projected_margin": 1.04,
+  "projection_closeness": 0.9505,
+  "context_label": "Frisco Bowl",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Fragile Edge",
+    "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+    "historical_model_win_rate": 0.66,
+    "framework_support": {
+      "strength": "Framework Strongly Supports",
+      "support_components": 5,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "New Mexico": [
+      "Stronger schedule context"
+    ],
+    "Liberty": [
+      "Stronger Control Creation",
+      "More consistent Control Rate",
+      "Stronger Control Denial",
+      "Higher overall ADV strength",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 70.348898,
+    "adv_schedule_strength": 11.233513,
+    "games_before_target": 13,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": 0.724229469361477,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.538462,
+    "control_finish": 0.87013,
+    "control_denial": 0.583333,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 433.2,
+      "yards_per_play": 6.88,
+      "points_per_drive": 2.92,
+      "rush_yards_per_game": 223.8,
+      "pass_yards_per_game": 209.5,
+      "turnover_margin": 7
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 62.759626,
+    "adv_schedule_strength": 19.528857,
+    "games_before_target": 13,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 1.1214913916702538,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.416667,
+    "control_finish": 0.876923,
+    "control_denial": 0.461538,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 363.2,
+      "yards_per_play": 5.61,
+      "points_per_drive": 2.45,
+      "rush_yards_per_game": 196.3,
+      "pass_yards_per_game": 166.8,
+      "turnover_margin": 18
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874414/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874414.json"
+}

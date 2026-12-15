@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874295",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-19",
+  "kickoff_at": "2026-12-19T01:00:00.000Z",
+  "game_type": "CFP First Round",
+  "cfp_round": "cfp_first_round",
+  "round_label": "CFP First Round",
+  "date_range": null,
+  "away_team": "Indiana",
+  "away_full_name": "Indiana Hoosiers",
+  "away_conference": null,
+  "away_ap_rank": 8,
+  "home_team": "BYU",
+  "home_full_name": "BYU Cougars",
+  "home_conference": null,
+  "home_ap_rank": 10,
+  "projected_winner": "BYU Cougars",
+  "projected_margin": 6.21,
+  "projection_closeness": 0.7042,
+  "context_label": "CFP First Round",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Fragile Edge",
+    "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+    "historical_model_win_rate": 0.613,
+    "framework_support": {
+      "strength": "Mixed / Neutral",
+      "support_components": 1,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "BYU": [
+      "More consistent Control Rate",
+      "Stronger schedule context"
+    ],
+    "Indiana": [
+      "More efficient Control Finish",
+      "Higher Control Drive Shutout Rate",
+      "Higher overall ADV strength"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 98.342688,
+    "adv_schedule_strength": 49.333073,
+    "games_before_target": 13,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 0.9499163950420874,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.467532,
+    "control_finish": 0.916667,
+    "control_denial": 0.522388,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 410.8,
+      "yards_per_play": 6.77,
+      "points_per_drive": 2.43,
+      "rush_yards_per_game": 176.6,
+      "pass_yards_per_game": 234.2,
+      "turnover_margin": 9
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 92.48433,
+    "adv_schedule_strength": 60.14058,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 2.1881175582292003,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.477612,
+    "control_finish": 0.859375,
+    "control_denial": 0.532468,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 398.1,
+      "yards_per_play": 6.23,
+      "points_per_drive": 2.66,
+      "rush_yards_per_game": 174.8,
+      "pass_yards_per_game": 223.3,
+      "turnover_margin": 0
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874295/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874295.json"
+}

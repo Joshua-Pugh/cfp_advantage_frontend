@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Central Michigan",
   "full_name": "Central Michigan Chippewas",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 244,
   "points_against": 271,
   "average_score_margin": -2.25,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 18.327349,
+    "adv_schedule_strength": 16.285683,
+    "games_before_target": 12,
+    "recent_form": "Stable, Above Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 0.01844227788869135,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.368,
+    "control_finish": 0.782609,
+    "control_denial": 0.596026,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 323.6,
+      "yards_per_play": 5.07,
+      "points_per_drive": 1.9,
+      "rush_yards_per_game": 195.1,
+      "pass_yards_per_game": 128.5,
+      "turnover_margin": 1
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/central-michigan/",
   "data_url": "https://cfpadvantage.com/public-data/teams/central-michigan.json"
 }

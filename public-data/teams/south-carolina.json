@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "South Carolina",
   "full_name": "South Carolina Gamecocks",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 341,
   "points_against": 300,
   "average_score_margin": 3.4167,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 61.640763,
+    "adv_schedule_strength": 62.36993,
+    "games_before_target": 12,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": -0.8848316705552778,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.446043,
+    "control_finish": 0.854839,
+    "control_denial": 0.684211,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 412.7,
+      "yards_per_play": 6.08,
+      "points_per_drive": 2.32,
+      "rush_yards_per_game": 187.2,
+      "pass_yards_per_game": 225.5,
+      "turnover_margin": -11
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/south-carolina/",
   "data_url": "https://cfpadvantage.com/public-data/teams/south-carolina.json"
 }

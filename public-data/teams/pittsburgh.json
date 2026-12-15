@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Pittsburgh",
   "full_name": "Pittsburgh Panthers",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 324,
   "points_against": 277,
   "average_score_margin": 3.9167,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 44.268702,
+    "adv_schedule_strength": 38.997868,
+    "games_before_target": 12,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": -0.14283892965171582,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.386667,
+    "control_finish": 0.810345,
+    "control_denial": 0.516556,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 403.2,
+      "yards_per_play": 5.81,
+      "points_per_drive": 2.02,
+      "rush_yards_per_game": 157.8,
+      "pass_yards_per_game": 245.4,
+      "turnover_margin": -2
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/pittsburgh/",
   "data_url": "https://cfpadvantage.com/public-data/teams/pittsburgh.json"
 }

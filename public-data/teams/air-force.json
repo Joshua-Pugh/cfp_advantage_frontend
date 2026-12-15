@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Air Force",
   "full_name": "Air Force Falcons",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 353,
   "points_against": 241,
   "average_score_margin": 9.3333,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 46.176728,
+    "adv_schedule_strength": 17.916311,
+    "games_before_target": 12,
+    "recent_form": "Stable, Above Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 4.24064447310534,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.538462,
+    "control_finish": 0.825397,
+    "control_denial": 0.614907,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 413.9,
+      "yards_per_play": 5.73,
+      "points_per_drive": 3.13,
+      "rush_yards_per_game": 335.9,
+      "pass_yards_per_game": 78.7,
+      "turnover_margin": 1
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/air-force/",
   "data_url": "https://cfpadvantage.com/public-data/teams/air-force.json"
 }

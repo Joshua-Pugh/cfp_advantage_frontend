@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Kennesaw State",
   "full_name": "Kennesaw State Owls",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 322,
   "points_against": 305,
   "average_score_margin": 1.4167,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 21.683583,
+    "adv_schedule_strength": 27.121083,
+    "games_before_target": 12,
+    "recent_form": "Stable, Above Baseline",
+    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
+    "talent_yield": 0.2587753540233325,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.378571,
+    "control_finish": 0.90566,
+    "control_denial": 0.564626,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 363.3,
+      "yards_per_play": 5.6,
+      "points_per_drive": 2.06,
+      "rush_yards_per_game": 129.8,
+      "pass_yards_per_game": 233.6,
+      "turnover_margin": 0
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/kennesaw-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/kennesaw-state.json"
 }

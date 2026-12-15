@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "North Texas",
   "full_name": "North Texas Mean Green",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 503,
   "points_against": 388,
   "average_score_margin": 8.8462,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 49.325023,
+    "adv_schedule_strength": 26.507715,
+    "games_before_target": 13,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 0.28543132589712517,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.50625,
+    "control_finish": 0.91358,
+    "control_denial": 0.650307,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 483.2,
+      "yards_per_play": 6.83,
+      "points_per_drive": 2.91,
+      "rush_yards_per_game": 195.6,
+      "pass_yards_per_game": 287.5,
+      "turnover_margin": 6
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/north-texas/",
   "data_url": "https://cfpadvantage.com/public-data/teams/north-texas.json"
 }

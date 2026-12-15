@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874424",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-29",
+  "kickoff_at": "2026-12-29T19:00:00.000Z",
+  "game_type": "JLab Birmingham Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "East Carolina",
+  "away_full_name": "East Carolina Pirates",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "South Carolina",
+  "home_full_name": "South Carolina Gamecocks",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "South Carolina Gamecocks",
+  "projected_margin": 21.07,
+  "projection_closeness": 0,
+  "context_label": "JLab Birmingham Bowl",
+  "context_note": "South Carolina owns support across control, finishing, denial, and finishing resistance.",
+  "matchup_conviction": {
+    "label": "Strong Separation",
+    "note": "Large baseline separation with non-conflicting matchup context. Historically, this game shape has been much harder to overturn.",
+    "historical_model_win_rate": 0.907,
+    "framework_support": {
+      "strength": "Framework Strongly Supports",
+      "support_components": 5,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "South Carolina": [
+      "Stronger Control Creation",
+      "More consistent Control Rate",
+      "More efficient Control Finish",
+      "Stronger Control Denial",
+      "Higher Control Drive Shutout Rate",
+      "Higher overall ADV strength",
+      "Stronger schedule context",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ],
+    "East Carolina": []
+  },
+  "away_profile": {
+    "pregame_adv_rating": 30.084147,
+    "adv_schedule_strength": 21.469564,
+    "games_before_target": 12,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": -0.2507128391938385,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.315789,
+    "control_finish": 0.729167,
+    "control_denial": 0.553957,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 348.1,
+      "yards_per_play": 4.95,
+      "points_per_drive": 1.56,
+      "rush_yards_per_game": 158.3,
+      "pass_yards_per_game": 189.8,
+      "turnover_margin": -4
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 61.640763,
+    "adv_schedule_strength": 62.36993,
+    "games_before_target": 12,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": -0.8848316705552778,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.446043,
+    "control_finish": 0.854839,
+    "control_denial": 0.684211,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 412.7,
+      "yards_per_play": 6.08,
+      "points_per_drive": 2.32,
+      "rush_yards_per_game": 187.2,
+      "pass_yards_per_game": 225.5,
+      "turnover_margin": -11
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874424/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874424.json"
+}

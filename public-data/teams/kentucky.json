@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Kentucky",
   "full_name": "Kentucky Wildcats",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 321,
   "points_against": 302,
   "average_score_margin": 1.5833,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 76.52395,
+    "adv_schedule_strength": 72.02395,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": -0.038529888021865855,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.396947,
+    "control_finish": 0.865385,
+    "control_denial": 0.580882,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 368.2,
+      "yards_per_play": 5.76,
+      "points_per_drive": 2.5,
+      "rush_yards_per_game": 153.8,
+      "pass_yards_per_game": 214.3,
+      "turnover_margin": 6
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/kentucky/",
   "data_url": "https://cfpadvantage.com/public-data/teams/kentucky.json"
 }

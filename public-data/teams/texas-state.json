@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Texas State",
   "full_name": "Texas State Bobcats",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 457,
   "points_against": 363,
   "average_score_margin": 7.8333,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 66.785001,
+    "adv_schedule_strength": 44.472501,
+    "games_before_target": 12,
+    "recent_form": "Stable, Above Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 0.7534551311489219,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.55102,
+    "control_finish": 0.814815,
+    "control_denial": 0.5625,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 512,
+      "yards_per_play": 6.81,
+      "points_per_drive": 2.95,
+      "rush_yards_per_game": 251,
+      "pass_yards_per_game": 261,
+      "turnover_margin": -5
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/texas-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/texas-state.json"
 }

@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874407",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-21",
+  "kickoff_at": "2026-12-21T16:00:00.000Z",
+  "game_type": "Myrtle Beach Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "App State",
+  "away_full_name": "App State Mountaineers",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Middle Tennessee",
+  "home_full_name": "Middle Tennessee Blue Raiders",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "Middle Tennessee Blue Raiders",
+  "projected_margin": 4.39,
+  "projection_closeness": 0.7909,
+  "context_label": "Myrtle Beach Bowl",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Fragile Edge",
+    "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+    "historical_model_win_rate": 0.613,
+    "framework_support": {
+      "strength": "Mixed / Neutral",
+      "support_components": 2,
+      "conflict_components": 1
+    }
+  },
+  "key_advantages": {
+    "Middle Tennessee": [
+      "More efficient Control Finish",
+      "Higher Control Drive Shutout Rate",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ],
+    "App State": []
+  },
+  "away_profile": {
+    "pregame_adv_rating": 12.443711,
+    "adv_schedule_strength": 16.964544,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": -0.33607325192234927,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.383562,
+    "control_finish": 0.803571,
+    "control_denial": 0.607143,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 375.2,
+      "yards_per_play": 5.59,
+      "points_per_drive": 1.94,
+      "rush_yards_per_game": 127.3,
+      "pass_yards_per_game": 247.9,
+      "turnover_margin": -3
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 15.174298,
+    "adv_schedule_strength": 17.299298,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": -0.4799060165685033,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.392857,
+    "control_finish": 0.909091,
+    "control_denial": 0.616438,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 373.5,
+      "yards_per_play": 6.01,
+      "points_per_drive": 2.23,
+      "rush_yards_per_game": 157.2,
+      "pass_yards_per_game": 216.2,
+      "turnover_margin": 7
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874407/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874407.json"
+}

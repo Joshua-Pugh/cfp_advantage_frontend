@@ -1,3 +1,5 @@
+import { publishedPostseasonForPath } from "./postseason-slate.mjs";
+import postseason from "../../public/public-data/postseason-current.json";
 import liveRoom from "./live-cfp";
 import { withLiveCfp } from "./cfp-rounds.mjs";
 const API_BASE = import.meta.env.DEV
@@ -12,6 +14,8 @@ export function apiUrl(path) {
 }
 
 export async function api(path, options) {
+  const published = publishedPostseasonForPath(path,postseason);
+  if (published) return published;
   const response = await fetch(apiUrl(path), options);
 
   if (!response.ok) {
@@ -22,6 +26,7 @@ export async function api(path, options) {
 }
 
 export async function currentSlate(path) {
+  if (postseason?.matchups?.length) return postseason;
   if (liveRoom?.official_tree) return withLiveCfp({matchups:[]},liveRoom);
   return api(path);
 }

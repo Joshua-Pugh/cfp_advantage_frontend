@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401932016",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-17",
+  "kickoff_at": "2026-12-17T00:30:00.000Z",
+  "game_type": "TransPerfect San Juan Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "South Alabama",
+  "away_full_name": "South Alabama Jaguars",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Fresno State",
+  "home_full_name": "Fresno State Bulldogs",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "Fresno State Bulldogs",
+  "projected_margin": 6,
+  "projection_closeness": 0.7144,
+  "context_label": "TransPerfect San Juan Bowl",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Context Pushback",
+    "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
+    "historical_model_win_rate": 0.606,
+    "framework_support": {
+      "strength": "Framework Leans Against",
+      "support_components": 0,
+      "conflict_components": 2
+    }
+  },
+  "key_advantages": {
+    "Fresno State": [
+      "Higher overall ADV strength",
+      "Stronger schedule context"
+    ],
+    "South Alabama": [
+      "Stronger Control Creation",
+      "Stronger Control Denial"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 30.113063,
+    "adv_schedule_strength": 24.717229,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 0.7565163470238208,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.428571,
+    "control_finish": 0.9,
+    "control_denial": 0.592593,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 412.3,
+      "yards_per_play": 5.93,
+      "points_per_drive": 2.5,
+      "rush_yards_per_game": 207.8,
+      "pass_yards_per_game": 204.6,
+      "turnover_margin": 6
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 46.144431,
+    "adv_schedule_strength": 39.206931,
+    "games_before_target": 12,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
+    "talent_yield": 0.3112136308670327,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.407407,
+    "control_finish": 0.909091,
+    "control_denial": 0.571429,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 355.1,
+      "yards_per_play": 5.71,
+      "points_per_drive": 2.27,
+      "rush_yards_per_game": 133.9,
+      "pass_yards_per_game": 221.2,
+      "turnover_margin": 6
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401932016/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401932016.json"
+}

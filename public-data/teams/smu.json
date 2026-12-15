@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "SMU",
   "full_name": "SMU Mustangs",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 377,
   "points_against": 314,
   "average_score_margin": 5.25,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 67.427703,
+    "adv_schedule_strength": 48.865203,
+    "games_before_target": 12,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 0.011772494245645637,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.5,
+    "control_finish": 0.867647,
+    "control_denial": 0.604938,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 447.3,
+      "yards_per_play": 6.52,
+      "points_per_drive": 2.67,
+      "rush_yards_per_game": 142.1,
+      "pass_yards_per_game": 305.2,
+      "turnover_margin": -2
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/smu/",
   "data_url": "https://cfpadvantage.com/public-data/teams/smu.json"
 }

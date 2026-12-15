@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874428",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-30",
+  "kickoff_at": "2026-12-30T20:00:00.000Z",
+  "game_type": "Liberty Mutual Music City Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "Penn State",
+  "away_full_name": "Penn State Nittany Lions",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Kentucky",
+  "home_full_name": "Kentucky Wildcats",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "Kentucky Wildcats",
+  "projected_margin": 4.68,
+  "projection_closeness": 0.7771,
+  "context_label": "Liberty Mutual Music City Bowl",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Context Pushback",
+    "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
+    "historical_model_win_rate": 0.525,
+    "framework_support": {
+      "strength": "Framework Conflicts",
+      "support_components": 1,
+      "conflict_components": 4
+    }
+  },
+  "key_advantages": {
+    "Kentucky": [
+      "More consistent Control Rate",
+      "Higher overall ADV strength",
+      "Stronger schedule context"
+    ],
+    "Penn State": [
+      "Stronger Control Creation",
+      "More efficient Control Finish",
+      "Stronger Control Denial",
+      "Higher Control Drive Shutout Rate",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 70.635514,
+    "adv_schedule_strength": 45.156347,
+    "games_before_target": 12,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": -0.03175408215245512,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.419118,
+    "control_finish": 0.912281,
+    "control_denial": 0.603053,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 390.5,
+      "yards_per_play": 5.97,
+      "points_per_drive": 2.45,
+      "rush_yards_per_game": 157.5,
+      "pass_yards_per_game": 233,
+      "turnover_margin": 5
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 76.52395,
+    "adv_schedule_strength": 72.02395,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": -0.038529888021865855,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.396947,
+    "control_finish": 0.865385,
+    "control_denial": 0.580882,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 368.2,
+      "yards_per_play": 5.76,
+      "points_per_drive": 2.5,
+      "rush_yards_per_game": 153.8,
+      "pass_yards_per_game": 214.3,
+      "turnover_margin": 6
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874428/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874428.json"
+}

@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874413",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-23",
+  "kickoff_at": "2026-12-23T22:30:00.000Z",
+  "game_type": "Lockheed Martin Armed Forces Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "UTSA",
+  "away_full_name": "UTSA Roadrunners",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Air Force",
+  "home_full_name": "Air Force Falcons",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "Air Force Falcons",
+  "projected_margin": 6.97,
+  "projection_closeness": 0.668,
+  "context_label": "Lockheed Martin Armed Forces Bowl",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Fragile Edge",
+    "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+    "historical_model_win_rate": 0.613,
+    "framework_support": {
+      "strength": "Framework Strongly Supports",
+      "support_components": 5,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "Air Force": [
+      "Stronger Control Creation",
+      "More consistent Control Rate",
+      "Stronger Control Denial",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ],
+    "UTSA": [
+      "More efficient Control Finish",
+      "Higher Control Drive Shutout Rate",
+      "Stronger schedule context"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 43.948767,
+    "adv_schedule_strength": 36.506459,
+    "games_before_target": 13,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": 0.16020029936104951,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.385093,
+    "control_finish": 0.903226,
+    "control_denial": 0.461538,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 398,
+      "yards_per_play": 5.85,
+      "points_per_drive": 2.42,
+      "rush_yards_per_game": 175.5,
+      "pass_yards_per_game": 222.5,
+      "turnover_margin": 3
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 46.176728,
+    "adv_schedule_strength": 17.916311,
+    "games_before_target": 12,
+    "recent_form": "Stable, Above Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 4.24064447310534,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.538462,
+    "control_finish": 0.825397,
+    "control_denial": 0.614907,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 413.9,
+      "yards_per_play": 5.73,
+      "points_per_drive": 3.13,
+      "rush_yards_per_game": 335.9,
+      "pass_yards_per_game": 78.7,
+      "turnover_margin": 1
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874413/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874413.json"
+}

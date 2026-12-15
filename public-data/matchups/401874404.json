@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874404",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-16",
+  "kickoff_at": "2026-12-16T02:00:00.000Z",
+  "game_type": "Frisco Football Classic",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "Buffalo",
+  "away_full_name": "Buffalo Bulls",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "North Texas",
+  "home_full_name": "North Texas Mean Green",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "North Texas Mean Green",
+  "projected_margin": 17.99,
+  "projection_closeness": 0.1435,
+  "context_label": "Frisco Football Classic",
+  "context_note": "North Texas owns support across control, finishing, denial, and finishing resistance.",
+  "matchup_conviction": {
+    "label": "Strong Separation",
+    "note": "Large baseline separation with non-conflicting matchup context. Historically, this game shape has been much harder to overturn.",
+    "historical_model_win_rate": 0.836,
+    "framework_support": {
+      "strength": "Framework Strongly Supports",
+      "support_components": 5,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "North Texas": [
+      "Stronger Control Creation",
+      "More consistent Control Rate",
+      "More efficient Control Finish",
+      "Stronger Control Denial",
+      "Higher Control Drive Shutout Rate",
+      "Higher overall ADV strength",
+      "Stronger schedule context",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ],
+    "Buffalo": []
+  },
+  "away_profile": {
+    "pregame_adv_rating": 13.084589,
+    "adv_schedule_strength": 8.834589,
+    "games_before_target": 13,
+    "recent_form": "Cooling, Still Above Baseline",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": -0.3234720746225034,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.349693,
+    "control_finish": 0.842105,
+    "control_denial": 0.49375,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 335.1,
+      "yards_per_play": 4.87,
+      "points_per_drive": 1.87,
+      "rush_yards_per_game": 175.6,
+      "pass_yards_per_game": 159.5,
+      "turnover_margin": -2
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 49.325023,
+    "adv_schedule_strength": 26.507715,
+    "games_before_target": 13,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 0.28543132589712517,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.50625,
+    "control_finish": 0.91358,
+    "control_denial": 0.650307,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 483.2,
+      "yards_per_play": 6.83,
+      "points_per_drive": 2.91,
+      "rush_yards_per_game": 195.6,
+      "pass_yards_per_game": 287.5,
+      "turnover_margin": 6
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874404/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874404.json"
+}

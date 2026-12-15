@@ -4,7 +4,7 @@ export function cfpRoundLabel(game) {
 }
 
 export function withLiveCfp(weekly,room) {
-  if(!room?.official_tree)return weekly;
+  if(weekly?.display_scope === "postseason" || !room?.official_tree)return weekly;
   const playoff=room.official_tree.filter(g=>g.round_name==="cfp_first_round"&&g.probability).map(g=>({
     season:room.season,week:null,game_id:`cfp26-${g.game_key}`,date:null,date_range:room.first_round_dates,
     kickoff_time_tbd:true,cfp_round:g.round_name,round_label:cfpRoundLabel(g),game_type:cfpRoundLabel(g),context_label:cfpRoundLabel(g),

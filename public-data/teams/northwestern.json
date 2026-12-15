@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Northwestern",
   "full_name": "Northwestern Wildcats",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 346,
   "points_against": 239,
   "average_score_margin": 8.9167,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 78.022902,
+    "adv_schedule_strength": 56.835402,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 0.9077736785750755,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.461538,
+    "control_finish": 0.883333,
+    "control_denial": 0.589928,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 396.7,
+      "yards_per_play": 6.2,
+      "points_per_drive": 2.56,
+      "rush_yards_per_game": 179.5,
+      "pass_yards_per_game": 217.2,
+      "turnover_margin": 16
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/northwestern/",
   "data_url": "https://cfpadvantage.com/public-data/teams/northwestern.json"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Oregon State",
   "full_name": "Oregon State Beavers",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 452,
   "points_against": 322,
   "average_score_margin": 10.8333,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 71.804187,
+    "adv_schedule_strength": 45.20002,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 1.2107556641354258,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.514085,
+    "control_finish": 0.917808,
+    "control_denial": 0.631206,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 468.6,
+      "yards_per_play": 6.8,
+      "points_per_drive": 3.26,
+      "rush_yards_per_game": 121.2,
+      "pass_yards_per_game": 347.4,
+      "turnover_margin": 6
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/oregon-state/",
   "data_url": "https://cfpadvantage.com/public-data/teams/oregon-state.json"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "North Carolina",
   "full_name": "North Carolina Tar Heels",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 317,
   "points_against": 268,
   "average_score_margin": 4.0833,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 65.657248,
+    "adv_schedule_strength": 61.032248,
+    "games_before_target": 12,
+    "recent_form": "Stable, Above Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": -0.12544623093482898,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.417323,
+    "control_finish": 0.886792,
+    "control_denial": 0.577236,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 377.3,
+      "yards_per_play": 5.96,
+      "points_per_drive": 2.32,
+      "rush_yards_per_game": 122.8,
+      "pass_yards_per_game": 254.5,
+      "turnover_margin": -3
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/north-carolina/",
   "data_url": "https://cfpadvantage.com/public-data/teams/north-carolina.json"
 }

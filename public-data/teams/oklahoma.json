@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Oklahoma",
   "full_name": "Oklahoma Sooners",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 285,
   "points_against": 228,
   "average_score_margin": 4.75,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 82.732018,
+    "adv_schedule_strength": 67.898685,
+    "games_before_target": 12,
+    "recent_form": "Cooling, Still Above Baseline",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": -0.11205013894156113,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.379562,
+    "control_finish": 0.807692,
+    "control_denial": 0.609756,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 348.4,
+      "yards_per_play": 5.17,
+      "points_per_drive": 1.8,
+      "rush_yards_per_game": 124.6,
+      "pass_yards_per_game": 223.8,
+      "turnover_margin": -2
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/oklahoma/",
   "data_url": "https://cfpadvantage.com/public-data/teams/oklahoma.json"
 }

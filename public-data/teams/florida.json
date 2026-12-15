@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Florida",
   "full_name": "Florida Gators",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 373,
   "points_against": 299,
   "average_score_margin": 6.1667,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 76.794383,
+    "adv_schedule_strength": 65.46105,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": -0.28126960989040284,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.474453,
+    "control_finish": 0.830769,
+    "control_denial": 0.567164,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 386.2,
+      "yards_per_play": 5.75,
+      "points_per_drive": 2.56,
+      "rush_yards_per_game": 167.6,
+      "pass_yards_per_game": 218.6,
+      "turnover_margin": -1
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/florida/",
   "data_url": "https://cfpadvantage.com/public-data/teams/florida.json"
 }

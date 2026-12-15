@@ -1,0 +1,11 @@
+import { readFile, writeFile } from "node:fs/promises";
+import { postseasonSlate } from "../src/lib/postseason-slate.mjs";
+const [manifestPath,outputPath]=process.argv.slice(2);
+if(!manifestPath||!outputPath)throw Error("Usage: node scripts/sync-postseason.mjs PUBLICATION_JSON OUTPUT_JSON");
+const publication=JSON.parse(await readFile(manifestPath,"utf8"));
+const url=`https://api.cfpadvantage.com/api/product-a/current-week?season=${publication.season}&week=${publication.week}&limit=150`;
+const response=await fetch(url,{headers:{Origin:"https://cfpadvantage.com",Referer:"https://cfpadvantage.com/","User-Agent":"CFP-Advantage-Publication"}});
+if(!response.ok)throw Error(`Postseason API failed ${response.status}`);
+const result=postseasonSlate(await response.json(),publication);
+await writeFile(outputPath,JSON.stringify(result,null,2)+"\n");
+console.log(`Verified ${result.matchups.length} postseason games against frozen receipt ${publication.receipt_sha256}`);

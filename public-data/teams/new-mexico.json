@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "New Mexico",
   "full_name": "New Mexico Lobos",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 424,
   "points_against": 182,
   "average_score_margin": 18.6154,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 62.759626,
+    "adv_schedule_strength": 19.528857,
+    "games_before_target": 13,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 1.1214913916702538,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.416667,
+    "control_finish": 0.876923,
+    "control_denial": 0.461538,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 363.2,
+      "yards_per_play": 5.61,
+      "points_per_drive": 2.45,
+      "rush_yards_per_game": 196.3,
+      "pass_yards_per_game": 166.8,
+      "turnover_margin": 18
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/new-mexico/",
   "data_url": "https://cfpadvantage.com/public-data/teams/new-mexico.json"
 }

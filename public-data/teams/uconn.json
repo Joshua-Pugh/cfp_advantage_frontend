@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "UConn",
   "full_name": "UConn Huskies",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 388,
   "points_against": 293,
   "average_score_margin": 7.9167,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 37.713527,
+    "adv_schedule_strength": 24.442694,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": -0.17976929694715577,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.438849,
+    "control_finish": 0.885246,
+    "control_denial": 0.547945,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 443.2,
+      "yards_per_play": 6.77,
+      "points_per_drive": 2.6,
+      "rush_yards_per_game": 199.2,
+      "pass_yards_per_game": 243.9,
+      "turnover_margin": -2
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/uconn/",
   "data_url": "https://cfpadvantage.com/public-data/teams/uconn.json"
 }

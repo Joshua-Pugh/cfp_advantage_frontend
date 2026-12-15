@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Miami (OH)",
   "full_name": "Miami (OH) RedHawks",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 329,
   "points_against": 284,
   "average_score_margin": 3.75,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 29.544514,
+    "adv_schedule_strength": 14.14868,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": -0.31277618810766245,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.386364,
+    "control_finish": 0.862745,
+    "control_denial": 0.571429,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 367.1,
+      "yards_per_play": 6.1,
+      "points_per_drive": 2.16,
+      "rush_yards_per_game": 168.8,
+      "pass_yards_per_game": 198.3,
+      "turnover_margin": 7
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/miami-oh/",
   "data_url": "https://cfpadvantage.com/public-data/teams/miami-oh.json"
 }

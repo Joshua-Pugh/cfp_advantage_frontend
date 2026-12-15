@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874406",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-18",
+  "kickoff_at": "2026-12-18T19:30:00.000Z",
+  "game_type": "Union Home Mortgage Gasparilla Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "Cincinnati",
+  "away_full_name": "Cincinnati Bearcats",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Alabama",
+  "home_full_name": "Alabama Crimson Tide",
+  "home_conference": null,
+  "home_ap_rank": 13,
+  "projected_winner": "Alabama Crimson Tide",
+  "projected_margin": 14.32,
+  "projection_closeness": 0.3179,
+  "context_label": "Union Home Mortgage Gasparilla Bowl",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Strong Separation",
+    "note": "Large baseline separation with non-conflicting matchup context. Historically, this game shape has been much harder to overturn.",
+    "historical_model_win_rate": 0.836,
+    "framework_support": {
+      "strength": "Framework Strongly Supports",
+      "support_components": 4,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "Alabama": [
+      "Stronger Control Creation",
+      "Stronger Control Denial",
+      "Higher overall ADV strength",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ],
+    "Cincinnati": []
+  },
+  "away_profile": {
+    "pregame_adv_rating": 59.600064,
+    "adv_schedule_strength": 59.704231,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 0.5362910017671659,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.428571,
+    "control_finish": 0.866667,
+    "control_denial": 0.471014,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 431.4,
+      "yards_per_play": 6.46,
+      "points_per_drive": 2.49,
+      "rush_yards_per_game": 226.3,
+      "pass_yards_per_game": 205.1,
+      "turnover_margin": 7
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 101.755801,
+    "adv_schedule_strength": 64.005801,
+    "games_before_target": 12,
+    "recent_form": "Stable, Above Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": -0.3251596817361928,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.528986,
+    "control_finish": 0.849315,
+    "control_denial": 0.571429,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 403.5,
+      "yards_per_play": 6.33,
+      "points_per_drive": 2.73,
+      "rush_yards_per_game": 152.8,
+      "pass_yards_per_game": 250.8,
+      "turnover_margin": 6
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874406/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874406.json"
+}

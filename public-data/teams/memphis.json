@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Memphis",
   "full_name": "Memphis Tigers",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 455,
   "points_against": 326,
   "average_score_margin": 10.75,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 56.592726,
+    "adv_schedule_strength": 24.08231,
+    "games_before_target": 12,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 0.1990319246924464,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.496689,
+    "control_finish": 0.893333,
+    "control_denial": 0.56875,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 512.1,
+      "yards_per_play": 7.27,
+      "points_per_drive": 2.88,
+      "rush_yards_per_game": 229.6,
+      "pass_yards_per_game": 282.5,
+      "turnover_margin": 2
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/memphis/",
   "data_url": "https://cfpadvantage.com/public-data/teams/memphis.json"
 }

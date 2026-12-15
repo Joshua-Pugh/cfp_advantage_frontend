@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Houston",
   "full_name": "Houston Cougars",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 415,
   "points_against": 292,
   "average_score_margin": 10.25,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 87.546909,
+    "adv_schedule_strength": 54.796909,
+    "games_before_target": 12,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
+    "talent_yield": 0.88623402120393,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.560606,
+    "control_finish": 0.891892,
+    "control_denial": 0.56051,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 478.2,
+      "yards_per_play": 6.69,
+      "points_per_drive": 3.2,
+      "rush_yards_per_game": 214.3,
+      "pass_yards_per_game": 263.9,
+      "turnover_margin": 6
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/houston/",
   "data_url": "https://cfpadvantage.com/public-data/teams/houston.json"
 }

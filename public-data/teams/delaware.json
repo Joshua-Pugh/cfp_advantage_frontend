@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Delaware",
   "full_name": "Delaware Blue Hens",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 353,
   "points_against": 336,
   "average_score_margin": 1.4167,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 18.060339,
+    "adv_schedule_strength": 16.602005,
+    "games_before_target": 12,
+    "recent_form": "Stable",
+    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
+    "talent_yield": 1.145760007503509,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.428571,
+    "control_finish": 0.777778,
+    "control_denial": 0.613636,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 408.8,
+      "yards_per_play": 6.07,
+      "points_per_drive": 2.12,
+      "rush_yards_per_game": 108.1,
+      "pass_yards_per_game": 300.7,
+      "turnover_margin": 4
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/delaware/",
   "data_url": "https://cfpadvantage.com/public-data/teams/delaware.json"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Missouri",
   "full_name": "Missouri Tigers",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 352,
   "points_against": 277,
   "average_score_margin": 6.25,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 67.842874,
+    "adv_schedule_strength": 57.88454,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": -0.3329050504222695,
+    "talent_yield_label": "Below Expectation",
+    "control_creation": 0.378378,
+    "control_finish": 0.910714,
+    "control_denial": 0.655844,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 401.4,
+      "yards_per_play": 6.27,
+      "points_per_drive": 2.39,
+      "rush_yards_per_game": 136.8,
+      "pass_yards_per_game": 264.6,
+      "turnover_margin": 10
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/missouri/",
   "data_url": "https://cfpadvantage.com/public-data/teams/missouri.json"
 }

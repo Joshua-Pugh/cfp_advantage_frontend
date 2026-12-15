@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Western Michigan",
   "full_name": "Western Michigan Broncos",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 336,
   "points_against": 242,
   "average_score_margin": 7.8333,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 48.518955,
+    "adv_schedule_strength": 18.935622,
+    "games_before_target": 12,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": 1.137829893449163,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.4375,
+    "control_finish": 0.875,
+    "control_denial": 0.44898,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 355.1,
+      "yards_per_play": 5.67,
+      "points_per_drive": 2.46,
+      "rush_yards_per_game": 198.2,
+      "pass_yards_per_game": 156.8,
+      "turnover_margin": 2
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/western-michigan/",
   "data_url": "https://cfpadvantage.com/public-data/teams/western-michigan.json"
 }

@@ -1,16 +1,36 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Army",
   "full_name": "Army Black Knights",
   "season": 2026,
   "conference": "American Athletic",
   "classification": "fbs",
   "tier": "g5",
-  "record": "6-5",
-  "points_for": 331,
-  "points_against": 255,
-  "average_score_margin": 6.9091,
-  "current_pregame_profile": null,
+  "record": "7-5",
+  "points_for": 358,
+  "points_against": 279,
+  "average_score_margin": 6.5833,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 30.597846,
+    "adv_schedule_strength": 24.264512,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 2.858482498334893,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.508475,
+    "control_finish": 0.916667,
+    "control_denial": 0.589041,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 373.2,
+      "yards_per_play": 6,
+      "points_per_drive": 3.05,
+      "rush_yards_per_game": 309.2,
+      "pass_yards_per_game": 64,
+      "turnover_margin": 4
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/army/",
   "data_url": "https://cfpadvantage.com/public-data/teams/army.json"
 }

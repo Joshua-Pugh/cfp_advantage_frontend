@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874418",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-26",
+  "kickoff_at": "2026-12-26T19:00:00.000Z",
+  "game_type": "Wasabi Fenway Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "James Madison",
+  "away_full_name": "James Madison Dukes",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "Pittsburgh",
+  "home_full_name": "Pittsburgh Panthers",
+  "home_conference": null,
+  "home_ap_rank": 0,
+  "projected_winner": "James Madison Dukes",
+  "projected_margin": 3.84,
+  "projection_closeness": 0.8172,
+  "context_label": "Wasabi Fenway Bowl",
+  "context_note": "James Madison owns support across control, finishing, denial, and finishing resistance.",
+  "matchup_conviction": {
+    "label": "Fragile Edge",
+    "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+    "historical_model_win_rate": 0.613,
+    "framework_support": {
+      "strength": "Framework Strongly Supports",
+      "support_components": 5,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "Pittsburgh": [
+      "Stronger schedule context"
+    ],
+    "James Madison": [
+      "Stronger Control Creation",
+      "More consistent Control Rate",
+      "More efficient Control Finish",
+      "Stronger Control Denial",
+      "Higher Control Drive Shutout Rate",
+      "Higher overall ADV strength",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 59.898612,
+    "adv_schedule_strength": 15.138195,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 0.9059854514129391,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.483444,
+    "control_finish": 0.945205,
+    "control_denial": 0.613333,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 455.7,
+      "yards_per_play": 6.5,
+      "points_per_drive": 3.04,
+      "rush_yards_per_game": 200.2,
+      "pass_yards_per_game": 255.5,
+      "turnover_margin": 3
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 44.268702,
+    "adv_schedule_strength": 38.997868,
+    "games_before_target": 12,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": -0.14283892965171582,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.386667,
+    "control_finish": 0.810345,
+    "control_denial": 0.516556,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 403.2,
+      "yards_per_play": 5.81,
+      "points_per_drive": 2.02,
+      "rush_yards_per_game": 157.8,
+      "pass_yards_per_game": 245.4,
+      "turnover_margin": -2
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874418/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874418.json"
+}

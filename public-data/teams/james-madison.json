@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "James Madison",
   "full_name": "James Madison Dukes",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 494,
   "points_against": 249,
   "average_score_margin": 20.4167,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 59.898612,
+    "adv_schedule_strength": 15.138195,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 0.9059854514129391,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.483444,
+    "control_finish": 0.945205,
+    "control_denial": 0.613333,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 455.7,
+      "yards_per_play": 6.5,
+      "points_per_drive": 3.04,
+      "rush_yards_per_game": 200.2,
+      "pass_yards_per_game": 255.5,
+      "turnover_margin": 3
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/james-madison/",
   "data_url": "https://cfpadvantage.com/public-data/teams/james-madison.json"
 }

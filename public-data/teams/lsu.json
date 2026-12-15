@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "LSU",
   "full_name": "LSU Tigers",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 393,
   "points_against": 218,
   "average_score_margin": 14.5833,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 107.904646,
+    "adv_schedule_strength": 66.904646,
+    "games_before_target": 12,
+    "recent_form": "Improving, Still Below Baseline",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 0.14585016743849022,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.493151,
+    "control_finish": 0.847222,
+    "control_denial": 0.6,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 476.8,
+      "yards_per_play": 6.09,
+      "points_per_drive": 2.68,
+      "rush_yards_per_game": 173.8,
+      "pass_yards_per_game": 303,
+      "turnover_margin": -2
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/lsu/",
   "data_url": "https://cfpadvantage.com/public-data/teams/lsu.json"
 }

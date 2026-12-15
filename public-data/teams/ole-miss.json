@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:23:26.822Z",
+  "generated_at": "2026-12-15T22:17:16.746Z",
   "team": "Ole Miss",
   "full_name": "Ole Miss Rebels",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 421,
   "points_against": 292,
   "average_score_margin": 10.75,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 91.709016,
+    "adv_schedule_strength": 67.188183,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": -0.03772345055889259,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.489362,
+    "control_finish": 0.927536,
+    "control_denial": 0.479675,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 434.9,
+      "yards_per_play": 6.15,
+      "points_per_drive": 2.89,
+      "rush_yards_per_game": 154.2,
+      "pass_yards_per_game": 280.8,
+      "turnover_margin": -2
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/ole-miss/",
   "data_url": "https://cfpadvantage.com/public-data/teams/ole-miss.json"
 }

@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-15T22:17:16.746Z",
+  "game_id": "401874396",
+  "season": 2026,
+  "week": 16,
+  "date": "2026-12-31",
+  "kickoff_at": "2026-12-31T19:00:00.000Z",
+  "game_type": "Old El Paso Sun Bowl",
+  "cfp_round": null,
+  "round_label": null,
+  "date_range": null,
+  "away_team": "SMU",
+  "away_full_name": "SMU Mustangs",
+  "away_conference": null,
+  "away_ap_rank": 0,
+  "home_team": "UCLA",
+  "home_full_name": "UCLA Bruins",
+  "home_conference": null,
+  "home_ap_rank": 15,
+  "projected_winner": "UCLA Bruins",
+  "projected_margin": 2.81,
+  "projection_closeness": 0.8661,
+  "context_label": "Old El Paso Sun Bowl",
+  "context_note": "The baseline favors UCLA, but the opponent owns the stronger control-and-finish profile.",
+  "matchup_conviction": {
+    "label": "Context Pushback",
+    "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
+    "historical_model_win_rate": 0.525,
+    "framework_support": {
+      "strength": "Framework Conflicts",
+      "support_components": 0,
+      "conflict_components": 5
+    }
+  },
+  "key_advantages": {
+    "UCLA": [
+      "Higher overall ADV strength"
+    ],
+    "SMU": [
+      "Stronger Control Creation",
+      "More consistent Control Rate",
+      "More efficient Control Finish",
+      "Stronger Control Denial",
+      "Higher Control Drive Shutout Rate",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ]
+  },
+  "away_profile": {
+    "pregame_adv_rating": 67.427703,
+    "adv_schedule_strength": 48.865203,
+    "games_before_target": 12,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 0.011772494245645637,
+    "talent_yield_label": "Near Expectation",
+    "control_creation": 0.5,
+    "control_finish": 0.867647,
+    "control_denial": 0.604938,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 447.3,
+      "yards_per_play": 6.52,
+      "points_per_drive": 2.67,
+      "rush_yards_per_game": 142.1,
+      "pass_yards_per_game": 305.2,
+      "turnover_margin": -2
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 86.402792,
+    "adv_schedule_strength": 52.691253,
+    "games_before_target": 13,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+    "talent_yield": 0.3563230862727893,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.395062,
+    "control_finish": 0.796875,
+    "control_denial": 0.5,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 390.5,
+      "yards_per_play": 5.93,
+      "points_per_drive": 2.02,
+      "rush_yards_per_game": 177,
+      "pass_yards_per_game": 213.5,
+      "turnover_margin": 9
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874396/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874396.json"
+}
