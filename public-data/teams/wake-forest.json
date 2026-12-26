@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:17:16.746Z",
+  "generated_at": "2026-12-26T15:30:56.338Z",
   "team": "Wake Forest",
   "full_name": "Wake Forest Demon Deacons",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 554,
   "points_against": 217,
   "average_score_margin": 25.9231,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 97.165571,
+    "adv_schedule_strength": 45.87711,
+    "games_before_target": 13,
+    "recent_form": "Declining",
+    "recent_form_note": "Recent ADV has declined with manageable volatility.",
+    "talent_yield": 1.3780556267933497,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.612676,
+    "control_finish": 0.942529,
+    "control_denial": 0.61039,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 479.8,
+      "yards_per_play": 7.33,
+      "points_per_drive": 3.77,
+      "rush_yards_per_game": 185.4,
+      "pass_yards_per_game": 294.4,
+      "turnover_margin": 8
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/wake-forest/",
   "data_url": "https://cfpadvantage.com/public-data/teams/wake-forest.json"
 }

@@ -1,0 +1,63 @@
+{
+  "season": 2026,
+  "week": 17,
+  "publication_status": "final-public",
+  "receipt_sha256": "96be788bfb4b35cf2f1fc0c25fe8fdfc5ec5bcecdbabf23a615efd5ea12a36db",
+  "published_at_utc": "2026-12-26T15:27:00.589096+00:00",
+  "generated_at_utc": "2026-12-26T15:28:58.734843+00:00",
+  "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-17",
+  "games": [
+    {
+      "game_id": "401874299",
+      "home_team": "Utah",
+      "away_team": "Miami",
+      "model_lean": "Utah",
+      "published_margin_home": "0.447567",
+      "kickoff_at": "2026-12-31T00:30:00.000Z",
+      "raw_week": 1,
+      "is_neutral": true,
+      "game_phase": "cfp_quarterfinal",
+      "game_name": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+      "grade_status": "pending"
+    },
+    {
+      "game_id": "401874320",
+      "home_team": "Notre Dame",
+      "away_team": "Iowa",
+      "model_lean": "Notre Dame",
+      "published_margin_home": "13.245304",
+      "kickoff_at": "2027-01-01T17:00:00.000Z",
+      "raw_week": 1,
+      "is_neutral": true,
+      "game_phase": "cfp_quarterfinal",
+      "game_name": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+      "grade_status": "pending"
+    },
+    {
+      "game_id": "401874342",
+      "home_team": "Georgia",
+      "away_team": "BYU",
+      "model_lean": "Georgia",
+      "published_margin_home": "17.744136",
+      "kickoff_at": "2027-01-01T21:00:00.000Z",
+      "raw_week": 1,
+      "is_neutral": true,
+      "game_phase": "cfp_quarterfinal",
+      "game_name": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+      "grade_status": "pending"
+    },
+    {
+      "game_id": "401874321",
+      "home_team": "Wake Forest",
+      "away_team": "Texas",
+      "model_lean": "Wake Forest",
+      "published_margin_home": "8.0244",
+      "kickoff_at": "2027-01-02T01:00:00.000Z",
+      "raw_week": 1,
+      "is_neutral": true,
+      "game_phase": "cfp_quarterfinal",
+      "game_name": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
+      "grade_status": "pending"
+    }
+  ]
+}

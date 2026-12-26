@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-12-26T15:30:56.338Z",
+  "game_id": "401874320",
+  "season": 2026,
+  "week": 17,
+  "date": "2027-01-01",
+  "kickoff_at": "2027-01-01T17:00:00.000Z",
+  "game_type": "CFP Quarterfinal",
+  "cfp_round": "cfp_quarterfinal",
+  "round_label": "CFP Quarterfinal",
+  "date_range": null,
+  "away_team": "Iowa",
+  "away_full_name": "Iowa Hawkeyes",
+  "away_conference": null,
+  "away_ap_rank": 11,
+  "home_team": "Notre Dame",
+  "home_full_name": "Notre Dame Fighting Irish",
+  "home_conference": null,
+  "home_ap_rank": 3,
+  "projected_winner": "Notre Dame Fighting Irish",
+  "projected_margin": 13.25,
+  "projection_closeness": 0.3693,
+  "context_label": "CFP Quarterfinal",
+  "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+  "matchup_conviction": {
+    "label": "Supported Edge",
+    "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
+    "historical_model_win_rate": 0.723,
+    "framework_support": {
+      "strength": "Framework Strongly Supports",
+      "support_components": 5,
+      "conflict_components": 0
+    }
+  },
+  "key_advantages": {
+    "Notre Dame": [
+      "Stronger Control Creation",
+      "More consistent Control Rate",
+      "Stronger Control Denial",
+      "Higher overall ADV strength",
+      "Creates more Control Pressure",
+      "Limits Control Pressure better"
+    ],
+    "Iowa": []
+  },
+  "away_profile": {
+    "pregame_adv_rating": 95.458025,
+    "adv_schedule_strength": 57.861871,
+    "games_before_target": 12,
+    "recent_form": "Stable",
+    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
+    "talent_yield": 0.9758607794100156,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.426471,
+    "control_finish": 0.844828,
+    "control_denial": 0.376,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 373.6,
+      "yards_per_play": 5.84,
+      "points_per_drive": 2.21,
+      "rush_yards_per_game": 183.1,
+      "pass_yards_per_game": 190.5,
+      "turnover_margin": 4
+    }
+  },
+  "home_profile": {
+    "pregame_adv_rating": 119.192985,
+    "adv_schedule_strength": 53.505485,
+    "games_before_target": 12,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV has improved with manageable volatility.",
+    "talent_yield": 0.36234286224182255,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.624,
+    "control_finish": 0.858974,
+    "control_denial": 0.573529,
+    "comparison_stats": {
+      "games_available": 12,
+      "yards_per_game": 453.2,
+      "yards_per_play": 6.79,
+      "points_per_drive": 3.43,
+      "rush_yards_per_game": 186.3,
+      "pass_yards_per_game": 266.8,
+      "turnover_margin": 18
+    }
+  },
+  "contains_ats_recommendation": false,
+  "canonical_url": "https://cfpadvantage.com/matchups/401874320/",
+  "data_url": "https://cfpadvantage.com/public-data/matchups/401874320.json"
+}

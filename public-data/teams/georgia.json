@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:17:16.746Z",
+  "generated_at": "2026-12-26T15:30:56.338Z",
   "team": "Georgia",
   "full_name": "Georgia Bulldogs",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 549,
   "points_against": 170,
   "average_score_margin": 29.1538,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 131.93042,
+    "adv_schedule_strength": 58.853497,
+    "games_before_target": 13,
+    "recent_form": "Improving",
+    "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+    "talent_yield": 0.5171683096541082,
+    "talent_yield_label": "Above Expectation",
+    "control_creation": 0.554054,
+    "control_finish": 0.902439,
+    "control_denial": 0.522388,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 459.5,
+      "yards_per_play": 7.21,
+      "points_per_drive": 3.38,
+      "rush_yards_per_game": 202.5,
+      "pass_yards_per_game": 257,
+      "turnover_margin": 11
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/georgia/",
   "data_url": "https://cfpadvantage.com/public-data/teams/georgia.json"
 }

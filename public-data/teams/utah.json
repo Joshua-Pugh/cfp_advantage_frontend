@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:17:16.746Z",
+  "generated_at": "2026-12-26T15:30:56.338Z",
   "team": "Utah",
   "full_name": "Utah Utes",
   "season": 2026,
@@ -10,7 +10,27 @@
   "points_for": 503,
   "points_against": 264,
   "average_score_margin": 18.3846,
-  "current_pregame_profile": null,
+  "current_pregame_profile": {
+    "pregame_adv_rating": 107.030716,
+    "adv_schedule_strength": 58.780716,
+    "games_before_target": 13,
+    "recent_form": "Stable, Below Baseline",
+    "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
+    "talent_yield": 1.5866959677776695,
+    "talent_yield_label": "Well Above Expectation",
+    "control_creation": 0.484472,
+    "control_finish": 0.897436,
+    "control_denial": 0.409722,
+    "comparison_stats": {
+      "games_available": 13,
+      "yards_per_game": 476.1,
+      "yards_per_play": 6.84,
+      "points_per_drive": 3.09,
+      "rush_yards_per_game": 200.9,
+      "pass_yards_per_game": 275.2,
+      "turnover_margin": 2
+    }
+  },
   "canonical_url": "https://cfpadvantage.com/teams/2026/utah/",
   "data_url": "https://cfpadvantage.com/public-data/teams/utah.json"
 }

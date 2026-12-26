@@ -1,17 +1,17 @@
 {
   "name": "CFP Advantage Public Model Record",
-  "generated_at": "2026-12-15T22:17:16.746Z",
+  "generated_at": "2026-12-26T15:30:56.338Z",
   "season": 2026,
   "current_season": {
     "scope": "2026 development validation",
-    "updated_at": "2026-12-15T22:14:53.188758+00:00",
+    "updated_at": "2026-12-26T15:27:00.589096+00:00",
     "update_policy": "Updated after certified weekly receipts are published and graded; this is not a live scoreboard.",
     "summary": {
-      "games_published": 813,
-      "games_graded": 773,
-      "games_pending": 40,
-      "winner_accuracy": 0.708926,
-      "margin_mae": 12.659007
+      "games_published": 817,
+      "games_graded": 793,
+      "games_pending": 24,
+      "winner_accuracy": 0.708701,
+      "margin_mae": 12.754038
     },
     "weeks": [
       {
@@ -201,8 +201,20 @@
         "publication_status": "final-public",
         "receipt_version": 1,
         "games_published": 40,
+        "games_graded": 20,
+        "games_pending": 20,
+        "winner_accuracy": 0.7,
+        "margin_mae": 16.427
+      },
+      {
+        "week": 17,
+        "published_at_utc": "2026-12-26T15:27:00.589096+00:00",
+        "run_label": "postseason-quarterfinals-20261226",
+        "publication_status": "final-public",
+        "receipt_version": 1,
+        "games_published": 4,
         "games_graded": 0,
-        "games_pending": 40
+        "games_pending": 4
       }
     ],
     "specification_note": "The 2026 specification changed prospectively beginning with Week 4 after rating defects were identified. Weeks 1-3 remain preserved as originally published. Clean prospective validation restarts in 2027."

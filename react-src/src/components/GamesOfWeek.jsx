@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { currentSlate as api } from "../lib/api";
 
+import { featuredPostseasonMatchups } from "../lib/postseason-slate.mjs";
 import LoadingDots from "./LoadingDots";
 import MatchupCard from "./MatchupCard";
 
@@ -176,7 +177,7 @@ function GamesOfWeek() {
             className="featured-matchup-grid matchup-rail"
             aria-label="Games of the week"
           >
-            {matchups.slice(0, 8).map((matchup) => (
+            {(payload?.display_scope === "postseason" ? featuredPostseasonMatchups(matchups) : matchups.slice(0,8)).map((matchup) => (
               <MatchupCard
                 key={matchup.game_id}
                 matchup={matchup}

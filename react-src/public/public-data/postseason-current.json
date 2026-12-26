@@ -2,9 +2,9 @@
   "status": {
     "season": 2026,
     "phase": "published_fixture",
-    "label": "Bowl Season & CFP",
+    "label": "CFP Quarterfinals & Bowl Season",
     "data_available": true,
-    "selected_week": 16,
+    "selected_week": 17,
     "selected_game_ids": [],
     "message": "Historical frozen weekly matchup snapshot.",
     "is_fixture": true
@@ -421,7 +421,15 @@
       "round_label": "",
       "game_name": "IS4S Salute to Veterans Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Tulsa",
+      "final_score": {
+        "home": 29,
+        "away": 23
+      }
     },
     {
       "game_id": "401874404",
@@ -838,7 +846,15 @@
       "round_label": "",
       "game_name": "Frisco Football Classic",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "North Texas",
+      "final_score": {
+        "home": 44,
+        "away": 35
+      }
     },
     {
       "game_id": "401932016",
@@ -1251,7 +1267,15 @@
       "round_label": "",
       "game_name": "TransPerfect San Juan Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Fresno State",
+      "final_score": {
+        "home": 38,
+        "away": 7
+      }
     },
     {
       "game_id": "401874405",
@@ -1664,7 +1688,15 @@
       "round_label": "",
       "game_name": "CURE Auto Insurance Boca Raton Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": false,
+      "actual_winner": "UConn",
+      "final_score": {
+        "home": 17,
+        "away": 42
+      }
     },
     {
       "game_id": "401874406",
@@ -2077,7 +2109,15 @@
       "round_label": "",
       "game_name": "Union Home Mortgage Gasparilla Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Alabama",
+      "final_score": {
+        "home": 37,
+        "away": 27
+      }
     },
     {
       "game_id": "401874295",
@@ -2492,7 +2532,15 @@
       "round_label": "CFP First Round",
       "game_name": "College Football Playoff First Round Game",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "BYU",
+      "final_score": {
+        "home": 31,
+        "away": 21
+      }
     },
     {
       "game_id": "401874296",
@@ -2905,7 +2953,15 @@
       "round_label": "CFP First Round",
       "game_name": "College Football Playoff First Round Game",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": false,
+      "actual_winner": "Iowa",
+      "final_score": {
+        "home": 24,
+        "away": 25
+      }
     },
     {
       "game_id": "401874297",
@@ -3322,7 +3378,15 @@
       "round_label": "CFP First Round",
       "game_name": "College Football Playoff First Round Game",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Texas",
+      "final_score": {
+        "home": 44,
+        "away": 18
+      }
     },
     {
       "game_id": "401874298",
@@ -3738,7 +3802,15 @@
       "round_label": "CFP First Round",
       "game_name": "College Football Playoff First Round Game",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Miami",
+      "final_score": {
+        "home": 35,
+        "away": 33
+      }
     },
     {
       "game_id": "401874407",
@@ -4150,7 +4222,15 @@
       "round_label": "",
       "game_name": "Myrtle Beach Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": false,
+      "actual_winner": "App State",
+      "final_score": {
+        "home": 10,
+        "away": 45
+      }
     },
     {
       "game_id": "401874408",
@@ -4568,7 +4648,15 @@
       "round_label": "",
       "game_name": "Famous Idaho Potato Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Texas State",
+      "final_score": {
+        "home": 65,
+        "away": 17
+      }
     },
     {
       "game_id": "401874409",
@@ -4983,7 +5071,15 @@
       "round_label": "",
       "game_name": "Sanders Grossman Law Puerto Rico Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Miami (OH)",
+      "final_score": {
+        "home": 28,
+        "away": 9
+      }
     },
     {
       "game_id": "401874410",
@@ -5397,7 +5493,15 @@
       "round_label": "",
       "game_name": "StaffDNA Cure Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Georgia Southern",
+      "final_score": {
+        "home": 21,
+        "away": 13
+      }
     },
     {
       "game_id": "401874411",
@@ -5811,7 +5915,15 @@
       "round_label": "",
       "game_name": "Radiance Technologies Independence Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Washington",
+      "final_score": {
+        "home": 41,
+        "away": 23
+      }
     },
     {
       "game_id": "401874412",
@@ -6226,7 +6338,15 @@
       "round_label": "",
       "game_name": "AWM New Orleans Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Louisiana",
+      "final_score": {
+        "home": 25,
+        "away": 31
+      }
     },
     {
       "game_id": "401874413",
@@ -6643,7 +6763,15 @@
       "round_label": "",
       "game_name": "Lockheed Martin Armed Forces Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "Air Force",
+      "final_score": {
+        "home": 31,
+        "away": 7
+      }
     },
     {
       "game_id": "401915245",
@@ -7061,7 +7189,15 @@
       "round_label": "",
       "game_name": "San Diego County Credit Union Poinsettia Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": false,
+      "actual_winner": "Stanford",
+      "final_score": {
+        "home": 35,
+        "away": 50
+      }
     },
     {
       "game_id": "401874414",
@@ -7477,7 +7613,15 @@
       "round_label": "",
       "game_name": "Frisco Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": false,
+      "actual_winner": "New Mexico",
+      "final_score": {
+        "home": 34,
+        "away": 20
+      }
     },
     {
       "game_id": "401874415",
@@ -7892,7 +8036,15 @@
       "round_label": "",
       "game_name": "Isleta New Mexico Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": false,
+      "actual_winner": "Wyoming",
+      "final_score": {
+        "home": 26,
+        "away": 34
+      }
     },
     {
       "game_id": "401874416",
@@ -8308,7 +8460,15 @@
       "round_label": "",
       "game_name": "Sheraton Hawaiʻi Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "graded",
+      "winner_correct": true,
+      "actual_winner": "UNLV",
+      "final_score": {
+        "home": 47,
+        "away": 25
+      }
     },
     {
       "game_id": "401874417",
@@ -8723,7 +8883,11 @@
       "round_label": "",
       "game_name": "Bad Boy Mowers Pinstripe Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874418",
@@ -9141,7 +9305,11 @@
       "round_label": "",
       "game_name": "Wasabi Fenway Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874419",
@@ -9554,7 +9722,11 @@
       "round_label": "",
       "game_name": "Duke's Mayo Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874420",
@@ -9969,7 +10141,11 @@
       "round_label": "",
       "game_name": "68 Ventures Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874422",
@@ -10384,7 +10560,11 @@
       "round_label": "",
       "game_name": "Cactus Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874423",
@@ -10801,7 +10981,11 @@
       "round_label": "",
       "game_name": "Freedom Mortgage Military Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401915453",
@@ -11219,7 +11403,11 @@
       "round_label": "",
       "game_name": "The Onion Holiday Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874424",
@@ -11636,7 +11824,11 @@
       "round_label": "",
       "game_name": "JLab Birmingham Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874425",
@@ -12052,7 +12244,11 @@
       "round_label": "",
       "game_name": "Pop-Tarts Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874426",
@@ -12468,7 +12664,11 @@
       "round_label": "",
       "game_name": "Valero Alamo Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874427",
@@ -12886,7 +13086,11 @@
       "round_label": "",
       "game_name": "TaxSlayer Gator Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874428",
@@ -13304,7 +13508,434 @@
       "round_label": "",
       "game_name": "Liberty Mutual Music City Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
+    },
+    {
+      "game_id": "401874299",
+      "season": 2026,
+      "week": 17,
+      "date": "2026-12-31",
+      "kickoff_at": "2026-12-31T00:30:00.000Z",
+      "kickoff_time_tbd": false,
+      "home_team": "Utah",
+      "away_team": "Miami",
+      "home_full_name": "Utah Utes",
+      "away_full_name": "Miami Hurricanes",
+      "home_identity": {
+        "team_id": 254,
+        "school": "Utah",
+        "full_name": "Utah Utes",
+        "mascot": "Utes",
+        "abbreviation": "UTAH",
+        "conference": "Big 12",
+        "classification": "fbs",
+        "color": "#be0000",
+        "alternate_color": "#ffffff",
+        "logo": "https://cdn.collegefootballdata.com/logos/128/254.png",
+        "dark_logo": "https://cdn.collegefootballdata.com/logos-dark/128/254.png"
+      },
+      "away_identity": {
+        "team_id": 2390,
+        "school": "Miami",
+        "full_name": "Miami Hurricanes",
+        "mascot": "Hurricanes",
+        "abbreviation": "MIA",
+        "conference": "ACC",
+        "classification": "fbs",
+        "color": "#f47321",
+        "alternate_color": "#005030",
+        "logo": "https://cdn.collegefootballdata.com/logos/128/2390.png",
+        "dark_logo": "https://cdn.collegefootballdata.com/logos-dark/128/2390.png"
+      },
+      "home_conference": null,
+      "away_conference": null,
+      "game_type": "CFP Quarterfinal",
+      "projected_winner": "Utah",
+      "projected_winner_full_name": "Utah Utes",
+      "projected_margin_abs": 0.45,
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+      "margin_label": "ADV Fair Line",
+      "projected_shared_drives": 11.904348820021161,
+      "projected_home_ppd": 2.6642358300802584,
+      "projected_away_ppd": 2.6266389256984732,
+      "confidence_bucket": "0-3",
+      "projection_closeness": 0.9787,
+      "projection_closeness_note": "A margin-based closeness index, not an upset probability.",
+      "close_matchup_risk": 0.9787,
+      "context_label": "CFP Quarterfinal",
+      "context_note": "The baseline favors Utah, but the opponent owns the stronger control-and-finish profile.",
+      "matchup_conviction": {
+        "label": "Context Pushback",
+        "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
+        "historical_model_win_rate": 0.525,
+        "historical_model_loss_rate": 0.475,
+        "framework_support": {
+          "score": -1,
+          "strength": "Framework Conflicts",
+          "support_components": 0,
+          "conflict_components": 5,
+          "component_sides": {
+            "cr": -1,
+            "creation": -1,
+            "denial": -1,
+            "cpod": -1,
+            "cpa": -1
+          }
+        }
+      },
+      "key_advantages": {
+        "Utah": [
+          "Higher overall ADV strength",
+          "Stronger schedule context"
+        ],
+        "Miami": [
+          "Stronger Control Creation",
+          "More consistent Control Rate",
+          "More efficient Control Finish",
+          "Stronger Control Denial",
+          "Higher Control Drive Shutout Rate",
+          "Creates more Control Pressure",
+          "Limits Control Pressure better"
+        ]
+      },
+      "profile_comparison_scope": "Percentile labels compare FBS teams in the selected weekly matchup slate.",
+      "home_context": {
+        "season": 2026,
+        "week": 17,
+        "game_id": "401874299",
+        "date": "2026-12-31",
+        "team": "Utah",
+        "opponent": "Miami",
+        "side": "home",
+        "tier": "power",
+        "matchup_type": "power_vs_power",
+        "is_neutral": true,
+        "projected_margin_team": 0.4475666643137508,
+        "projected_winner_team": true,
+        "expected_margin_bucket": "0-3",
+        "prior_adv_srs": 136.9476,
+        "prior_adv_sos": 74.9904,
+        "anchor_adv_srs": 90.228596,
+        "anchor_rank": 27,
+        "anchor_timing_status": "week_4_forward_only_original_weeks_1_3_preserved",
+        "games_before_target": 13,
+        "rolling_adv_margin": 55.942308,
+        "rolling_adv_srs": 107.030716,
+        "rolling_adv_sos": 58.780716,
+        "rolling_score_margin": 18.384615,
+        "rolling_dce": 1.601923,
+        "rolling_cr": 0.483582,
+        "rolling_offensive_drives": 161,
+        "rolling_control_creation_rate": 0.484472,
+        "rolling_control_drives": 78,
+        "rolling_control_finish_rate": 0.897436,
+        "rolling_points_per_control_drive": 5.974359,
+        "rolling_defensive_drives": 144,
+        "rolling_control_denial_rate": 0.409722,
+        "rolling_opp_control_drives_allowed": 85,
+        "rolling_opp_control_finish_allowed": 0.917647,
+        "rolling_finishing_resistance": 0.082353,
+        "rolling_opp_points_per_control_allowed": 5.941176,
+        "football_profile_status": "observed",
+        "football_profile_source": "current_season_observed",
+        "football_profile_expected_weight": 0,
+        "football_profile_observed_weight": 1,
+        "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
+        "rolling_control_production_rate": 2.894409653448,
+        "rolling_defensive_control_production_allowed": 3.506945486928,
+        "rolling_creation_waste_rate": 0.515528,
+        "rolling_finish_waste_rate": 0.10256399999999999,
+        "rolling_off_adv_level": null,
+        "rolling_def_adv_level": null,
+        "rolling_weak_side_level": null,
+        "trajectory_bucket": null,
+        "trajectory_note": null,
+        "trajectory_recent_vs_season_delta": null,
+        "trajectory_slope_last_4": null,
+        "trajectory_volatility_last_4": null,
+        "trajectory_cause_tags": null,
+        "recent_form_label": "Stable, Below Baseline",
+        "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
+        "isolated_block_velocity": 6,
+        "isolated_block_velocity_label": "upward_trend_micro_surging",
+        "pregame_adv_rating": 107.030716,
+        "pregame_adv_rating_source": "prior_regularized_weekly_srs",
+        "pregame_anchor_weight": 0,
+        "pregame_rating_timing_status": "frozen_prior_games_only",
+        "product_projected_margin_team": 0.4475666643137508,
+        "product_base_projected_margin_team": 0.4475666643137508,
+        "product_expected_margin_bucket": "0-3",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+        "adv_fair_line_team": 0.4475666643137508,
+        "adv_fair_line_projected_ppd": 2.6642358300802584,
+        "adv_fair_line_projected_shared_drives": 11.904348820021161,
+        "adv_fair_line_market_is_input": false,
+        "adv_fair_line_regularization_applied": false,
+        "home_field_adjustment_team": 0,
+        "home_field_adjustment_source": "neutral_site_zero",
+        "checkpoint_week_used": 13,
+        "ap_rank": null,
+        "adv_checkpoint_rank": null,
+        "checkpoint_adv_rating": null,
+        "talent_score": null,
+        "talent_yield_index": 1.5866959677776695,
+        "tyi_label": "Well Above Expectation",
+        "adv_ap_rank_gap": null,
+        "adv_only_top25": null,
+        "available_before_kickoff": true,
+        "leakage_status": "upcoming_schedule_projection_completed_prior_games_only",
+        "product_scope": "power",
+        "product_a_scope_included": true,
+        "comparison_stats": {
+          "games_available": 13,
+          "yards_per_game": 476.1,
+          "pass_yards_per_game": 275.2,
+          "rush_yards_per_game": 200.9,
+          "yards_per_play": 6.84,
+          "points_per_drive": 3.09,
+          "first_downs_per_game": 24.7,
+          "completion_rate": 0.6466,
+          "third_down_rate": 0.5181,
+          "fourth_down_rate": 0.4,
+          "red_zone_score_rate": 0.8065,
+          "red_zone_td_rate": 0.7097,
+          "turnover_margin": 2,
+          "sacks_made": 29,
+          "tfl_made": 62,
+          "penalties_per_game": 5.8,
+          "penalty_yards_per_game": 47.9,
+          "possession_minutes_per_game": 32,
+          "coverage_note": "Traditional comparison stats available for 13 prior games."
+        },
+        "football_profile": {
+          "control_creation": {
+            "rate": 0.484472,
+            "percentile": 43.8,
+            "label": "Average"
+          },
+          "control_finish": {
+            "rate": 0.897436,
+            "percentile": 43.8,
+            "label": "Average"
+          },
+          "control_denial": {
+            "rate": 0.409722,
+            "percentile": 31.2,
+            "label": "Developing"
+          },
+          "finishing_resistance": {
+            "rate": 0.082353,
+            "percentile": 18.8,
+            "label": "Limited"
+          },
+          "control_production": {
+            "rate": 2.894409653448,
+            "percentile": 43.8,
+            "label": "Average"
+          },
+          "defensive_control_production_allowed": {
+            "rate": 3.506945486928,
+            "percentile": 18.8,
+            "label": "Limited"
+          },
+          "creation_waste": {
+            "rate": 0.515528
+          },
+          "finish_waste": {
+            "rate": 0.10256399999999999
+          },
+          "talent_yield": {
+            "value": 1.5866959677776695,
+            "label": "Well Above Expectation"
+          },
+          "recent_form": {
+            "label": "Stable, Below Baseline",
+            "note": "Recent ADV is comparatively stable without a material slope."
+          }
+        }
+      },
+      "away_context": {
+        "season": 2026,
+        "week": 17,
+        "game_id": "401874299",
+        "date": "2026-12-31",
+        "team": "Miami",
+        "opponent": "Utah",
+        "side": "away",
+        "tier": "power",
+        "matchup_type": "power_vs_power",
+        "is_neutral": true,
+        "projected_margin_team": -0.4475666643137508,
+        "projected_winner_team": false,
+        "expected_margin_bucket": "0-3",
+        "prior_adv_srs": 147.372,
+        "prior_adv_sos": 83.4252,
+        "anchor_adv_srs": 112.204119,
+        "anchor_rank": 10,
+        "anchor_timing_status": "week_4_forward_only_original_weeks_1_3_preserved",
+        "games_before_target": 13,
+        "rolling_adv_margin": 61.259615,
+        "rolling_adv_srs": 97.886324,
+        "rolling_adv_sos": 53.520252,
+        "rolling_score_margin": 21.692308,
+        "rolling_dce": 3.314423,
+        "rolling_cr": 0.517034,
+        "rolling_offensive_drives": 144,
+        "rolling_control_creation_rate": 0.590278,
+        "rolling_control_drives": 85,
+        "rolling_control_finish_rate": 0.917647,
+        "rolling_points_per_control_drive": 5.941176,
+        "rolling_defensive_drives": 161,
+        "rolling_control_denial_rate": 0.515528,
+        "rolling_opp_control_drives_allowed": 78,
+        "rolling_opp_control_finish_allowed": 0.897436,
+        "rolling_finishing_resistance": 0.102564,
+        "rolling_opp_points_per_control_allowed": 5.974359,
+        "football_profile_status": "observed",
+        "football_profile_source": "current_season_observed",
+        "football_profile_expected_weight": 0,
+        "football_profile_observed_weight": 1,
+        "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
+        "rolling_control_production_rate": 3.5069454869279997,
+        "rolling_defensive_control_production_allowed": 2.894409653448,
+        "rolling_creation_waste_rate": 0.40972200000000003,
+        "rolling_finish_waste_rate": 0.08235300000000001,
+        "rolling_off_adv_level": null,
+        "rolling_def_adv_level": null,
+        "rolling_weak_side_level": null,
+        "trajectory_bucket": null,
+        "trajectory_note": null,
+        "trajectory_recent_vs_season_delta": null,
+        "trajectory_slope_last_4": null,
+        "trajectory_volatility_last_4": null,
+        "trajectory_cause_tags": null,
+        "recent_form_label": "Declining",
+        "recent_form_note": "Season-to-date ADV is high while recent results are declining and unstable.",
+        "isolated_block_velocity": 6.960938,
+        "isolated_block_velocity_label": "upward_trend_micro_surging",
+        "pregame_adv_rating": 97.886324,
+        "pregame_adv_rating_source": "prior_regularized_weekly_srs",
+        "pregame_anchor_weight": 0,
+        "pregame_rating_timing_status": "frozen_prior_games_only",
+        "product_projected_margin_team": -0.4475666643137508,
+        "product_base_projected_margin_team": -0.4475666643137508,
+        "product_expected_margin_bucket": "0-3",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+        "adv_fair_line_team": -0.4475666643137508,
+        "adv_fair_line_projected_ppd": 2.6266389256984732,
+        "adv_fair_line_projected_shared_drives": 11.904348820021161,
+        "adv_fair_line_market_is_input": false,
+        "adv_fair_line_regularization_applied": false,
+        "home_field_adjustment_team": 0,
+        "home_field_adjustment_source": "neutral_site_zero",
+        "checkpoint_week_used": 13,
+        "ap_rank": null,
+        "adv_checkpoint_rank": null,
+        "checkpoint_adv_rating": null,
+        "talent_score": null,
+        "talent_yield_index": 0.03572500295493186,
+        "tyi_label": "Near Expectation",
+        "adv_ap_rank_gap": null,
+        "adv_only_top25": null,
+        "available_before_kickoff": true,
+        "leakage_status": "upcoming_schedule_projection_completed_prior_games_only",
+        "product_scope": "power",
+        "product_a_scope_included": true,
+        "comparison_stats": {
+          "games_available": 14,
+          "yards_per_game": 489.6,
+          "pass_yards_per_game": 326.5,
+          "rush_yards_per_game": 163.1,
+          "yards_per_play": 6.87,
+          "points_per_drive": 3.63,
+          "first_downs_per_game": 26.5,
+          "completion_rate": 0.7594,
+          "third_down_rate": 0.5146,
+          "fourth_down_rate": 0.5417,
+          "red_zone_score_rate": 0.8649,
+          "red_zone_td_rate": 0.7162,
+          "turnover_margin": 7,
+          "sacks_made": 38,
+          "tfl_made": 80,
+          "penalties_per_game": 6.3,
+          "penalty_yards_per_game": 53.9,
+          "possession_minutes_per_game": 33.8,
+          "coverage_note": "Traditional comparison stats available for 14 prior games."
+        },
+        "football_profile": {
+          "control_creation": {
+            "rate": 0.590278,
+            "percentile": 68.8,
+            "label": "Above Average"
+          },
+          "control_finish": {
+            "rate": 0.917647,
+            "percentile": 81.2,
+            "label": "Strong"
+          },
+          "control_denial": {
+            "rate": 0.515528,
+            "percentile": 56.2,
+            "label": "Average"
+          },
+          "finishing_resistance": {
+            "rate": 0.102564,
+            "percentile": 56.2,
+            "label": "Average"
+          },
+          "control_production": {
+            "rate": 3.5069454869279997,
+            "percentile": 81.2,
+            "label": "Strong"
+          },
+          "defensive_control_production_allowed": {
+            "rate": 2.894409653448,
+            "percentile": 56.2,
+            "label": "Average"
+          },
+          "creation_waste": {
+            "rate": 0.40972200000000003
+          },
+          "finish_waste": {
+            "rate": 0.08235300000000001
+          },
+          "talent_yield": {
+            "value": 0.03572500295493186,
+            "label": "Near Expectation"
+          },
+          "recent_form": {
+            "label": "Declining",
+            "note": "Season-to-date ADV is high while recent results are declining and unstable."
+          }
+        }
+      },
+      "feature_score": 164.1158,
+      "source": "rolling_pregame_context",
+      "away_ap_rank": 6,
+      "home_ap_rank": 2,
+      "ranked_matchup": true,
+      "poll_context": {
+        "poll": "AP Top 25",
+        "season": 2026,
+        "week": 15,
+        "role": "descriptive_public_poll_context"
+      },
+      "raw_week": 1,
+      "is_neutral": true,
+      "game_phase": "cfp_quarterfinal",
+      "cfp_round": "cfp_quarterfinal",
+      "round_label": "CFP Quarterfinal",
+      "game_name": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+      "receipt_status": "final-public",
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-26T15:27:00.589096+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874429",
@@ -13716,7 +14347,11 @@
       "round_label": "",
       "game_name": "ReliaQuest Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874396",
@@ -14133,7 +14768,11 @@
       "round_label": "",
       "game_name": "Old El Paso Sun Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874430",
@@ -14548,7 +15187,11 @@
       "round_label": "",
       "game_name": "Las Vegas Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874431",
@@ -14960,7 +15603,1274 @@
       "round_label": "",
       "game_name": "Kinder's Texas Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
+    },
+    {
+      "game_id": "401874320",
+      "season": 2026,
+      "week": 17,
+      "date": "2027-01-01",
+      "kickoff_at": "2027-01-01T17:00:00.000Z",
+      "kickoff_time_tbd": false,
+      "home_team": "Notre Dame",
+      "away_team": "Iowa",
+      "home_full_name": "Notre Dame Fighting Irish",
+      "away_full_name": "Iowa Hawkeyes",
+      "home_identity": {
+        "team_id": 87,
+        "school": "Notre Dame",
+        "full_name": "Notre Dame Fighting Irish",
+        "mascot": "Fighting Irish",
+        "abbreviation": "ND",
+        "conference": "FBS Independents",
+        "classification": "fbs",
+        "color": "#0c2340",
+        "alternate_color": "#c99700",
+        "logo": "https://cdn.collegefootballdata.com/logos/128/87.png",
+        "dark_logo": "https://cdn.collegefootballdata.com/logos-dark/128/87.png"
+      },
+      "away_identity": {
+        "team_id": 2294,
+        "school": "Iowa",
+        "full_name": "Iowa Hawkeyes",
+        "mascot": "Hawkeyes",
+        "abbreviation": "IOWA",
+        "conference": "Big Ten",
+        "classification": "fbs",
+        "color": "#000000",
+        "alternate_color": "#ffcd00",
+        "logo": "https://cdn.collegefootballdata.com/logos/128/2294.png",
+        "dark_logo": "https://cdn.collegefootballdata.com/logos-dark/128/2294.png"
+      },
+      "home_conference": null,
+      "away_conference": null,
+      "game_type": "CFP Quarterfinal",
+      "projected_winner": "Notre Dame",
+      "projected_winner_full_name": "Notre Dame Fighting Irish",
+      "projected_margin_abs": 13.25,
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+      "margin_label": "ADV Fair Line",
+      "projected_shared_drives": 11.427144938313385,
+      "projected_home_ppd": 2.933710365155438,
+      "projected_away_ppd": 1.7746015900555463,
+      "confidence_bucket": "7-14",
+      "projection_closeness": 0.3693,
+      "projection_closeness_note": "A margin-based closeness index, not an upset probability.",
+      "close_matchup_risk": 0.3693,
+      "context_label": "CFP Quarterfinal",
+      "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
+      "matchup_conviction": {
+        "label": "Supported Edge",
+        "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
+        "historical_model_win_rate": 0.723,
+        "historical_model_loss_rate": 0.277,
+        "framework_support": {
+          "score": 1,
+          "strength": "Framework Strongly Supports",
+          "support_components": 5,
+          "conflict_components": 0,
+          "component_sides": {
+            "cr": 1,
+            "creation": 1,
+            "denial": 1,
+            "cpod": 1,
+            "cpa": 1
+          }
+        }
+      },
+      "key_advantages": {
+        "Notre Dame": [
+          "Stronger Control Creation",
+          "More consistent Control Rate",
+          "Stronger Control Denial",
+          "Higher overall ADV strength",
+          "Creates more Control Pressure",
+          "Limits Control Pressure better"
+        ],
+        "Iowa": []
+      },
+      "profile_comparison_scope": "Percentile labels compare FBS teams in the selected weekly matchup slate.",
+      "home_context": {
+        "season": 2026,
+        "week": 17,
+        "game_id": "401874320",
+        "date": "2027-01-01",
+        "team": "Notre Dame",
+        "opponent": "Iowa",
+        "side": "home",
+        "tier": "power",
+        "matchup_type": "power_vs_power",
+        "is_neutral": true,
+        "projected_margin_team": 13.245303972337357,
+        "projected_winner_team": true,
+        "expected_margin_bucket": "7-14",
+        "prior_adv_srs": 158.7767,
+        "prior_adv_sos": 88.3403,
+        "anchor_adv_srs": 126.98721,
+        "anchor_rank": 4,
+        "anchor_timing_status": "week_4_forward_only_original_weeks_1_3_preserved",
+        "games_before_target": 12,
+        "rolling_adv_margin": 82.604167,
+        "rolling_adv_srs": 119.192985,
+        "rolling_adv_sos": 53.505485,
+        "rolling_score_margin": 26.083333,
+        "rolling_dce": 1.302083,
+        "rolling_cr": 0.528129,
+        "rolling_offensive_drives": 125,
+        "rolling_control_creation_rate": 0.624,
+        "rolling_control_drives": 78,
+        "rolling_control_finish_rate": 0.858974,
+        "rolling_points_per_control_drive": 5.423077,
+        "rolling_defensive_drives": 136,
+        "rolling_control_denial_rate": 0.573529,
+        "rolling_opp_control_drives_allowed": 58,
+        "rolling_opp_control_finish_allowed": 0.844828,
+        "rolling_finishing_resistance": 0.155172,
+        "rolling_opp_points_per_control_allowed": 5.034483,
+        "football_profile_status": "observed",
+        "football_profile_source": "current_season_observed",
+        "football_profile_expected_weight": 0,
+        "football_profile_observed_weight": 1,
+        "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
+        "rolling_control_production_rate": 3.384000048,
+        "rolling_defensive_control_production_allowed": 2.147060999493,
+        "rolling_creation_waste_rate": 0.376,
+        "rolling_finish_waste_rate": 0.14102599999999998,
+        "rolling_off_adv_level": null,
+        "rolling_def_adv_level": null,
+        "rolling_weak_side_level": null,
+        "trajectory_bucket": null,
+        "trajectory_note": null,
+        "trajectory_recent_vs_season_delta": null,
+        "trajectory_slope_last_4": null,
+        "trajectory_volatility_last_4": null,
+        "trajectory_cause_tags": null,
+        "recent_form_label": "Improving",
+        "recent_form_note": "Recent ADV has improved with manageable volatility.",
+        "isolated_block_velocity": 5.390625,
+        "isolated_block_velocity_label": "upward_trend_micro_surging",
+        "pregame_adv_rating": 119.192985,
+        "pregame_adv_rating_source": "prior_regularized_weekly_srs",
+        "pregame_anchor_weight": 0,
+        "pregame_rating_timing_status": "frozen_prior_games_only",
+        "product_projected_margin_team": 13.245303972337357,
+        "product_base_projected_margin_team": 13.245303972337357,
+        "product_expected_margin_bucket": "7-14",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+        "adv_fair_line_team": 13.245303972337357,
+        "adv_fair_line_projected_ppd": 2.933710365155438,
+        "adv_fair_line_projected_shared_drives": 11.427144938313385,
+        "adv_fair_line_market_is_input": false,
+        "adv_fair_line_regularization_applied": false,
+        "home_field_adjustment_team": 0,
+        "home_field_adjustment_source": "neutral_site_zero",
+        "checkpoint_week_used": 13,
+        "ap_rank": null,
+        "adv_checkpoint_rank": null,
+        "checkpoint_adv_rating": null,
+        "talent_score": null,
+        "talent_yield_index": 0.36234286224182255,
+        "tyi_label": "Above Expectation",
+        "adv_ap_rank_gap": null,
+        "adv_only_top25": null,
+        "available_before_kickoff": true,
+        "leakage_status": "upcoming_schedule_projection_completed_prior_games_only",
+        "product_scope": "power",
+        "product_a_scope_included": true,
+        "comparison_stats": {
+          "games_available": 12,
+          "yards_per_game": 453.2,
+          "pass_yards_per_game": 266.8,
+          "rush_yards_per_game": 186.3,
+          "yards_per_play": 6.79,
+          "points_per_drive": 3.43,
+          "first_downs_per_game": 22.8,
+          "completion_rate": 0.6711,
+          "third_down_rate": 0.471,
+          "fourth_down_rate": 0.76,
+          "red_zone_score_rate": 0.8491,
+          "red_zone_td_rate": 0.6604,
+          "turnover_margin": 18,
+          "sacks_made": 25,
+          "tfl_made": 60,
+          "penalties_per_game": 4.2,
+          "penalty_yards_per_game": 38.7,
+          "possession_minutes_per_game": 31.9,
+          "coverage_note": "Traditional comparison stats available for 12 prior games."
+        },
+        "football_profile": {
+          "control_creation": {
+            "rate": 0.624,
+            "percentile": 93.8,
+            "label": "Elite"
+          },
+          "control_finish": {
+            "rate": 0.858974,
+            "percentile": 18.8,
+            "label": "Limited"
+          },
+          "control_denial": {
+            "rate": 0.573529,
+            "percentile": 81.2,
+            "label": "Strong"
+          },
+          "finishing_resistance": {
+            "rate": 0.155172,
+            "percentile": 93.8,
+            "label": "Elite"
+          },
+          "control_production": {
+            "rate": 3.384000048,
+            "percentile": 68.8,
+            "label": "Above Average"
+          },
+          "defensive_control_production_allowed": {
+            "rate": 2.147060999493,
+            "percentile": 81.2,
+            "label": "Strong"
+          },
+          "creation_waste": {
+            "rate": 0.376
+          },
+          "finish_waste": {
+            "rate": 0.14102599999999998
+          },
+          "talent_yield": {
+            "value": 0.36234286224182255,
+            "label": "Above Expectation"
+          },
+          "recent_form": {
+            "label": "Improving",
+            "note": "Recent ADV has improved with manageable volatility."
+          }
+        }
+      },
+      "away_context": {
+        "season": 2026,
+        "week": 17,
+        "game_id": "401874320",
+        "date": "2027-01-01",
+        "team": "Iowa",
+        "opponent": "Notre Dame",
+        "side": "away",
+        "tier": "power",
+        "matchup_type": "power_vs_power",
+        "is_neutral": true,
+        "projected_margin_team": -13.245303972337357,
+        "projected_winner_team": false,
+        "expected_margin_bucket": "7-14",
+        "prior_adv_srs": 117.7448,
+        "prior_adv_sos": 80.1623,
+        "anchor_adv_srs": 88.584207,
+        "anchor_rank": 30,
+        "anchor_timing_status": "week_4_forward_only_original_weeks_1_3_preserved",
+        "games_before_target": 12,
+        "rolling_adv_margin": 52.1875,
+        "rolling_adv_srs": 95.458025,
+        "rolling_adv_sos": 57.861871,
+        "rolling_score_margin": 16.833333,
+        "rolling_dce": 1.177083,
+        "rolling_cr": 0.452787,
+        "rolling_offensive_drives": 136,
+        "rolling_control_creation_rate": 0.426471,
+        "rolling_control_drives": 58,
+        "rolling_control_finish_rate": 0.844828,
+        "rolling_points_per_control_drive": 5.034483,
+        "rolling_defensive_drives": 125,
+        "rolling_control_denial_rate": 0.376,
+        "rolling_opp_control_drives_allowed": 78,
+        "rolling_opp_control_finish_allowed": 0.858974,
+        "rolling_finishing_resistance": 0.141026,
+        "rolling_opp_points_per_control_allowed": 5.423077,
+        "football_profile_status": "observed",
+        "football_profile_source": "current_season_observed",
+        "football_profile_expected_weight": 0,
+        "football_profile_observed_weight": 1,
+        "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
+        "rolling_control_production_rate": 2.1470609994929997,
+        "rolling_defensive_control_production_allowed": 3.384000048,
+        "rolling_creation_waste_rate": 0.573529,
+        "rolling_finish_waste_rate": 0.15517199999999998,
+        "rolling_off_adv_level": null,
+        "rolling_def_adv_level": null,
+        "rolling_weak_side_level": null,
+        "trajectory_bucket": null,
+        "trajectory_note": null,
+        "trajectory_recent_vs_season_delta": null,
+        "trajectory_slope_last_4": null,
+        "trajectory_volatility_last_4": null,
+        "trajectory_cause_tags": null,
+        "recent_form_label": "Stable",
+        "recent_form_note": "Recent ADV is comparatively stable without a material slope.",
+        "isolated_block_velocity": 5.875,
+        "isolated_block_velocity_label": "upward_trend_micro_surging",
+        "pregame_adv_rating": 95.458025,
+        "pregame_adv_rating_source": "prior_regularized_weekly_srs",
+        "pregame_anchor_weight": 0,
+        "pregame_rating_timing_status": "frozen_prior_games_only",
+        "product_projected_margin_team": -13.245303972337357,
+        "product_base_projected_margin_team": -13.245303972337357,
+        "product_expected_margin_bucket": "7-14",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+        "adv_fair_line_team": -13.245303972337357,
+        "adv_fair_line_projected_ppd": 1.7746015900555463,
+        "adv_fair_line_projected_shared_drives": 11.427144938313385,
+        "adv_fair_line_market_is_input": false,
+        "adv_fair_line_regularization_applied": false,
+        "home_field_adjustment_team": 0,
+        "home_field_adjustment_source": "neutral_site_zero",
+        "checkpoint_week_used": 13,
+        "ap_rank": null,
+        "adv_checkpoint_rank": null,
+        "checkpoint_adv_rating": null,
+        "talent_score": null,
+        "talent_yield_index": 0.9758607794100156,
+        "tyi_label": "Above Expectation",
+        "adv_ap_rank_gap": null,
+        "adv_only_top25": null,
+        "available_before_kickoff": true,
+        "leakage_status": "upcoming_schedule_projection_completed_prior_games_only",
+        "product_scope": "power",
+        "product_a_scope_included": true,
+        "comparison_stats": {
+          "games_available": 13,
+          "yards_per_game": 373.6,
+          "pass_yards_per_game": 190.5,
+          "rush_yards_per_game": 183.1,
+          "yards_per_play": 5.84,
+          "points_per_drive": 2.21,
+          "first_downs_per_game": 19.9,
+          "completion_rate": 0.6313,
+          "third_down_rate": 0.4253,
+          "fourth_down_rate": 0.6364,
+          "red_zone_score_rate": 0.814,
+          "red_zone_td_rate": 0.5814,
+          "turnover_margin": 4,
+          "sacks_made": 34,
+          "tfl_made": 71,
+          "penalties_per_game": 5.2,
+          "penalty_yards_per_game": 42.9,
+          "possession_minutes_per_game": 30.8,
+          "coverage_note": "Traditional comparison stats available for 13 prior games."
+        },
+        "football_profile": {
+          "control_creation": {
+            "rate": 0.426471,
+            "percentile": 18.8,
+            "label": "Limited"
+          },
+          "control_finish": {
+            "rate": 0.844828,
+            "percentile": 6.2,
+            "label": "Limited"
+          },
+          "control_denial": {
+            "rate": 0.376,
+            "percentile": 6.2,
+            "label": "Limited"
+          },
+          "finishing_resistance": {
+            "rate": 0.141026,
+            "percentile": 81.2,
+            "label": "Strong"
+          },
+          "control_production": {
+            "rate": 2.1470609994929997,
+            "percentile": 18.8,
+            "label": "Limited"
+          },
+          "defensive_control_production_allowed": {
+            "rate": 3.384000048,
+            "percentile": 31.2,
+            "label": "Developing"
+          },
+          "creation_waste": {
+            "rate": 0.573529
+          },
+          "finish_waste": {
+            "rate": 0.15517199999999998
+          },
+          "talent_yield": {
+            "value": 0.9758607794100156,
+            "label": "Well Above Expectation"
+          },
+          "recent_form": {
+            "label": "Stable",
+            "note": "Recent ADV is comparatively stable without a material slope."
+          }
+        }
+      },
+      "feature_score": 130.5896,
+      "source": "rolling_pregame_context",
+      "away_ap_rank": 11,
+      "home_ap_rank": 3,
+      "ranked_matchup": true,
+      "poll_context": {
+        "poll": "AP Top 25",
+        "season": 2026,
+        "week": 15,
+        "role": "descriptive_public_poll_context"
+      },
+      "raw_week": 1,
+      "is_neutral": true,
+      "game_phase": "cfp_quarterfinal",
+      "cfp_round": "cfp_quarterfinal",
+      "round_label": "CFP Quarterfinal",
+      "game_name": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+      "receipt_status": "final-public",
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-26T15:27:00.589096+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
+    },
+    {
+      "game_id": "401874342",
+      "season": 2026,
+      "week": 17,
+      "date": "2027-01-01",
+      "kickoff_at": "2027-01-01T21:00:00.000Z",
+      "kickoff_time_tbd": false,
+      "home_team": "Georgia",
+      "away_team": "BYU",
+      "home_full_name": "Georgia Bulldogs",
+      "away_full_name": "BYU Cougars",
+      "home_identity": {
+        "team_id": 61,
+        "school": "Georgia",
+        "full_name": "Georgia Bulldogs",
+        "mascot": "Bulldogs",
+        "abbreviation": "UGA",
+        "conference": "SEC",
+        "classification": "fbs",
+        "color": "#ba0c2f",
+        "alternate_color": "#2c2a29",
+        "logo": "https://cdn.collegefootballdata.com/logos/128/61.png",
+        "dark_logo": "https://cdn.collegefootballdata.com/logos-dark/128/61.png"
+      },
+      "away_identity": {
+        "team_id": 252,
+        "school": "BYU",
+        "full_name": "BYU Cougars",
+        "mascot": "Cougars",
+        "abbreviation": "BYU",
+        "conference": "Big 12",
+        "classification": "fbs",
+        "color": "#003da5",
+        "alternate_color": "#002e5d",
+        "logo": "https://cdn.collegefootballdata.com/logos/128/252.png",
+        "dark_logo": "https://cdn.collegefootballdata.com/logos-dark/128/252.png"
+      },
+      "home_conference": null,
+      "away_conference": null,
+      "game_type": "CFP Quarterfinal",
+      "projected_winner": "Georgia",
+      "projected_winner_full_name": "Georgia Bulldogs",
+      "projected_margin_abs": 17.74,
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+      "margin_label": "ADV Fair Line",
+      "projected_shared_drives": 11.699069118388064,
+      "projected_home_ppd": 3.2993459758838077,
+      "projected_away_ppd": 1.782632460195533,
+      "confidence_bucket": "14-21",
+      "projection_closeness": 0.155,
+      "projection_closeness_note": "A margin-based closeness index, not an upset probability.",
+      "close_matchup_risk": 0.155,
+      "context_label": "CFP Quarterfinal",
+      "context_note": "Georgia owns support across control, finishing, denial, and finishing resistance.",
+      "matchup_conviction": {
+        "label": "Strong Separation",
+        "note": "Large baseline separation with non-conflicting matchup context. Historically, this game shape has been much harder to overturn.",
+        "historical_model_win_rate": 0.836,
+        "historical_model_loss_rate": 0.164,
+        "framework_support": {
+          "score": 1,
+          "strength": "Framework Strongly Supports",
+          "support_components": 5,
+          "conflict_components": 0,
+          "component_sides": {
+            "cr": 1,
+            "creation": 1,
+            "denial": 1,
+            "cpod": 1,
+            "cpa": 1
+          }
+        }
+      },
+      "key_advantages": {
+        "Georgia": [
+          "Stronger Control Creation",
+          "More consistent Control Rate",
+          "More efficient Control Finish",
+          "Stronger Control Denial",
+          "Higher Control Drive Shutout Rate",
+          "Higher overall ADV strength",
+          "Creates more Control Pressure",
+          "Limits Control Pressure better"
+        ],
+        "BYU": []
+      },
+      "profile_comparison_scope": "Percentile labels compare FBS teams in the selected weekly matchup slate.",
+      "home_context": {
+        "season": 2026,
+        "week": 17,
+        "game_id": "401874342",
+        "date": "2027-01-01",
+        "team": "Georgia",
+        "opponent": "BYU",
+        "side": "home",
+        "tier": "power",
+        "matchup_type": "power_vs_power",
+        "is_neutral": true,
+        "projected_margin_team": 17.744136252830483,
+        "projected_winner_team": true,
+        "expected_margin_bucket": "7-14",
+        "prior_adv_srs": 138.4831,
+        "prior_adv_sos": 91.0034,
+        "anchor_adv_srs": 129.012802,
+        "anchor_rank": 3,
+        "anchor_timing_status": "week_4_forward_only_original_weeks_1_3_preserved",
+        "games_before_target": 13,
+        "rolling_adv_margin": 90.288462,
+        "rolling_adv_srs": 131.93042,
+        "rolling_adv_sos": 58.853497,
+        "rolling_score_margin": 29.153846,
+        "rolling_dce": 2.067308,
+        "rolling_cr": 0.538293,
+        "rolling_offensive_drives": 148,
+        "rolling_control_creation_rate": 0.554054,
+        "rolling_control_drives": 82,
+        "rolling_control_finish_rate": 0.902439,
+        "rolling_points_per_control_drive": 5.926829,
+        "rolling_defensive_drives": 134,
+        "rolling_control_denial_rate": 0.522388,
+        "rolling_opp_control_drives_allowed": 64,
+        "rolling_opp_control_finish_allowed": 0.859375,
+        "rolling_finishing_resistance": 0.140625,
+        "rolling_opp_points_per_control_allowed": 5.4375,
+        "football_profile_status": "observed",
+        "football_profile_source": "current_season_observed",
+        "football_profile_expected_weight": 0,
+        "football_profile_observed_weight": 1,
+        "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
+        "rolling_control_production_rate": 3.283783314766,
+        "rolling_defensive_control_production_allowed": 2.59701525,
+        "rolling_creation_waste_rate": 0.44594599999999995,
+        "rolling_finish_waste_rate": 0.09756100000000001,
+        "rolling_off_adv_level": null,
+        "rolling_def_adv_level": null,
+        "rolling_weak_side_level": null,
+        "trajectory_bucket": null,
+        "trajectory_note": null,
+        "trajectory_recent_vs_season_delta": null,
+        "trajectory_slope_last_4": null,
+        "trajectory_volatility_last_4": null,
+        "trajectory_cause_tags": null,
+        "recent_form_label": "Improving",
+        "recent_form_note": "Recent ADV is rising but game-to-game volatility remains high.",
+        "isolated_block_velocity": 14.484375,
+        "isolated_block_velocity_label": "upward_trend_micro_surging",
+        "pregame_adv_rating": 131.93042,
+        "pregame_adv_rating_source": "prior_regularized_weekly_srs",
+        "pregame_anchor_weight": 0,
+        "pregame_rating_timing_status": "frozen_prior_games_only",
+        "product_projected_margin_team": 17.744136252830483,
+        "product_base_projected_margin_team": 17.744136252830483,
+        "product_expected_margin_bucket": "14-21",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+        "adv_fair_line_team": 17.744136252830483,
+        "adv_fair_line_projected_ppd": 3.2993459758838077,
+        "adv_fair_line_projected_shared_drives": 11.699069118388064,
+        "adv_fair_line_market_is_input": false,
+        "adv_fair_line_regularization_applied": false,
+        "home_field_adjustment_team": 0,
+        "home_field_adjustment_source": "neutral_site_zero",
+        "checkpoint_week_used": 13,
+        "ap_rank": null,
+        "adv_checkpoint_rank": null,
+        "checkpoint_adv_rating": null,
+        "talent_score": null,
+        "talent_yield_index": 0.5171683096541082,
+        "tyi_label": "Above Expectation",
+        "adv_ap_rank_gap": null,
+        "adv_only_top25": null,
+        "available_before_kickoff": true,
+        "leakage_status": "upcoming_schedule_projection_completed_prior_games_only",
+        "product_scope": "power",
+        "product_a_scope_included": true,
+        "comparison_stats": {
+          "games_available": 13,
+          "yards_per_game": 459.5,
+          "pass_yards_per_game": 257,
+          "rush_yards_per_game": 202.5,
+          "yards_per_play": 7.21,
+          "points_per_drive": 3.38,
+          "first_downs_per_game": 23.1,
+          "completion_rate": 0.7283,
+          "third_down_rate": 0.5306,
+          "fourth_down_rate": 0.7,
+          "red_zone_score_rate": 0.8714,
+          "red_zone_td_rate": 0.7429,
+          "turnover_margin": 11,
+          "sacks_made": 37,
+          "tfl_made": 79,
+          "penalties_per_game": 4.6,
+          "penalty_yards_per_game": 45,
+          "possession_minutes_per_game": 32.9,
+          "coverage_note": "Traditional comparison stats available for 13 prior games."
+        },
+        "football_profile": {
+          "control_creation": {
+            "rate": 0.554054,
+            "percentile": 56.2,
+            "label": "Average"
+          },
+          "control_finish": {
+            "rate": 0.902439,
+            "percentile": 68.8,
+            "label": "Above Average"
+          },
+          "control_denial": {
+            "rate": 0.522388,
+            "percentile": 68.8,
+            "label": "Above Average"
+          },
+          "finishing_resistance": {
+            "rate": 0.140625,
+            "percentile": 68.8,
+            "label": "Above Average"
+          },
+          "control_production": {
+            "rate": 3.283783314766,
+            "percentile": 56.2,
+            "label": "Average"
+          },
+          "defensive_control_production_allowed": {
+            "rate": 2.59701525,
+            "percentile": 68.8,
+            "label": "Above Average"
+          },
+          "creation_waste": {
+            "rate": 0.44594599999999995
+          },
+          "finish_waste": {
+            "rate": 0.09756100000000001
+          },
+          "talent_yield": {
+            "value": 0.5171683096541082,
+            "label": "Above Expectation"
+          },
+          "recent_form": {
+            "label": "Improving",
+            "note": "Recent ADV is rising but game-to-game volatility remains high."
+          }
+        }
+      },
+      "away_context": {
+        "season": 2026,
+        "week": 17,
+        "game_id": "401874342",
+        "date": "2027-01-01",
+        "team": "BYU",
+        "opponent": "Georgia",
+        "side": "away",
+        "tier": "power",
+        "matchup_type": "power_vs_power",
+        "is_neutral": true,
+        "projected_margin_team": -17.744136252830483,
+        "projected_winner_team": false,
+        "expected_margin_bucket": "7-14",
+        "prior_adv_srs": 121.8114,
+        "prior_adv_sos": 86.7838,
+        "anchor_adv_srs": 65.625885,
+        "anchor_rank": 59,
+        "anchor_timing_status": "week_4_forward_only_original_weeks_1_3_preserved",
+        "games_before_target": 12,
+        "rolling_adv_margin": 38.71875,
+        "rolling_adv_srs": 92.221683,
+        "rolling_adv_sos": 62.423607,
+        "rolling_score_margin": 13,
+        "rolling_dce": 1.384375,
+        "rolling_cr": 0.476415,
+        "rolling_offensive_drives": 134,
+        "rolling_control_creation_rate": 0.477612,
+        "rolling_control_drives": 64,
+        "rolling_control_finish_rate": 0.859375,
+        "rolling_points_per_control_drive": 5.4375,
+        "rolling_defensive_drives": 148,
+        "rolling_control_denial_rate": 0.445946,
+        "rolling_opp_control_drives_allowed": 82,
+        "rolling_opp_control_finish_allowed": 0.902439,
+        "rolling_finishing_resistance": 0.097561,
+        "rolling_opp_points_per_control_allowed": 5.926829,
+        "football_profile_status": "observed",
+        "football_profile_source": "current_season_observed",
+        "football_profile_expected_weight": 0,
+        "football_profile_observed_weight": 1,
+        "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
+        "rolling_control_production_rate": 2.59701525,
+        "rolling_defensive_control_production_allowed": 3.283783314766,
+        "rolling_creation_waste_rate": 0.5223880000000001,
+        "rolling_finish_waste_rate": 0.140625,
+        "rolling_off_adv_level": null,
+        "rolling_def_adv_level": null,
+        "rolling_weak_side_level": null,
+        "trajectory_bucket": null,
+        "trajectory_note": null,
+        "trajectory_recent_vs_season_delta": null,
+        "trajectory_slope_last_4": null,
+        "trajectory_volatility_last_4": null,
+        "trajectory_cause_tags": null,
+        "recent_form_label": "Improving, Still Below Baseline",
+        "recent_form_note": "Recent ADV has improved with manageable volatility.",
+        "isolated_block_velocity": 3.492188,
+        "isolated_block_velocity_label": "upward_trend_micro_surging",
+        "pregame_adv_rating": 92.221683,
+        "pregame_adv_rating_source": "prior_regularized_weekly_srs",
+        "pregame_anchor_weight": 0,
+        "pregame_rating_timing_status": "frozen_prior_games_only",
+        "product_projected_margin_team": -17.744136252830483,
+        "product_base_projected_margin_team": -17.744136252830483,
+        "product_expected_margin_bucket": "14-21",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+        "adv_fair_line_team": -17.744136252830483,
+        "adv_fair_line_projected_ppd": 1.782632460195533,
+        "adv_fair_line_projected_shared_drives": 11.699069118388064,
+        "adv_fair_line_market_is_input": false,
+        "adv_fair_line_regularization_applied": false,
+        "home_field_adjustment_team": 0,
+        "home_field_adjustment_source": "neutral_site_zero",
+        "checkpoint_week_used": 13,
+        "ap_rank": null,
+        "adv_checkpoint_rank": null,
+        "checkpoint_adv_rating": null,
+        "talent_score": null,
+        "talent_yield_index": 2.1619757305758776,
+        "tyi_label": "Well Above Expectation",
+        "adv_ap_rank_gap": null,
+        "adv_only_top25": null,
+        "available_before_kickoff": true,
+        "leakage_status": "upcoming_schedule_projection_completed_prior_games_only",
+        "product_scope": "power",
+        "product_a_scope_included": true,
+        "comparison_stats": {
+          "games_available": 13,
+          "yards_per_game": 393,
+          "pass_yards_per_game": 219.2,
+          "rush_yards_per_game": 173.8,
+          "yards_per_play": 6.14,
+          "points_per_drive": 2.68,
+          "first_downs_per_game": 20.3,
+          "completion_rate": 0.6346,
+          "third_down_rate": 0.5266,
+          "fourth_down_rate": 0.6,
+          "red_zone_score_rate": 0.8364,
+          "red_zone_td_rate": 0.6909,
+          "turnover_margin": 1,
+          "sacks_made": 28,
+          "tfl_made": 71,
+          "penalties_per_game": 5.7,
+          "penalty_yards_per_game": 45.9,
+          "possession_minutes_per_game": 31.3,
+          "coverage_note": "Traditional comparison stats available for 13 prior games."
+        },
+        "football_profile": {
+          "control_creation": {
+            "rate": 0.477612,
+            "percentile": 31.2,
+            "label": "Developing"
+          },
+          "control_finish": {
+            "rate": 0.859375,
+            "percentile": 31.2,
+            "label": "Developing"
+          },
+          "control_denial": {
+            "rate": 0.445946,
+            "percentile": 43.8,
+            "label": "Average"
+          },
+          "finishing_resistance": {
+            "rate": 0.097561,
+            "percentile": 31.2,
+            "label": "Developing"
+          },
+          "control_production": {
+            "rate": 2.59701525,
+            "percentile": 31.2,
+            "label": "Developing"
+          },
+          "defensive_control_production_allowed": {
+            "rate": 3.283783314766,
+            "percentile": 43.8,
+            "label": "Average"
+          },
+          "creation_waste": {
+            "rate": 0.5223880000000001
+          },
+          "finish_waste": {
+            "rate": 0.140625
+          },
+          "talent_yield": {
+            "value": 2.1619757305758776,
+            "label": "Well Above Expectation"
+          },
+          "recent_form": {
+            "label": "Improving, Still Below Baseline",
+            "note": "Recent ADV has improved with manageable volatility."
+          }
+        }
+      },
+      "feature_score": 121.8436,
+      "source": "rolling_pregame_context",
+      "away_ap_rank": 10,
+      "home_ap_rank": 1,
+      "ranked_matchup": true,
+      "poll_context": {
+        "poll": "AP Top 25",
+        "season": 2026,
+        "week": 15,
+        "role": "descriptive_public_poll_context"
+      },
+      "raw_week": 1,
+      "is_neutral": true,
+      "game_phase": "cfp_quarterfinal",
+      "cfp_round": "cfp_quarterfinal",
+      "round_label": "CFP Quarterfinal",
+      "game_name": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+      "receipt_status": "final-public",
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-26T15:27:00.589096+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
+    },
+    {
+      "game_id": "401874321",
+      "season": 2026,
+      "week": 17,
+      "date": "2027-01-02",
+      "kickoff_at": "2027-01-02T01:00:00.000Z",
+      "kickoff_time_tbd": false,
+      "home_team": "Wake Forest",
+      "away_team": "Texas",
+      "home_full_name": "Wake Forest Demon Deacons",
+      "away_full_name": "Texas Longhorns",
+      "home_identity": {
+        "team_id": 154,
+        "school": "Wake Forest",
+        "full_name": "Wake Forest Demon Deacons",
+        "mascot": "Demon Deacons",
+        "abbreviation": "WAKE",
+        "conference": "ACC",
+        "classification": "fbs",
+        "color": "#ceb888",
+        "alternate_color": "#2c2a29",
+        "logo": "https://cdn.collegefootballdata.com/logos/128/154.png",
+        "dark_logo": "https://cdn.collegefootballdata.com/logos-dark/128/154.png"
+      },
+      "away_identity": {
+        "team_id": 251,
+        "school": "Texas",
+        "full_name": "Texas Longhorns",
+        "mascot": "Longhorns",
+        "abbreviation": "TEX",
+        "conference": "SEC",
+        "classification": "fbs",
+        "color": "#bf5700",
+        "alternate_color": "#ffffff",
+        "logo": "https://cdn.collegefootballdata.com/logos/128/251.png",
+        "dark_logo": "https://cdn.collegefootballdata.com/logos-dark/128/251.png"
+      },
+      "home_conference": null,
+      "away_conference": null,
+      "game_type": "CFP Quarterfinal",
+      "projected_winner": "Wake Forest",
+      "projected_winner_full_name": "Wake Forest Demon Deacons",
+      "projected_margin_abs": 8.02,
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+      "margin_label": "ADV Fair Line",
+      "projected_shared_drives": 11.821842315500799,
+      "projected_home_ppd": 2.6907807118823346,
+      "projected_away_ppd": 2.012003295325638,
+      "confidence_bucket": "7-14",
+      "projection_closeness": 0.6179,
+      "projection_closeness_note": "A margin-based closeness index, not an upset probability.",
+      "close_matchup_risk": 0.6179,
+      "context_label": "CFP Quarterfinal",
+      "context_note": "Wake Forest owns support across control, finishing, denial, and finishing resistance.",
+      "matchup_conviction": {
+        "label": "Supported Edge",
+        "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
+        "historical_model_win_rate": 0.723,
+        "historical_model_loss_rate": 0.277,
+        "framework_support": {
+          "score": 1,
+          "strength": "Framework Strongly Supports",
+          "support_components": 5,
+          "conflict_components": 0,
+          "component_sides": {
+            "cr": 1,
+            "creation": 1,
+            "denial": 1,
+            "cpod": 1,
+            "cpa": 1
+          }
+        }
+      },
+      "key_advantages": {
+        "Wake Forest": [
+          "Stronger Control Creation",
+          "More consistent Control Rate",
+          "More efficient Control Finish",
+          "Stronger Control Denial",
+          "Higher Control Drive Shutout Rate",
+          "Creates more Control Pressure",
+          "Limits Control Pressure better"
+        ],
+        "Texas": [
+          "Higher overall ADV strength",
+          "Stronger schedule context"
+        ]
+      },
+      "profile_comparison_scope": "Percentile labels compare FBS teams in the selected weekly matchup slate.",
+      "home_context": {
+        "season": 2026,
+        "week": 17,
+        "game_id": "401874321",
+        "date": "2027-01-02",
+        "team": "Wake Forest",
+        "opponent": "Texas",
+        "side": "home",
+        "tier": "power",
+        "matchup_type": "power_vs_power",
+        "is_neutral": true,
+        "projected_margin_team": 8.02439958585627,
+        "projected_winner_team": false,
+        "expected_margin_bucket": "3-7",
+        "prior_adv_srs": 87.0847,
+        "prior_adv_sos": 67.1376,
+        "anchor_adv_srs": 56.056527,
+        "anchor_rank": 71,
+        "anchor_timing_status": "week_4_forward_only_original_weeks_1_3_preserved",
+        "games_before_target": 13,
+        "rolling_adv_margin": 73.461538,
+        "rolling_adv_srs": 97.165571,
+        "rolling_adv_sos": 45.87711,
+        "rolling_score_margin": 25.923077,
+        "rolling_dce": 3.884615,
+        "rolling_cr": 0.503619,
+        "rolling_offensive_drives": 142,
+        "rolling_control_creation_rate": 0.612676,
+        "rolling_control_drives": 87,
+        "rolling_control_finish_rate": 0.942529,
+        "rolling_points_per_control_drive": 5.873563,
+        "rolling_defensive_drives": 154,
+        "rolling_control_denial_rate": 0.61039,
+        "rolling_opp_control_drives_allowed": 60,
+        "rolling_opp_control_finish_allowed": 0.9,
+        "rolling_finishing_resistance": 0.1,
+        "rolling_opp_points_per_control_allowed": 5.416667,
+        "football_profile_status": "observed",
+        "football_profile_source": "current_season_observed",
+        "football_profile_expected_weight": 0,
+        "football_profile_observed_weight": 1,
+        "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
+        "rolling_control_production_rate": 3.598591084588,
+        "rolling_defensive_control_production_allowed": 2.1103876298700004,
+        "rolling_creation_waste_rate": 0.387324,
+        "rolling_finish_waste_rate": 0.05747100000000005,
+        "rolling_off_adv_level": null,
+        "rolling_def_adv_level": null,
+        "rolling_weak_side_level": null,
+        "trajectory_bucket": null,
+        "trajectory_note": null,
+        "trajectory_recent_vs_season_delta": null,
+        "trajectory_slope_last_4": null,
+        "trajectory_volatility_last_4": null,
+        "trajectory_cause_tags": null,
+        "recent_form_label": "Declining",
+        "recent_form_note": "Recent ADV has declined with manageable volatility.",
+        "isolated_block_velocity": -15.59375,
+        "isolated_block_velocity_label": "downward_trend_degrading_efficiency",
+        "pregame_adv_rating": 97.165571,
+        "pregame_adv_rating_source": "prior_regularized_weekly_srs",
+        "pregame_anchor_weight": 0,
+        "pregame_rating_timing_status": "frozen_prior_games_only",
+        "product_projected_margin_team": 8.02439958585627,
+        "product_base_projected_margin_team": 8.02439958585627,
+        "product_expected_margin_bucket": "7-14",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+        "adv_fair_line_team": 8.02439958585627,
+        "adv_fair_line_projected_ppd": 2.6907807118823346,
+        "adv_fair_line_projected_shared_drives": 11.821842315500799,
+        "adv_fair_line_market_is_input": false,
+        "adv_fair_line_regularization_applied": false,
+        "home_field_adjustment_team": 0,
+        "home_field_adjustment_source": "neutral_site_zero",
+        "checkpoint_week_used": 13,
+        "ap_rank": null,
+        "adv_checkpoint_rank": null,
+        "checkpoint_adv_rating": null,
+        "talent_score": null,
+        "talent_yield_index": 1.3780556267933497,
+        "tyi_label": "Well Above Expectation",
+        "adv_ap_rank_gap": null,
+        "adv_only_top25": null,
+        "available_before_kickoff": true,
+        "leakage_status": "upcoming_schedule_projection_completed_prior_games_only",
+        "product_scope": "power",
+        "product_a_scope_included": true,
+        "comparison_stats": {
+          "games_available": 13,
+          "yards_per_game": 479.8,
+          "pass_yards_per_game": 294.4,
+          "rush_yards_per_game": 185.4,
+          "yards_per_play": 7.33,
+          "points_per_drive": 3.77,
+          "first_downs_per_game": 23.5,
+          "completion_rate": 0.6813,
+          "third_down_rate": 0.5321,
+          "fourth_down_rate": 0.7368,
+          "red_zone_score_rate": 0.9385,
+          "red_zone_td_rate": 0.7846,
+          "turnover_margin": 8,
+          "sacks_made": 28,
+          "tfl_made": 77,
+          "penalties_per_game": 8.3,
+          "penalty_yards_per_game": 76.3,
+          "possession_minutes_per_game": 29.4,
+          "coverage_note": "Traditional comparison stats available for 13 prior games."
+        },
+        "football_profile": {
+          "control_creation": {
+            "rate": 0.612676,
+            "percentile": 81.2,
+            "label": "Strong"
+          },
+          "control_finish": {
+            "rate": 0.942529,
+            "percentile": 93.8,
+            "label": "Elite"
+          },
+          "control_denial": {
+            "rate": 0.61039,
+            "percentile": 93.8,
+            "label": "Elite"
+          },
+          "finishing_resistance": {
+            "rate": 0.1,
+            "percentile": 43.8,
+            "label": "Average"
+          },
+          "control_production": {
+            "rate": 3.598591084588,
+            "percentile": 93.8,
+            "label": "Elite"
+          },
+          "defensive_control_production_allowed": {
+            "rate": 2.1103876298700004,
+            "percentile": 93.8,
+            "label": "Elite"
+          },
+          "creation_waste": {
+            "rate": 0.387324
+          },
+          "finish_waste": {
+            "rate": 0.05747100000000005
+          },
+          "talent_yield": {
+            "value": 1.3780556267933497,
+            "label": "Well Above Expectation"
+          },
+          "recent_form": {
+            "label": "Declining",
+            "note": "Recent ADV has declined with manageable volatility."
+          }
+        }
+      },
+      "away_context": {
+        "season": 2026,
+        "week": 17,
+        "game_id": "401874321",
+        "date": "2027-01-02",
+        "team": "Texas",
+        "opponent": "Wake Forest",
+        "side": "away",
+        "tier": "power",
+        "matchup_type": "power_vs_power",
+        "is_neutral": true,
+        "projected_margin_team": -8.02439958585627,
+        "projected_winner_team": true,
+        "expected_margin_bucket": "3-7",
+        "prior_adv_srs": 106.1535,
+        "prior_adv_sos": 90.5298,
+        "anchor_adv_srs": 123.558775,
+        "anchor_rank": 5,
+        "anchor_timing_status": "week_4_forward_only_original_weeks_1_3_preserved",
+        "games_before_target": 13,
+        "rolling_adv_margin": 32.442308,
+        "rolling_adv_srs": 115.888059,
+        "rolling_adv_sos": 80.727345,
+        "rolling_score_margin": 12.230769,
+        "rolling_dce": 2.498077,
+        "rolling_cr": 0.438525,
+        "rolling_offensive_drives": 154,
+        "rolling_control_creation_rate": 0.38961,
+        "rolling_control_drives": 60,
+        "rolling_control_finish_rate": 0.9,
+        "rolling_points_per_control_drive": 5.416667,
+        "rolling_defensive_drives": 142,
+        "rolling_control_denial_rate": 0.387324,
+        "rolling_opp_control_drives_allowed": 87,
+        "rolling_opp_control_finish_allowed": 0.942529,
+        "rolling_finishing_resistance": 0.057471,
+        "rolling_opp_points_per_control_allowed": 5.873563,
+        "football_profile_status": "observed",
+        "football_profile_source": "current_season_observed",
+        "football_profile_expected_weight": 0,
+        "football_profile_observed_weight": 1,
+        "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
+        "rolling_control_production_rate": 2.1103876298700004,
+        "rolling_defensive_control_production_allowed": 3.598591084588,
+        "rolling_creation_waste_rate": 0.61039,
+        "rolling_finish_waste_rate": 0.09999999999999998,
+        "rolling_off_adv_level": null,
+        "rolling_def_adv_level": null,
+        "rolling_weak_side_level": null,
+        "trajectory_bucket": null,
+        "trajectory_note": null,
+        "trajectory_recent_vs_season_delta": null,
+        "trajectory_slope_last_4": null,
+        "trajectory_volatility_last_4": null,
+        "trajectory_cause_tags": null,
+        "recent_form_label": "Stable, Below Baseline",
+        "recent_form_note": "Recent ADV is too volatile for a reliable direction label.",
+        "isolated_block_velocity": -5.0625,
+        "isolated_block_velocity_label": "downward_trend_degrading_efficiency",
+        "pregame_adv_rating": 115.888059,
+        "pregame_adv_rating_source": "prior_regularized_weekly_srs",
+        "pregame_anchor_weight": 0,
+        "pregame_rating_timing_status": "frozen_prior_games_only",
+        "product_projected_margin_team": -8.02439958585627,
+        "product_base_projected_margin_team": -8.02439958585627,
+        "product_expected_margin_bucket": "7-14",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+        "adv_fair_line_team": -8.02439958585627,
+        "adv_fair_line_projected_ppd": 2.012003295325638,
+        "adv_fair_line_projected_shared_drives": 11.821842315500799,
+        "adv_fair_line_market_is_input": false,
+        "adv_fair_line_regularization_applied": false,
+        "home_field_adjustment_team": 0,
+        "home_field_adjustment_source": "neutral_site_zero",
+        "checkpoint_week_used": 13,
+        "ap_rank": null,
+        "adv_checkpoint_rank": null,
+        "checkpoint_adv_rating": null,
+        "talent_score": null,
+        "talent_yield_index": 0.07415819657759237,
+        "tyi_label": "Near Expectation",
+        "adv_ap_rank_gap": null,
+        "adv_only_top25": null,
+        "available_before_kickoff": true,
+        "leakage_status": "upcoming_schedule_projection_completed_prior_games_only",
+        "product_scope": "power",
+        "product_a_scope_included": true,
+        "comparison_stats": {
+          "games_available": 14,
+          "yards_per_game": 355.4,
+          "pass_yards_per_game": 227.4,
+          "rush_yards_per_game": 128,
+          "yards_per_play": 5.4,
+          "points_per_drive": 2.35,
+          "first_downs_per_game": 19.7,
+          "completion_rate": 0.652,
+          "third_down_rate": 0.4,
+          "fourth_down_rate": 0.5652,
+          "red_zone_score_rate": 0.9231,
+          "red_zone_td_rate": 0.6346,
+          "turnover_margin": -3,
+          "sacks_made": 37,
+          "tfl_made": 87,
+          "penalties_per_game": 6.2,
+          "penalty_yards_per_game": 56.4,
+          "possession_minutes_per_game": 29.7,
+          "coverage_note": "Traditional comparison stats available for 14 prior games."
+        },
+        "football_profile": {
+          "control_creation": {
+            "rate": 0.38961,
+            "percentile": 6.2,
+            "label": "Limited"
+          },
+          "control_finish": {
+            "rate": 0.9,
+            "percentile": 56.2,
+            "label": "Average"
+          },
+          "control_denial": {
+            "rate": 0.387324,
+            "percentile": 18.8,
+            "label": "Limited"
+          },
+          "finishing_resistance": {
+            "rate": 0.057471,
+            "percentile": 6.2,
+            "label": "Limited"
+          },
+          "control_production": {
+            "rate": 2.1103876298700004,
+            "percentile": 6.2,
+            "label": "Limited"
+          },
+          "defensive_control_production_allowed": {
+            "rate": 3.598591084588,
+            "percentile": 6.2,
+            "label": "Limited"
+          },
+          "creation_waste": {
+            "rate": 0.61039
+          },
+          "finish_waste": {
+            "rate": 0.09999999999999998
+          },
+          "talent_yield": {
+            "value": 0.07415819657759237,
+            "label": "Near Expectation"
+          },
+          "recent_form": {
+            "label": "Stable, Below Baseline",
+            "note": "Recent ADV is too volatile for a reliable direction label."
+          }
+        }
+      },
+      "feature_score": 145.4536,
+      "source": "rolling_pregame_context",
+      "away_ap_rank": 5,
+      "home_ap_rank": 4,
+      "ranked_matchup": true,
+      "poll_context": {
+        "poll": "AP Top 25",
+        "season": 2026,
+        "week": 15,
+        "role": "descriptive_public_poll_context"
+      },
+      "raw_week": 1,
+      "is_neutral": true,
+      "game_phase": "cfp_quarterfinal",
+      "cfp_round": "cfp_quarterfinal",
+      "round_label": "CFP Quarterfinal",
+      "game_name": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
+      "receipt_status": "final-public",
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-26T15:27:00.589096+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874432",
@@ -15374,7 +17284,11 @@
       "round_label": "",
       "game_name": "Ethos Citrus Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874433",
@@ -15790,7 +17704,11 @@
       "round_label": "",
       "game_name": "SERVPRO First Responder Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401923399",
@@ -16205,7 +18123,11 @@
       "round_label": "",
       "game_name": "Snoop Dogg Arizona Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     },
     {
       "game_id": "401874395",
@@ -16623,19 +18545,35 @@
       "round_label": "",
       "game_name": "AutoZone Liberty Bowl",
       "receipt_status": "final-public",
-      "cfp_live": false
+      "cfp_live": false,
+      "receipt_published_at": "2026-12-15T22:14:53.188758+00:00",
+      "grade_status": "pending",
+      "actual_winner": null,
+      "final_score": null
     }
   ],
   "weekly_snapshot_available": true,
   "weekly_snapshot_note": "All displayed matchup values come from frozen pregame snapshots.",
   "contains_ats_recommendations": false,
   "season": 2026,
-  "week": 16,
+  "week": 17,
   "display_scope": "postseason",
-  "generated_at": "2026-12-15T22:15:48.383582+00:00",
+  "generated_at": "2026-12-26T15:28:58.734843+00:00",
   "publication": {
-    "published_at_utc": "2026-12-15T22:14:53.188758+00:00",
-    "receipt_sha256": "0074a933aecc1aeb4897fde8052c785c2020dd312c74acda9a7d97d334570c79",
-    "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-16"
-  }
+    "published_at_utc": "2026-12-26T15:27:00.589096+00:00",
+    "receipt_sha256": "96be788bfb4b35cf2f1fc0c25fe8fdfc5ec5bcecdbabf23a615efd5ea12a36db",
+    "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-17"
+  },
+  "publications": [
+    {
+      "published_at_utc": "2026-12-15T22:14:53.188758+00:00",
+      "receipt_sha256": "0074a933aecc1aeb4897fde8052c785c2020dd312c74acda9a7d97d334570c79",
+      "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-16"
+    },
+    {
+      "published_at_utc": "2026-12-26T15:27:00.589096+00:00",
+      "receipt_sha256": "96be788bfb4b35cf2f1fc0c25fe8fdfc5ec5bcecdbabf23a615efd5ea12a36db",
+      "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-17"
+    }
+  ]
 }
