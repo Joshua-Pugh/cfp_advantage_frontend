@@ -37,3 +37,17 @@ test("round merge preserves pending bowl picks and displays only verified finals
  assert.equal(frozenFinalScore({...old.matchups[0],grade_status:"graded",final_score:{home:29,away:23}}).home_team.points,29);
  assert.throws(()=>mergePostseasonSlates(old,{...old,matchups:[{...old.matchups[0],projected_margin_abs:99}]}),/Frozen pick changed/);
 });
+
+
+test("versioned pregame correction preserves original and blocks unbound or graded changes",()=>{
+ const old=postseasonSlate(payload,publication);
+ const correctedPublication={...publication,receipt_sha256:"new-hash",receipt_version:2,
+  supersedes_receipt_sha256:publication.receipt_sha256,correction_reason:"Operational input correction",
+  published_at_utc:"2026-12-15T22:10:00Z",games:[{...publication.games[0],model_lean:"Kennesaw State",published_margin_home:-1.2}]};
+ const updated=postseasonSlate({matchups:[{...payload.matchups[0],projected_winner:"Kennesaw State",projected_margin_abs:1.2}]},correctedPublication);
+ const merged=mergePostseasonSlates(old,updated);
+ assert.equal(merged.matchups[0].superseded_forecasts[0].projected_winner,"Tulsa");
+ assert.equal(merged.matchups[0].receipt_version,2);
+ assert.throws(()=>mergePostseasonSlates(old,{...updated,publication:{...updated.publication,supersedes_receipt_sha256:"wrong"}}),/Frozen pick changed/);
+ assert.throws(()=>mergePostseasonSlates({...old,matchups:[{...old.matchups[0],grade_status:"graded"}]},updated),/Frozen pick changed/);
+});

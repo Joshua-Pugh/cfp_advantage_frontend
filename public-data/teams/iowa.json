@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "team": "Iowa",
   "full_name": "Iowa Hawkeyes",
   "season": 2026,
@@ -20,7 +20,7 @@
     "talent_yield_label": "Above Expectation",
     "control_creation": 0.426471,
     "control_finish": 0.844828,
-    "control_denial": 0.376,
+    "control_denial": 0.766423,
     "comparison_stats": {
       "games_available": 13,
       "yards_per_game": 373.6,

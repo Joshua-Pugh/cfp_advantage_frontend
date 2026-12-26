@@ -1,10 +1,10 @@
 {
   "name": "CFP Advantage Public Model Record",
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "season": 2026,
   "current_season": {
     "scope": "2026 development validation",
-    "updated_at": "2026-12-26T15:27:00.589096+00:00",
+    "updated_at": "2026-12-26T17:05:42.503618+00:00",
     "update_policy": "Updated after certified weekly receipts are published and graded; this is not a live scoreboard.",
     "summary": {
       "games_published": 817,
@@ -208,10 +208,10 @@
       },
       {
         "week": 17,
-        "published_at_utc": "2026-12-26T15:27:00.589096+00:00",
-        "run_label": "postseason-quarterfinals-20261226",
+        "published_at_utc": "2026-12-26T17:05:42.503618+00:00",
+        "run_label": "postseason-quarterfinals-correction-v3-20261226",
         "publication_status": "final-public",
-        "receipt_version": 1,
+        "receipt_version": 3,
         "games_published": 4,
         "games_graded": 0,
         "games_pending": 4

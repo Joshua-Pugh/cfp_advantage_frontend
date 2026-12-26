@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "game_id": "401874321",
   "season": 2026,
   "week": 17,
@@ -17,19 +17,19 @@
   "home_full_name": "Wake Forest Demon Deacons",
   "home_conference": null,
   "home_ap_rank": 4,
-  "projected_winner": "Wake Forest Demon Deacons",
-  "projected_margin": 8.02,
-  "projection_closeness": 0.6179,
+  "projected_winner": "Texas Longhorns",
+  "projected_margin": 0.08,
+  "projection_closeness": 0.9964,
   "context_label": "CFP Quarterfinal",
-  "context_note": "Wake Forest owns support across control, finishing, denial, and finishing resistance.",
+  "context_note": "The baseline favors Texas, but the opponent owns the stronger control-and-finish profile.",
   "matchup_conviction": {
-    "label": "Supported Edge",
-    "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
-    "historical_model_win_rate": 0.723,
+    "label": "Fragile Edge",
+    "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+    "historical_model_win_rate": 0.613,
     "framework_support": {
-      "strength": "Framework Strongly Supports",
-      "support_components": 5,
-      "conflict_components": 0
+      "strength": "Mixed / Neutral",
+      "support_components": 2,
+      "conflict_components": 3
     }
   },
   "key_advantages": {
@@ -37,14 +37,14 @@
       "Stronger Control Creation",
       "More consistent Control Rate",
       "More efficient Control Finish",
-      "Stronger Control Denial",
-      "Higher Control Drive Shutout Rate",
-      "Creates more Control Pressure",
-      "Limits Control Pressure better"
+      "Creates more Control Pressure"
     ],
     "Texas": [
+      "Stronger Control Denial",
+      "Higher Control Drive Shutout Rate",
       "Higher overall ADV strength",
-      "Stronger schedule context"
+      "Stronger schedule context",
+      "Limits Control Pressure better"
     ]
   },
   "away_profile": {
@@ -57,7 +57,7 @@
     "talent_yield_label": "Near Expectation",
     "control_creation": 0.38961,
     "control_finish": 0.9,
-    "control_denial": 0.387324,
+    "control_denial": 0.726115,
     "comparison_stats": {
       "games_available": 14,
       "yards_per_game": 355.4,
@@ -78,7 +78,7 @@
     "talent_yield_label": "Well Above Expectation",
     "control_creation": 0.612676,
     "control_finish": 0.942529,
-    "control_denial": 0.61039,
+    "control_denial": 0.70068,
     "comparison_stats": {
       "games_available": 13,
       "yards_per_game": 479.8,

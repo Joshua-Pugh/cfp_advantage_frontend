@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "game_id": "401874320",
   "season": 2026,
   "week": 17,
@@ -18,17 +18,17 @@
   "home_conference": null,
   "home_ap_rank": 3,
   "projected_winner": "Notre Dame Fighting Irish",
-  "projected_margin": 13.25,
-  "projection_closeness": 0.3693,
+  "projected_margin": 6.79,
+  "projection_closeness": 0.6767,
   "context_label": "CFP Quarterfinal",
   "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
   "matchup_conviction": {
-    "label": "Supported Edge",
-    "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
-    "historical_model_win_rate": 0.723,
+    "label": "Fragile Edge",
+    "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+    "historical_model_win_rate": 0.613,
     "framework_support": {
-      "strength": "Framework Strongly Supports",
-      "support_components": 5,
+      "strength": "Framework Supports",
+      "support_components": 3,
       "conflict_components": 0
     }
   },
@@ -36,12 +36,12 @@
     "Notre Dame": [
       "Stronger Control Creation",
       "More consistent Control Rate",
-      "Stronger Control Denial",
       "Higher overall ADV strength",
-      "Creates more Control Pressure",
-      "Limits Control Pressure better"
+      "Creates more Control Pressure"
     ],
-    "Iowa": []
+    "Iowa": [
+      "Higher Control Drive Shutout Rate"
+    ]
   },
   "away_profile": {
     "pregame_adv_rating": 95.458025,
@@ -53,7 +53,7 @@
     "talent_yield_label": "Above Expectation",
     "control_creation": 0.426471,
     "control_finish": 0.844828,
-    "control_denial": 0.376,
+    "control_denial": 0.766423,
     "comparison_stats": {
       "games_available": 13,
       "yards_per_game": 373.6,
@@ -74,7 +74,7 @@
     "talent_yield_label": "Above Expectation",
     "control_creation": 0.624,
     "control_finish": 0.858974,
-    "control_denial": 0.573529,
+    "control_denial": 0.771654,
     "comparison_stats": {
       "games_available": 12,
       "yards_per_game": 453.2,

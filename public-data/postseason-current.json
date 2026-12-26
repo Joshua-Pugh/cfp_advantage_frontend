@@ -13554,52 +13554,52 @@
       "home_conference": null,
       "away_conference": null,
       "game_type": "CFP Quarterfinal",
-      "projected_winner": "Utah",
-      "projected_winner_full_name": "Utah Utes",
-      "projected_margin_abs": 0.45,
-      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+      "projected_winner": "Miami",
+      "projected_winner_full_name": "Miami Hurricanes",
+      "projected_margin_abs": 0.08,
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
       "margin_label": "ADV Fair Line",
-      "projected_shared_drives": 11.904348820021161,
-      "projected_home_ppd": 2.6642358300802584,
-      "projected_away_ppd": 2.6266389256984732,
+      "projected_shared_drives": 11.885122128401184,
+      "projected_home_ppd": 2.2654955944351856,
+      "projected_away_ppd": 2.27200490247439,
       "confidence_bucket": "0-3",
-      "projection_closeness": 0.9787,
+      "projection_closeness": 0.9963,
       "projection_closeness_note": "A margin-based closeness index, not an upset probability.",
-      "close_matchup_risk": 0.9787,
+      "close_matchup_risk": 0.9963,
       "context_label": "CFP Quarterfinal",
-      "context_note": "The baseline favors Utah, but the opponent owns the stronger control-and-finish profile.",
+      "context_note": "Miami's offensive control profile supports the baseline, but the defensive matchup pushes back.",
       "matchup_conviction": {
-        "label": "Context Pushback",
-        "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
-        "historical_model_win_rate": 0.525,
-        "historical_model_loss_rate": 0.475,
+        "label": "Fragile Edge",
+        "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+        "historical_model_win_rate": 0.613,
+        "historical_model_loss_rate": 0.387,
         "framework_support": {
-          "score": -1,
-          "strength": "Framework Conflicts",
-          "support_components": 0,
-          "conflict_components": 5,
+          "score": 0.1818,
+          "strength": "Mixed / Neutral",
+          "support_components": 3,
+          "conflict_components": 2,
           "component_sides": {
-            "cr": -1,
-            "creation": -1,
+            "cr": 1,
+            "creation": 1,
             "denial": -1,
-            "cpod": -1,
+            "cpod": 1,
             "cpa": -1
           }
         }
       },
       "key_advantages": {
         "Utah": [
+          "Stronger Control Denial",
           "Higher overall ADV strength",
-          "Stronger schedule context"
+          "Stronger schedule context",
+          "Limits Control Pressure better"
         ],
         "Miami": [
           "Stronger Control Creation",
           "More consistent Control Rate",
           "More efficient Control Finish",
-          "Stronger Control Denial",
           "Higher Control Drive Shutout Rate",
-          "Creates more Control Pressure",
-          "Limits Control Pressure better"
+          "Creates more Control Pressure"
         ]
       },
       "profile_comparison_scope": "Percentile labels compare FBS teams in the selected weekly matchup slate.",
@@ -13614,8 +13614,8 @@
         "tier": "power",
         "matchup_type": "power_vs_power",
         "is_neutral": true,
-        "projected_margin_team": 0.4475666643137508,
-        "projected_winner_team": true,
+        "projected_margin_team": -0.07736392101732648,
+        "projected_winner_team": false,
         "expected_margin_bucket": "0-3",
         "prior_adv_srs": 136.9476,
         "prior_adv_sos": 74.9904,
@@ -13634,19 +13634,19 @@
         "rolling_control_drives": 78,
         "rolling_control_finish_rate": 0.897436,
         "rolling_points_per_control_drive": 5.974359,
-        "rolling_defensive_drives": 144,
-        "rolling_control_denial_rate": 0.409722,
-        "rolling_opp_control_drives_allowed": 85,
-        "rolling_opp_control_finish_allowed": 0.917647,
-        "rolling_finishing_resistance": 0.082353,
-        "rolling_opp_points_per_control_allowed": 5.941176,
+        "rolling_defensive_drives": 158,
+        "rolling_control_denial_rate": 0.71519,
+        "rolling_opp_control_drives_allowed": 45,
+        "rolling_opp_control_finish_allowed": 0.844444,
+        "rolling_finishing_resistance": 0.155556,
+        "rolling_opp_points_per_control_allowed": 5.133333,
         "football_profile_status": "observed",
         "football_profile_source": "current_season_observed",
         "football_profile_expected_weight": 0,
         "football_profile_observed_weight": 1,
         "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
         "rolling_control_production_rate": 2.894409653448,
-        "rolling_defensive_control_production_allowed": 3.506945486928,
+        "rolling_defensive_control_production_allowed": 1.4620245717300002,
         "rolling_creation_waste_rate": 0.515528,
         "rolling_finish_waste_rate": 0.10256399999999999,
         "rolling_off_adv_level": null,
@@ -13666,13 +13666,13 @@
         "pregame_adv_rating_source": "prior_regularized_weekly_srs",
         "pregame_anchor_weight": 0,
         "pregame_rating_timing_status": "frozen_prior_games_only",
-        "product_projected_margin_team": 0.4475666643137508,
-        "product_base_projected_margin_team": 0.4475666643137508,
+        "product_projected_margin_team": -0.07736392101732648,
+        "product_base_projected_margin_team": -0.07736392101732648,
         "product_expected_margin_bucket": "0-3",
-        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
-        "adv_fair_line_team": 0.4475666643137508,
-        "adv_fair_line_projected_ppd": 2.6642358300802584,
-        "adv_fair_line_projected_shared_drives": 11.904348820021161,
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
+        "adv_fair_line_team": -0.07736392101732648,
+        "adv_fair_line_projected_ppd": 2.2654955944351856,
+        "adv_fair_line_projected_shared_drives": 11.885122128401184,
         "adv_fair_line_market_is_input": false,
         "adv_fair_line_regularization_applied": false,
         "home_field_adjustment_team": 0,
@@ -13723,13 +13723,13 @@
             "label": "Average"
           },
           "control_denial": {
-            "rate": 0.409722,
-            "percentile": 31.2,
-            "label": "Developing"
+            "rate": 0.71519,
+            "percentile": 43.8,
+            "label": "Average"
           },
           "finishing_resistance": {
-            "rate": 0.082353,
-            "percentile": 18.8,
+            "rate": 0.155556,
+            "percentile": 6.2,
             "label": "Limited"
           },
           "control_production": {
@@ -13738,7 +13738,7 @@
             "label": "Average"
           },
           "defensive_control_production_allowed": {
-            "rate": 3.506945486928,
+            "rate": 1.4620245717300002,
             "percentile": 18.8,
             "label": "Limited"
           },
@@ -13769,8 +13769,8 @@
         "tier": "power",
         "matchup_type": "power_vs_power",
         "is_neutral": true,
-        "projected_margin_team": -0.4475666643137508,
-        "projected_winner_team": false,
+        "projected_margin_team": 0.07736392101732648,
+        "projected_winner_team": true,
         "expected_margin_bucket": "0-3",
         "prior_adv_srs": 147.372,
         "prior_adv_sos": 83.4252,
@@ -13789,19 +13789,19 @@
         "rolling_control_drives": 85,
         "rolling_control_finish_rate": 0.917647,
         "rolling_points_per_control_drive": 5.941176,
-        "rolling_defensive_drives": 161,
-        "rolling_control_denial_rate": 0.515528,
-        "rolling_opp_control_drives_allowed": 78,
-        "rolling_opp_control_finish_allowed": 0.897436,
-        "rolling_finishing_resistance": 0.102564,
-        "rolling_opp_points_per_control_allowed": 5.974359,
+        "rolling_defensive_drives": 144,
+        "rolling_control_denial_rate": 0.625,
+        "rolling_opp_control_drives_allowed": 54,
+        "rolling_opp_control_finish_allowed": 0.777778,
+        "rolling_finishing_resistance": 0.222222,
+        "rolling_opp_points_per_control_allowed": 4.592593,
         "football_profile_status": "observed",
         "football_profile_source": "current_season_observed",
         "football_profile_expected_weight": 0,
         "football_profile_observed_weight": 1,
         "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
         "rolling_control_production_rate": 3.5069454869279997,
-        "rolling_defensive_control_production_allowed": 2.894409653448,
+        "rolling_defensive_control_production_allowed": 1.7222223749999999,
         "rolling_creation_waste_rate": 0.40972200000000003,
         "rolling_finish_waste_rate": 0.08235300000000001,
         "rolling_off_adv_level": null,
@@ -13821,13 +13821,13 @@
         "pregame_adv_rating_source": "prior_regularized_weekly_srs",
         "pregame_anchor_weight": 0,
         "pregame_rating_timing_status": "frozen_prior_games_only",
-        "product_projected_margin_team": -0.4475666643137508,
-        "product_base_projected_margin_team": -0.4475666643137508,
+        "product_projected_margin_team": 0.07736392101732648,
+        "product_base_projected_margin_team": 0.07736392101732648,
         "product_expected_margin_bucket": "0-3",
-        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
-        "adv_fair_line_team": -0.4475666643137508,
-        "adv_fair_line_projected_ppd": 2.6266389256984732,
-        "adv_fair_line_projected_shared_drives": 11.904348820021161,
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
+        "adv_fair_line_team": 0.07736392101732648,
+        "adv_fair_line_projected_ppd": 2.27200490247439,
+        "adv_fair_line_projected_shared_drives": 11.885122128401184,
         "adv_fair_line_market_is_input": false,
         "adv_fair_line_regularization_applied": false,
         "home_field_adjustment_team": 0,
@@ -13878,12 +13878,12 @@
             "label": "Strong"
           },
           "control_denial": {
-            "rate": 0.515528,
-            "percentile": 56.2,
-            "label": "Average"
+            "rate": 0.625,
+            "percentile": 6.2,
+            "label": "Limited"
           },
           "finishing_resistance": {
-            "rate": 0.102564,
+            "rate": 0.222222,
             "percentile": 56.2,
             "label": "Average"
           },
@@ -13893,9 +13893,9 @@
             "label": "Strong"
           },
           "defensive_control_production_allowed": {
-            "rate": 2.894409653448,
-            "percentile": 56.2,
-            "label": "Average"
+            "rate": 1.7222223749999999,
+            "percentile": 6.2,
+            "label": "Limited"
           },
           "creation_waste": {
             "rate": 0.40972200000000003
@@ -13913,7 +13913,7 @@
           }
         }
       },
-      "feature_score": 164.1158,
+      "feature_score": 165.2264,
       "source": "rolling_pregame_context",
       "away_ap_rank": 6,
       "home_ap_rank": 2,
@@ -13932,7 +13932,10 @@
       "game_name": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
       "receipt_status": "final-public",
       "cfp_live": false,
-      "receipt_published_at": "2026-12-26T15:27:00.589096+00:00",
+      "receipt_published_at": "2026-12-26T17:05:42.503618+00:00",
+      "receipt_sha256": "3aa7bb13f863a33e779f3a952d8a13fb07756386b03b9bb252b73a4c5283a37e",
+      "receipt_version": 3,
+      "receipt_correction_reason": "Preserve v2 corrected forecasts and identify their versioned Fair Line method consistently; v1 defensive ownership and neutral-site defects corrected before every kickoff; all prior receipts preserved.",
       "grade_status": "pending",
       "actual_winner": null,
       "final_score": null
@@ -15651,34 +15654,34 @@
       "game_type": "CFP Quarterfinal",
       "projected_winner": "Notre Dame",
       "projected_winner_full_name": "Notre Dame Fighting Irish",
-      "projected_margin_abs": 13.25,
-      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+      "projected_margin_abs": 6.79,
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
       "margin_label": "ADV Fair Line",
-      "projected_shared_drives": 11.427144938313385,
-      "projected_home_ppd": 2.933710365155438,
-      "projected_away_ppd": 1.7746015900555463,
-      "confidence_bucket": "7-14",
-      "projection_closeness": 0.3693,
+      "projected_shared_drives": 11.437308203091069,
+      "projected_home_ppd": 2.2494449607752816,
+      "projected_away_ppd": 1.655745706265132,
+      "confidence_bucket": "3-7",
+      "projection_closeness": 0.6767,
       "projection_closeness_note": "A margin-based closeness index, not an upset probability.",
-      "close_matchup_risk": 0.3693,
+      "close_matchup_risk": 0.6767,
       "context_label": "CFP Quarterfinal",
       "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
       "matchup_conviction": {
-        "label": "Supported Edge",
-        "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
-        "historical_model_win_rate": 0.723,
-        "historical_model_loss_rate": 0.277,
+        "label": "Fragile Edge",
+        "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+        "historical_model_win_rate": 0.613,
+        "historical_model_loss_rate": 0.387,
         "framework_support": {
-          "score": 1,
-          "strength": "Framework Strongly Supports",
-          "support_components": 5,
+          "score": 0.5909,
+          "strength": "Framework Supports",
+          "support_components": 3,
           "conflict_components": 0,
           "component_sides": {
             "cr": 1,
             "creation": 1,
-            "denial": 1,
+            "denial": 0,
             "cpod": 1,
-            "cpa": 1
+            "cpa": 0
           }
         }
       },
@@ -15686,12 +15689,12 @@
         "Notre Dame": [
           "Stronger Control Creation",
           "More consistent Control Rate",
-          "Stronger Control Denial",
           "Higher overall ADV strength",
-          "Creates more Control Pressure",
-          "Limits Control Pressure better"
+          "Creates more Control Pressure"
         ],
-        "Iowa": []
+        "Iowa": [
+          "Higher Control Drive Shutout Rate"
+        ]
       },
       "profile_comparison_scope": "Percentile labels compare FBS teams in the selected weekly matchup slate.",
       "home_context": {
@@ -15705,7 +15708,7 @@
         "tier": "power",
         "matchup_type": "power_vs_power",
         "is_neutral": true,
-        "projected_margin_team": 13.245303972337357,
+        "projected_margin_team": 6.790321353777987,
         "projected_winner_team": true,
         "expected_margin_bucket": "7-14",
         "prior_adv_srs": 158.7767,
@@ -15725,19 +15728,19 @@
         "rolling_control_drives": 78,
         "rolling_control_finish_rate": 0.858974,
         "rolling_points_per_control_drive": 5.423077,
-        "rolling_defensive_drives": 136,
-        "rolling_control_denial_rate": 0.573529,
-        "rolling_opp_control_drives_allowed": 58,
-        "rolling_opp_control_finish_allowed": 0.844828,
-        "rolling_finishing_resistance": 0.155172,
-        "rolling_opp_points_per_control_allowed": 5.034483,
+        "rolling_defensive_drives": 127,
+        "rolling_control_denial_rate": 0.771654,
+        "rolling_opp_control_drives_allowed": 29,
+        "rolling_opp_control_finish_allowed": 0.793103,
+        "rolling_finishing_resistance": 0.206897,
+        "rolling_opp_points_per_control_allowed": 4.827586,
         "football_profile_status": "observed",
         "football_profile_source": "current_season_observed",
         "football_profile_expected_weight": 0,
         "football_profile_observed_weight": 1,
         "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
         "rolling_control_production_rate": 3.384000048,
-        "rolling_defensive_control_production_allowed": 2.147060999493,
+        "rolling_defensive_control_production_allowed": 1.1023599527560002,
         "rolling_creation_waste_rate": 0.376,
         "rolling_finish_waste_rate": 0.14102599999999998,
         "rolling_off_adv_level": null,
@@ -15757,13 +15760,13 @@
         "pregame_adv_rating_source": "prior_regularized_weekly_srs",
         "pregame_anchor_weight": 0,
         "pregame_rating_timing_status": "frozen_prior_games_only",
-        "product_projected_margin_team": 13.245303972337357,
-        "product_base_projected_margin_team": 13.245303972337357,
-        "product_expected_margin_bucket": "7-14",
-        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
-        "adv_fair_line_team": 13.245303972337357,
-        "adv_fair_line_projected_ppd": 2.933710365155438,
-        "adv_fair_line_projected_shared_drives": 11.427144938313385,
+        "product_projected_margin_team": 6.790321353777987,
+        "product_base_projected_margin_team": 6.790321353777987,
+        "product_expected_margin_bucket": "3-7",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
+        "adv_fair_line_team": 6.790321353777987,
+        "adv_fair_line_projected_ppd": 2.2494449607752816,
+        "adv_fair_line_projected_shared_drives": 11.437308203091069,
         "adv_fair_line_market_is_input": false,
         "adv_fair_line_regularization_applied": false,
         "home_field_adjustment_team": 0,
@@ -15814,14 +15817,14 @@
             "label": "Limited"
           },
           "control_denial": {
-            "rate": 0.573529,
-            "percentile": 81.2,
-            "label": "Strong"
-          },
-          "finishing_resistance": {
-            "rate": 0.155172,
+            "rate": 0.771654,
             "percentile": 93.8,
             "label": "Elite"
+          },
+          "finishing_resistance": {
+            "rate": 0.206897,
+            "percentile": 43.8,
+            "label": "Average"
           },
           "control_production": {
             "rate": 3.384000048,
@@ -15829,9 +15832,9 @@
             "label": "Above Average"
           },
           "defensive_control_production_allowed": {
-            "rate": 2.147060999493,
-            "percentile": 81.2,
-            "label": "Strong"
+            "rate": 1.1023599527560002,
+            "percentile": 68.8,
+            "label": "Above Average"
           },
           "creation_waste": {
             "rate": 0.376
@@ -15860,7 +15863,7 @@
         "tier": "power",
         "matchup_type": "power_vs_power",
         "is_neutral": true,
-        "projected_margin_team": -13.245303972337357,
+        "projected_margin_team": -6.790321353777987,
         "projected_winner_team": false,
         "expected_margin_bucket": "7-14",
         "prior_adv_srs": 117.7448,
@@ -15880,19 +15883,19 @@
         "rolling_control_drives": 58,
         "rolling_control_finish_rate": 0.844828,
         "rolling_points_per_control_drive": 5.034483,
-        "rolling_defensive_drives": 125,
-        "rolling_control_denial_rate": 0.376,
-        "rolling_opp_control_drives_allowed": 78,
-        "rolling_opp_control_finish_allowed": 0.858974,
-        "rolling_finishing_resistance": 0.141026,
-        "rolling_opp_points_per_control_allowed": 5.423077,
+        "rolling_defensive_drives": 137,
+        "rolling_control_denial_rate": 0.766423,
+        "rolling_opp_control_drives_allowed": 32,
+        "rolling_opp_control_finish_allowed": 0.71875,
+        "rolling_finishing_resistance": 0.28125,
+        "rolling_opp_points_per_control_allowed": 4.09375,
         "football_profile_status": "observed",
         "football_profile_source": "current_season_observed",
         "football_profile_expected_weight": 0,
         "football_profile_observed_weight": 1,
         "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
         "rolling_control_production_rate": 2.1470609994929997,
-        "rolling_defensive_control_production_allowed": 3.384000048,
+        "rolling_defensive_control_production_allowed": 0.9562058437500002,
         "rolling_creation_waste_rate": 0.573529,
         "rolling_finish_waste_rate": 0.15517199999999998,
         "rolling_off_adv_level": null,
@@ -15912,13 +15915,13 @@
         "pregame_adv_rating_source": "prior_regularized_weekly_srs",
         "pregame_anchor_weight": 0,
         "pregame_rating_timing_status": "frozen_prior_games_only",
-        "product_projected_margin_team": -13.245303972337357,
-        "product_base_projected_margin_team": -13.245303972337357,
-        "product_expected_margin_bucket": "7-14",
-        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
-        "adv_fair_line_team": -13.245303972337357,
-        "adv_fair_line_projected_ppd": 1.7746015900555463,
-        "adv_fair_line_projected_shared_drives": 11.427144938313385,
+        "product_projected_margin_team": -6.790321353777987,
+        "product_base_projected_margin_team": -6.790321353777987,
+        "product_expected_margin_bucket": "3-7",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
+        "adv_fair_line_team": -6.790321353777987,
+        "adv_fair_line_projected_ppd": 1.655745706265132,
+        "adv_fair_line_projected_shared_drives": 11.437308203091069,
         "adv_fair_line_market_is_input": false,
         "adv_fair_line_regularization_applied": false,
         "home_field_adjustment_team": 0,
@@ -15969,14 +15972,14 @@
             "label": "Limited"
           },
           "control_denial": {
-            "rate": 0.376,
-            "percentile": 6.2,
-            "label": "Limited"
-          },
-          "finishing_resistance": {
-            "rate": 0.141026,
+            "rate": 0.766423,
             "percentile": 81.2,
             "label": "Strong"
+          },
+          "finishing_resistance": {
+            "rate": 0.28125,
+            "percentile": 68.8,
+            "label": "Above Average"
           },
           "control_production": {
             "rate": 2.1470609994929997,
@@ -15984,9 +15987,9 @@
             "label": "Limited"
           },
           "defensive_control_production_allowed": {
-            "rate": 3.384000048,
-            "percentile": 31.2,
-            "label": "Developing"
+            "rate": 0.9562058437500002,
+            "percentile": 93.8,
+            "label": "Elite"
           },
           "creation_waste": {
             "rate": 0.573529
@@ -16004,7 +16007,7 @@
           }
         }
       },
-      "feature_score": 130.5896,
+      "feature_score": 149.9545,
       "source": "rolling_pregame_context",
       "away_ap_rank": 11,
       "home_ap_rank": 3,
@@ -16023,7 +16026,10 @@
       "game_name": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
       "receipt_status": "final-public",
       "cfp_live": false,
-      "receipt_published_at": "2026-12-26T15:27:00.589096+00:00",
+      "receipt_published_at": "2026-12-26T17:05:42.503618+00:00",
+      "receipt_sha256": "3aa7bb13f863a33e779f3a952d8a13fb07756386b03b9bb252b73a4c5283a37e",
+      "receipt_version": 3,
+      "receipt_correction_reason": "Preserve v2 corrected forecasts and identify their versioned Fair Line method consistently; v1 defensive ownership and neutral-site defects corrected before every kickoff; all prior receipts preserved.",
       "grade_status": "pending",
       "actual_winner": null,
       "final_score": null
@@ -16070,32 +16076,32 @@
       "game_type": "CFP Quarterfinal",
       "projected_winner": "Georgia",
       "projected_winner_full_name": "Georgia Bulldogs",
-      "projected_margin_abs": 17.74,
-      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+      "projected_margin_abs": 13.77,
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
       "margin_label": "ADV Fair Line",
-      "projected_shared_drives": 11.699069118388064,
-      "projected_home_ppd": 3.2993459758838077,
-      "projected_away_ppd": 1.782632460195533,
-      "confidence_bucket": "14-21",
-      "projection_closeness": 0.155,
+      "projected_shared_drives": 11.695742866704201,
+      "projected_home_ppd": 2.7349303830934457,
+      "projected_away_ppd": 1.5574225840700395,
+      "confidence_bucket": "7-14",
+      "projection_closeness": 0.3442,
       "projection_closeness_note": "A margin-based closeness index, not an upset probability.",
-      "close_matchup_risk": 0.155,
+      "close_matchup_risk": 0.3442,
       "context_label": "CFP Quarterfinal",
-      "context_note": "Georgia owns support across control, finishing, denial, and finishing resistance.",
+      "context_note": "Georgia's control and finishing profile supports the baseline.",
       "matchup_conviction": {
-        "label": "Strong Separation",
-        "note": "Large baseline separation with non-conflicting matchup context. Historically, this game shape has been much harder to overturn.",
-        "historical_model_win_rate": 0.836,
-        "historical_model_loss_rate": 0.164,
+        "label": "Supported Edge",
+        "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
+        "historical_model_win_rate": 0.723,
+        "historical_model_loss_rate": 0.277,
         "framework_support": {
-          "score": 1,
+          "score": 0.7727,
           "strength": "Framework Strongly Supports",
-          "support_components": 5,
+          "support_components": 4,
           "conflict_components": 0,
           "component_sides": {
             "cr": 1,
             "creation": 1,
-            "denial": 1,
+            "denial": 0,
             "cpod": 1,
             "cpa": 1
           }
@@ -16106,7 +16112,6 @@
           "Stronger Control Creation",
           "More consistent Control Rate",
           "More efficient Control Finish",
-          "Stronger Control Denial",
           "Higher Control Drive Shutout Rate",
           "Higher overall ADV strength",
           "Creates more Control Pressure",
@@ -16126,7 +16131,7 @@
         "tier": "power",
         "matchup_type": "power_vs_power",
         "is_neutral": true,
-        "projected_margin_team": 17.744136252830483,
+        "projected_margin_team": 13.771828440916565,
         "projected_winner_team": true,
         "expected_margin_bucket": "7-14",
         "prior_adv_srs": 138.4831,
@@ -16146,19 +16151,19 @@
         "rolling_control_drives": 82,
         "rolling_control_finish_rate": 0.902439,
         "rolling_points_per_control_drive": 5.926829,
-        "rolling_defensive_drives": 134,
-        "rolling_control_denial_rate": 0.522388,
-        "rolling_opp_control_drives_allowed": 64,
-        "rolling_opp_control_finish_allowed": 0.859375,
-        "rolling_finishing_resistance": 0.140625,
-        "rolling_opp_points_per_control_allowed": 5.4375,
+        "rolling_defensive_drives": 149,
+        "rolling_control_denial_rate": 0.724832,
+        "rolling_opp_control_drives_allowed": 41,
+        "rolling_opp_control_finish_allowed": 0.682927,
+        "rolling_finishing_resistance": 0.317073,
+        "rolling_opp_points_per_control_allowed": 4.04878,
         "football_profile_status": "observed",
         "football_profile_source": "current_season_observed",
         "football_profile_expected_weight": 0,
         "football_profile_observed_weight": 1,
         "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
         "rolling_control_production_rate": 3.283783314766,
-        "rolling_defensive_control_production_allowed": 2.59701525,
+        "rolling_defensive_control_production_allowed": 1.11409469504,
         "rolling_creation_waste_rate": 0.44594599999999995,
         "rolling_finish_waste_rate": 0.09756100000000001,
         "rolling_off_adv_level": null,
@@ -16178,13 +16183,13 @@
         "pregame_adv_rating_source": "prior_regularized_weekly_srs",
         "pregame_anchor_weight": 0,
         "pregame_rating_timing_status": "frozen_prior_games_only",
-        "product_projected_margin_team": 17.744136252830483,
-        "product_base_projected_margin_team": 17.744136252830483,
-        "product_expected_margin_bucket": "14-21",
-        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
-        "adv_fair_line_team": 17.744136252830483,
-        "adv_fair_line_projected_ppd": 3.2993459758838077,
-        "adv_fair_line_projected_shared_drives": 11.699069118388064,
+        "product_projected_margin_team": 13.771828440916565,
+        "product_base_projected_margin_team": 13.771828440916565,
+        "product_expected_margin_bucket": "7-14",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
+        "adv_fair_line_team": 13.771828440916565,
+        "adv_fair_line_projected_ppd": 2.7349303830934457,
+        "adv_fair_line_projected_shared_drives": 11.695742866704201,
         "adv_fair_line_market_is_input": false,
         "adv_fair_line_regularization_applied": false,
         "home_field_adjustment_team": 0,
@@ -16235,14 +16240,14 @@
             "label": "Above Average"
           },
           "control_denial": {
-            "rate": 0.522388,
-            "percentile": 68.8,
-            "label": "Above Average"
+            "rate": 0.724832,
+            "percentile": 56.2,
+            "label": "Average"
           },
           "finishing_resistance": {
-            "rate": 0.140625,
-            "percentile": 68.8,
-            "label": "Above Average"
+            "rate": 0.317073,
+            "percentile": 93.8,
+            "label": "Elite"
           },
           "control_production": {
             "rate": 3.283783314766,
@@ -16250,9 +16255,9 @@
             "label": "Average"
           },
           "defensive_control_production_allowed": {
-            "rate": 2.59701525,
-            "percentile": 68.8,
-            "label": "Above Average"
+            "rate": 1.11409469504,
+            "percentile": 56.2,
+            "label": "Average"
           },
           "creation_waste": {
             "rate": 0.44594599999999995
@@ -16281,7 +16286,7 @@
         "tier": "power",
         "matchup_type": "power_vs_power",
         "is_neutral": true,
-        "projected_margin_team": -17.744136252830483,
+        "projected_margin_team": -13.771828440916565,
         "projected_winner_team": false,
         "expected_margin_bucket": "7-14",
         "prior_adv_srs": 121.8114,
@@ -16301,19 +16306,19 @@
         "rolling_control_drives": 64,
         "rolling_control_finish_rate": 0.859375,
         "rolling_points_per_control_drive": 5.4375,
-        "rolling_defensive_drives": 148,
-        "rolling_control_denial_rate": 0.445946,
-        "rolling_opp_control_drives_allowed": 82,
-        "rolling_opp_control_finish_allowed": 0.902439,
-        "rolling_finishing_resistance": 0.097561,
-        "rolling_opp_points_per_control_allowed": 5.926829,
+        "rolling_defensive_drives": 135,
+        "rolling_control_denial_rate": 0.711111,
+        "rolling_opp_control_drives_allowed": 39,
+        "rolling_opp_control_finish_allowed": 0.820513,
+        "rolling_finishing_resistance": 0.179487,
+        "rolling_opp_points_per_control_allowed": 4.794872,
         "football_profile_status": "observed",
         "football_profile_source": "current_season_observed",
         "football_profile_expected_weight": 0,
         "football_profile_observed_weight": 1,
         "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
         "rolling_control_production_rate": 2.59701525,
-        "rolling_defensive_control_production_allowed": 3.283783314766,
+        "rolling_defensive_control_production_allowed": 1.3851857772079996,
         "rolling_creation_waste_rate": 0.5223880000000001,
         "rolling_finish_waste_rate": 0.140625,
         "rolling_off_adv_level": null,
@@ -16333,13 +16338,13 @@
         "pregame_adv_rating_source": "prior_regularized_weekly_srs",
         "pregame_anchor_weight": 0,
         "pregame_rating_timing_status": "frozen_prior_games_only",
-        "product_projected_margin_team": -17.744136252830483,
-        "product_base_projected_margin_team": -17.744136252830483,
-        "product_expected_margin_bucket": "14-21",
-        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
-        "adv_fair_line_team": -17.744136252830483,
-        "adv_fair_line_projected_ppd": 1.782632460195533,
-        "adv_fair_line_projected_shared_drives": 11.699069118388064,
+        "product_projected_margin_team": -13.771828440916565,
+        "product_base_projected_margin_team": -13.771828440916565,
+        "product_expected_margin_bucket": "7-14",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
+        "adv_fair_line_team": -13.771828440916565,
+        "adv_fair_line_projected_ppd": 1.5574225840700395,
+        "adv_fair_line_projected_shared_drives": 11.695742866704201,
         "adv_fair_line_market_is_input": false,
         "adv_fair_line_regularization_applied": false,
         "home_field_adjustment_team": 0,
@@ -16390,14 +16395,14 @@
             "label": "Developing"
           },
           "control_denial": {
-            "rate": 0.445946,
-            "percentile": 43.8,
-            "label": "Average"
-          },
-          "finishing_resistance": {
-            "rate": 0.097561,
+            "rate": 0.711111,
             "percentile": 31.2,
             "label": "Developing"
+          },
+          "finishing_resistance": {
+            "rate": 0.179487,
+            "percentile": 18.8,
+            "label": "Limited"
           },
           "control_production": {
             "rate": 2.59701525,
@@ -16405,7 +16410,7 @@
             "label": "Developing"
           },
           "defensive_control_production_allowed": {
-            "rate": 3.283783314766,
+            "rate": 1.3851857772079996,
             "percentile": 43.8,
             "label": "Average"
           },
@@ -16425,7 +16430,7 @@
           }
         }
       },
-      "feature_score": 121.8436,
+      "feature_score": 133.7606,
       "source": "rolling_pregame_context",
       "away_ap_rank": 10,
       "home_ap_rank": 1,
@@ -16444,7 +16449,10 @@
       "game_name": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
       "receipt_status": "final-public",
       "cfp_live": false,
-      "receipt_published_at": "2026-12-26T15:27:00.589096+00:00",
+      "receipt_published_at": "2026-12-26T17:05:42.503618+00:00",
+      "receipt_sha256": "3aa7bb13f863a33e779f3a952d8a13fb07756386b03b9bb252b73a4c5283a37e",
+      "receipt_version": 3,
+      "receipt_correction_reason": "Preserve v2 corrected forecasts and identify their versioned Fair Line method consistently; v1 defensive ownership and neutral-site defects corrected before every kickoff; all prior receipts preserved.",
       "grade_status": "pending",
       "actual_winner": null,
       "final_score": null
@@ -16489,35 +16497,35 @@
       "home_conference": null,
       "away_conference": null,
       "game_type": "CFP Quarterfinal",
-      "projected_winner": "Wake Forest",
-      "projected_winner_full_name": "Wake Forest Demon Deacons",
-      "projected_margin_abs": 8.02,
-      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
+      "projected_winner": "Texas",
+      "projected_winner_full_name": "Texas Longhorns",
+      "projected_margin_abs": 0.08,
+      "margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
       "margin_label": "ADV Fair Line",
-      "projected_shared_drives": 11.821842315500799,
-      "projected_home_ppd": 2.6907807118823346,
-      "projected_away_ppd": 2.012003295325638,
-      "confidence_bucket": "7-14",
-      "projection_closeness": 0.6179,
+      "projected_shared_drives": 11.837022091595845,
+      "projected_home_ppd": 1.9690024790283773,
+      "projected_away_ppd": 1.9754188618434305,
+      "confidence_bucket": "0-3",
+      "projection_closeness": 0.9964,
       "projection_closeness_note": "A margin-based closeness index, not an upset probability.",
-      "close_matchup_risk": 0.6179,
+      "close_matchup_risk": 0.9964,
       "context_label": "CFP Quarterfinal",
-      "context_note": "Wake Forest owns support across control, finishing, denial, and finishing resistance.",
+      "context_note": "The baseline favors Texas, but the opponent owns the stronger control-and-finish profile.",
       "matchup_conviction": {
-        "label": "Supported Edge",
-        "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
-        "historical_model_win_rate": 0.723,
-        "historical_model_loss_rate": 0.277,
+        "label": "Fragile Edge",
+        "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+        "historical_model_win_rate": 0.613,
+        "historical_model_loss_rate": 0.387,
         "framework_support": {
-          "score": 1,
-          "strength": "Framework Strongly Supports",
-          "support_components": 5,
-          "conflict_components": 0,
+          "score": -0.1818,
+          "strength": "Mixed / Neutral",
+          "support_components": 2,
+          "conflict_components": 3,
           "component_sides": {
-            "cr": 1,
-            "creation": 1,
+            "cr": -1,
+            "creation": -1,
             "denial": 1,
-            "cpod": 1,
+            "cpod": -1,
             "cpa": 1
           }
         }
@@ -16527,14 +16535,14 @@
           "Stronger Control Creation",
           "More consistent Control Rate",
           "More efficient Control Finish",
-          "Stronger Control Denial",
-          "Higher Control Drive Shutout Rate",
-          "Creates more Control Pressure",
-          "Limits Control Pressure better"
+          "Creates more Control Pressure"
         ],
         "Texas": [
+          "Stronger Control Denial",
+          "Higher Control Drive Shutout Rate",
           "Higher overall ADV strength",
-          "Stronger schedule context"
+          "Stronger schedule context",
+          "Limits Control Pressure better"
         ]
       },
       "profile_comparison_scope": "Percentile labels compare FBS teams in the selected weekly matchup slate.",
@@ -16549,7 +16557,7 @@
         "tier": "power",
         "matchup_type": "power_vs_power",
         "is_neutral": true,
-        "projected_margin_team": 8.02439958585627,
+        "projected_margin_team": -0.07595086512992211,
         "projected_winner_team": false,
         "expected_margin_bucket": "3-7",
         "prior_adv_srs": 87.0847,
@@ -16569,19 +16577,19 @@
         "rolling_control_drives": 87,
         "rolling_control_finish_rate": 0.942529,
         "rolling_points_per_control_drive": 5.873563,
-        "rolling_defensive_drives": 154,
-        "rolling_control_denial_rate": 0.61039,
-        "rolling_opp_control_drives_allowed": 60,
-        "rolling_opp_control_finish_allowed": 0.9,
-        "rolling_finishing_resistance": 0.1,
-        "rolling_opp_points_per_control_allowed": 5.416667,
+        "rolling_defensive_drives": 147,
+        "rolling_control_denial_rate": 0.70068,
+        "rolling_opp_control_drives_allowed": 44,
+        "rolling_opp_control_finish_allowed": 0.795455,
+        "rolling_finishing_resistance": 0.204545,
+        "rolling_opp_points_per_control_allowed": 4.795455,
         "football_profile_status": "observed",
         "football_profile_source": "current_season_observed",
         "football_profile_expected_weight": 0,
         "football_profile_observed_weight": 1,
         "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
         "rolling_control_production_rate": 3.598591084588,
-        "rolling_defensive_control_production_allowed": 2.1103876298700004,
+        "rolling_defensive_control_production_allowed": 1.4353755906,
         "rolling_creation_waste_rate": 0.387324,
         "rolling_finish_waste_rate": 0.05747100000000005,
         "rolling_off_adv_level": null,
@@ -16601,13 +16609,13 @@
         "pregame_adv_rating_source": "prior_regularized_weekly_srs",
         "pregame_anchor_weight": 0,
         "pregame_rating_timing_status": "frozen_prior_games_only",
-        "product_projected_margin_team": 8.02439958585627,
-        "product_base_projected_margin_team": 8.02439958585627,
-        "product_expected_margin_bucket": "7-14",
-        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
-        "adv_fair_line_team": 8.02439958585627,
-        "adv_fair_line_projected_ppd": 2.6907807118823346,
-        "adv_fair_line_projected_shared_drives": 11.821842315500799,
+        "product_projected_margin_team": -0.07595086512992211,
+        "product_base_projected_margin_team": -0.07595086512992211,
+        "product_expected_margin_bucket": "0-3",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
+        "adv_fair_line_team": -0.07595086512992211,
+        "adv_fair_line_projected_ppd": 1.9690024790283773,
+        "adv_fair_line_projected_shared_drives": 11.837022091595845,
         "adv_fair_line_market_is_input": false,
         "adv_fair_line_regularization_applied": false,
         "home_field_adjustment_team": 0,
@@ -16658,14 +16666,14 @@
             "label": "Elite"
           },
           "control_denial": {
-            "rate": 0.61039,
-            "percentile": 93.8,
-            "label": "Elite"
+            "rate": 0.70068,
+            "percentile": 18.8,
+            "label": "Limited"
           },
           "finishing_resistance": {
-            "rate": 0.1,
-            "percentile": 43.8,
-            "label": "Average"
+            "rate": 0.204545,
+            "percentile": 31.2,
+            "label": "Developing"
           },
           "control_production": {
             "rate": 3.598591084588,
@@ -16673,9 +16681,9 @@
             "label": "Elite"
           },
           "defensive_control_production_allowed": {
-            "rate": 2.1103876298700004,
-            "percentile": 93.8,
-            "label": "Elite"
+            "rate": 1.4353755906,
+            "percentile": 31.2,
+            "label": "Developing"
           },
           "creation_waste": {
             "rate": 0.387324
@@ -16704,7 +16712,7 @@
         "tier": "power",
         "matchup_type": "power_vs_power",
         "is_neutral": true,
-        "projected_margin_team": -8.02439958585627,
+        "projected_margin_team": 0.07595086512992211,
         "projected_winner_team": true,
         "expected_margin_bucket": "3-7",
         "prior_adv_srs": 106.1535,
@@ -16724,19 +16732,19 @@
         "rolling_control_drives": 60,
         "rolling_control_finish_rate": 0.9,
         "rolling_points_per_control_drive": 5.416667,
-        "rolling_defensive_drives": 142,
-        "rolling_control_denial_rate": 0.387324,
-        "rolling_opp_control_drives_allowed": 87,
-        "rolling_opp_control_finish_allowed": 0.942529,
-        "rolling_finishing_resistance": 0.057471,
-        "rolling_opp_points_per_control_allowed": 5.873563,
+        "rolling_defensive_drives": 157,
+        "rolling_control_denial_rate": 0.726115,
+        "rolling_opp_control_drives_allowed": 43,
+        "rolling_opp_control_finish_allowed": 0.697674,
+        "rolling_finishing_resistance": 0.302326,
+        "rolling_opp_points_per_control_allowed": 3.767442,
         "football_profile_status": "observed",
         "football_profile_source": "current_season_observed",
         "football_profile_expected_weight": 0,
         "football_profile_observed_weight": 1,
         "football_profile_source_weights": "2025:0.60,2024:0.30,2023:0.10",
         "rolling_control_production_rate": 2.1103876298700004,
-        "rolling_defensive_control_production_allowed": 3.598591084588,
+        "rolling_defensive_control_production_allowed": 1.0318458521700002,
         "rolling_creation_waste_rate": 0.61039,
         "rolling_finish_waste_rate": 0.09999999999999998,
         "rolling_off_adv_level": null,
@@ -16756,13 +16764,13 @@
         "pregame_adv_rating_source": "prior_regularized_weekly_srs",
         "pregame_anchor_weight": 0,
         "pregame_rating_timing_status": "frozen_prior_games_only",
-        "product_projected_margin_team": -8.02439958585627,
-        "product_base_projected_margin_team": -8.02439958585627,
-        "product_expected_margin_bucket": "7-14",
-        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1",
-        "adv_fair_line_team": -8.02439958585627,
-        "adv_fair_line_projected_ppd": 2.012003295325638,
-        "adv_fair_line_projected_shared_drives": 11.821842315500799,
+        "product_projected_margin_team": 0.07595086512992211,
+        "product_base_projected_margin_team": 0.07595086512992211,
+        "product_expected_margin_bucket": "0-3",
+        "product_margin_method_version": "product_a_v3_raw_drive_aware_fair_line_v1_1",
+        "adv_fair_line_team": 0.07595086512992211,
+        "adv_fair_line_projected_ppd": 1.9754188618434305,
+        "adv_fair_line_projected_shared_drives": 11.837022091595845,
         "adv_fair_line_market_is_input": false,
         "adv_fair_line_regularization_applied": false,
         "home_field_adjustment_team": 0,
@@ -16813,14 +16821,14 @@
             "label": "Average"
           },
           "control_denial": {
-            "rate": 0.387324,
-            "percentile": 18.8,
-            "label": "Limited"
+            "rate": 0.726115,
+            "percentile": 68.8,
+            "label": "Above Average"
           },
           "finishing_resistance": {
-            "rate": 0.057471,
-            "percentile": 6.2,
-            "label": "Limited"
+            "rate": 0.302326,
+            "percentile": 81.2,
+            "label": "Strong"
           },
           "control_production": {
             "rate": 2.1103876298700004,
@@ -16828,9 +16836,9 @@
             "label": "Limited"
           },
           "defensive_control_production_allowed": {
-            "rate": 3.598591084588,
-            "percentile": 6.2,
-            "label": "Limited"
+            "rate": 1.0318458521700002,
+            "percentile": 81.2,
+            "label": "Strong"
           },
           "creation_waste": {
             "rate": 0.61039
@@ -16848,7 +16856,7 @@
           }
         }
       },
-      "feature_score": 145.4536,
+      "feature_score": 169.299,
       "source": "rolling_pregame_context",
       "away_ap_rank": 5,
       "home_ap_rank": 4,
@@ -16867,7 +16875,10 @@
       "game_name": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
       "receipt_status": "final-public",
       "cfp_live": false,
-      "receipt_published_at": "2026-12-26T15:27:00.589096+00:00",
+      "receipt_published_at": "2026-12-26T17:05:42.503618+00:00",
+      "receipt_sha256": "3aa7bb13f863a33e779f3a952d8a13fb07756386b03b9bb252b73a4c5283a37e",
+      "receipt_version": 3,
+      "receipt_correction_reason": "Preserve v2 corrected forecasts and identify their versioned Fair Line method consistently; v1 defensive ownership and neutral-site defects corrected before every kickoff; all prior receipts preserved.",
       "grade_status": "pending",
       "actual_winner": null,
       "final_score": null
@@ -18558,11 +18569,14 @@
   "season": 2026,
   "week": 17,
   "display_scope": "postseason",
-  "generated_at": "2026-12-26T15:28:58.734843+00:00",
+  "generated_at": "2026-12-26T17:19:34.992188+00:00",
   "publication": {
-    "published_at_utc": "2026-12-26T15:27:00.589096+00:00",
-    "receipt_sha256": "96be788bfb4b35cf2f1fc0c25fe8fdfc5ec5bcecdbabf23a615efd5ea12a36db",
-    "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-17"
+    "published_at_utc": "2026-12-26T17:05:42.503618+00:00",
+    "receipt_sha256": "3aa7bb13f863a33e779f3a952d8a13fb07756386b03b9bb252b73a4c5283a37e",
+    "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-17",
+    "receipt_version": 3,
+    "supersedes_receipt_sha256": "e3344c5e3770c79dcc0f19fafd6fdfc169a2029631718960fcb323747785f1c9",
+    "correction_reason": "Preserve v2 corrected forecasts and identify their versioned Fair Line method consistently; v1 defensive ownership and neutral-site defects corrected before every kickoff; all prior receipts preserved."
   },
   "publications": [
     {
@@ -18574,6 +18588,22 @@
       "published_at_utc": "2026-12-26T15:27:00.589096+00:00",
       "receipt_sha256": "96be788bfb4b35cf2f1fc0c25fe8fdfc5ec5bcecdbabf23a615efd5ea12a36db",
       "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-17"
+    },
+    {
+      "published_at_utc": "2026-12-26T16:59:39.588496+00:00",
+      "receipt_sha256": "e3344c5e3770c79dcc0f19fafd6fdfc169a2029631718960fcb323747785f1c9",
+      "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-17",
+      "receipt_version": 2,
+      "supersedes_receipt_sha256": "96be788bfb4b35cf2f1fc0c25fe8fdfc5ec5bcecdbabf23a615efd5ea12a36db",
+      "correction_reason": "Correct defensive Control history ownership and neutral-site venue handling; frozen coefficients unchanged; all four quarterfinals corrected before kickoff; original receipt preserved."
+    },
+    {
+      "published_at_utc": "2026-12-26T17:05:42.503618+00:00",
+      "receipt_sha256": "3aa7bb13f863a33e779f3a952d8a13fb07756386b03b9bb252b73a4c5283a37e",
+      "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-17",
+      "receipt_version": 3,
+      "supersedes_receipt_sha256": "e3344c5e3770c79dcc0f19fafd6fdfc169a2029631718960fcb323747785f1c9",
+      "correction_reason": "Preserve v2 corrected forecasts and identify their versioned Fair Line method consistently; v1 defensive ownership and neutral-site defects corrected before every kickoff; all prior receipts preserved."
     }
   ]
 }

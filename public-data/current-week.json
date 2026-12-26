@@ -1,6 +1,6 @@
 {
   "name": "CFP Advantage Published Intelligence Feed",
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "season": 2026,
   "week": 17,
   "status_label": "CFP Quarterfinals & Bowl Season",
@@ -2957,34 +2957,34 @@
       "home_full_name": "Utah Utes",
       "home_conference": null,
       "home_ap_rank": 2,
-      "projected_winner": "Utah Utes",
-      "projected_margin": 0.45,
-      "projection_closeness": 0.9787,
+      "projected_winner": "Miami Hurricanes",
+      "projected_margin": 0.08,
+      "projection_closeness": 0.9963,
       "context_label": "CFP Quarterfinal",
-      "context_note": "The baseline favors Utah, but the opponent owns the stronger control-and-finish profile.",
+      "context_note": "Miami's offensive control profile supports the baseline, but the defensive matchup pushes back.",
       "matchup_conviction": {
-        "label": "Context Pushback",
-        "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
-        "historical_model_win_rate": 0.525,
+        "label": "Fragile Edge",
+        "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+        "historical_model_win_rate": 0.613,
         "framework_support": {
-          "strength": "Framework Conflicts",
-          "support_components": 0,
-          "conflict_components": 5
+          "strength": "Mixed / Neutral",
+          "support_components": 3,
+          "conflict_components": 2
         }
       },
       "key_advantages": {
         "Utah": [
+          "Stronger Control Denial",
           "Higher overall ADV strength",
-          "Stronger schedule context"
+          "Stronger schedule context",
+          "Limits Control Pressure better"
         ],
         "Miami": [
           "Stronger Control Creation",
           "More consistent Control Rate",
           "More efficient Control Finish",
-          "Stronger Control Denial",
           "Higher Control Drive Shutout Rate",
-          "Creates more Control Pressure",
-          "Limits Control Pressure better"
+          "Creates more Control Pressure"
         ]
       },
       "away_profile": {
@@ -2997,7 +2997,7 @@
         "talent_yield_label": "Near Expectation",
         "control_creation": 0.590278,
         "control_finish": 0.917647,
-        "control_denial": 0.515528,
+        "control_denial": 0.625,
         "comparison_stats": {
           "games_available": 14,
           "yards_per_game": 489.6,
@@ -3018,7 +3018,7 @@
         "talent_yield_label": "Well Above Expectation",
         "control_creation": 0.484472,
         "control_finish": 0.897436,
-        "control_denial": 0.409722,
+        "control_denial": 0.71519,
         "comparison_stats": {
           "games_available": 13,
           "yards_per_game": 476.1,
@@ -3412,17 +3412,17 @@
       "home_conference": null,
       "home_ap_rank": 3,
       "projected_winner": "Notre Dame Fighting Irish",
-      "projected_margin": 13.25,
-      "projection_closeness": 0.3693,
+      "projected_margin": 6.79,
+      "projection_closeness": 0.6767,
       "context_label": "CFP Quarterfinal",
       "context_note": "The frozen Control Framework is split and does not strongly reinforce the baseline.",
       "matchup_conviction": {
-        "label": "Supported Edge",
-        "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
-        "historical_model_win_rate": 0.723,
+        "label": "Fragile Edge",
+        "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+        "historical_model_win_rate": 0.613,
         "framework_support": {
-          "strength": "Framework Strongly Supports",
-          "support_components": 5,
+          "strength": "Framework Supports",
+          "support_components": 3,
           "conflict_components": 0
         }
       },
@@ -3430,12 +3430,12 @@
         "Notre Dame": [
           "Stronger Control Creation",
           "More consistent Control Rate",
-          "Stronger Control Denial",
           "Higher overall ADV strength",
-          "Creates more Control Pressure",
-          "Limits Control Pressure better"
+          "Creates more Control Pressure"
         ],
-        "Iowa": []
+        "Iowa": [
+          "Higher Control Drive Shutout Rate"
+        ]
       },
       "away_profile": {
         "pregame_adv_rating": 95.458025,
@@ -3447,7 +3447,7 @@
         "talent_yield_label": "Above Expectation",
         "control_creation": 0.426471,
         "control_finish": 0.844828,
-        "control_denial": 0.376,
+        "control_denial": 0.766423,
         "comparison_stats": {
           "games_available": 13,
           "yards_per_game": 373.6,
@@ -3468,7 +3468,7 @@
         "talent_yield_label": "Above Expectation",
         "control_creation": 0.624,
         "control_finish": 0.858974,
-        "control_denial": 0.573529,
+        "control_denial": 0.771654,
         "comparison_stats": {
           "games_available": 12,
           "yards_per_game": 453.2,
@@ -3502,17 +3502,17 @@
       "home_conference": null,
       "home_ap_rank": 1,
       "projected_winner": "Georgia Bulldogs",
-      "projected_margin": 17.74,
-      "projection_closeness": 0.155,
+      "projected_margin": 13.77,
+      "projection_closeness": 0.3442,
       "context_label": "CFP Quarterfinal",
-      "context_note": "Georgia owns support across control, finishing, denial, and finishing resistance.",
+      "context_note": "Georgia's control and finishing profile supports the baseline.",
       "matchup_conviction": {
-        "label": "Strong Separation",
-        "note": "Large baseline separation with non-conflicting matchup context. Historically, this game shape has been much harder to overturn.",
-        "historical_model_win_rate": 0.836,
+        "label": "Supported Edge",
+        "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
+        "historical_model_win_rate": 0.723,
         "framework_support": {
           "strength": "Framework Strongly Supports",
-          "support_components": 5,
+          "support_components": 4,
           "conflict_components": 0
         }
       },
@@ -3521,7 +3521,6 @@
           "Stronger Control Creation",
           "More consistent Control Rate",
           "More efficient Control Finish",
-          "Stronger Control Denial",
           "Higher Control Drive Shutout Rate",
           "Higher overall ADV strength",
           "Creates more Control Pressure",
@@ -3539,7 +3538,7 @@
         "talent_yield_label": "Well Above Expectation",
         "control_creation": 0.477612,
         "control_finish": 0.859375,
-        "control_denial": 0.445946,
+        "control_denial": 0.711111,
         "comparison_stats": {
           "games_available": 13,
           "yards_per_game": 393,
@@ -3560,7 +3559,7 @@
         "talent_yield_label": "Above Expectation",
         "control_creation": 0.554054,
         "control_finish": 0.902439,
-        "control_denial": 0.522388,
+        "control_denial": 0.724832,
         "comparison_stats": {
           "games_available": 13,
           "yards_per_game": 459.5,
@@ -3593,19 +3592,19 @@
       "home_full_name": "Wake Forest Demon Deacons",
       "home_conference": null,
       "home_ap_rank": 4,
-      "projected_winner": "Wake Forest Demon Deacons",
-      "projected_margin": 8.02,
-      "projection_closeness": 0.6179,
+      "projected_winner": "Texas Longhorns",
+      "projected_margin": 0.08,
+      "projection_closeness": 0.9964,
       "context_label": "CFP Quarterfinal",
-      "context_note": "Wake Forest owns support across control, finishing, denial, and finishing resistance.",
+      "context_note": "The baseline favors Texas, but the opponent owns the stronger control-and-finish profile.",
       "matchup_conviction": {
-        "label": "Supported Edge",
-        "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
-        "historical_model_win_rate": 0.723,
+        "label": "Fragile Edge",
+        "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+        "historical_model_win_rate": 0.613,
         "framework_support": {
-          "strength": "Framework Strongly Supports",
-          "support_components": 5,
-          "conflict_components": 0
+          "strength": "Mixed / Neutral",
+          "support_components": 2,
+          "conflict_components": 3
         }
       },
       "key_advantages": {
@@ -3613,14 +3612,14 @@
           "Stronger Control Creation",
           "More consistent Control Rate",
           "More efficient Control Finish",
-          "Stronger Control Denial",
-          "Higher Control Drive Shutout Rate",
-          "Creates more Control Pressure",
-          "Limits Control Pressure better"
+          "Creates more Control Pressure"
         ],
         "Texas": [
+          "Stronger Control Denial",
+          "Higher Control Drive Shutout Rate",
           "Higher overall ADV strength",
-          "Stronger schedule context"
+          "Stronger schedule context",
+          "Limits Control Pressure better"
         ]
       },
       "away_profile": {
@@ -3633,7 +3632,7 @@
         "talent_yield_label": "Near Expectation",
         "control_creation": 0.38961,
         "control_finish": 0.9,
-        "control_denial": 0.387324,
+        "control_denial": 0.726115,
         "comparison_stats": {
           "games_available": 14,
           "yards_per_game": 355.4,
@@ -3654,7 +3653,7 @@
         "talent_yield_label": "Well Above Expectation",
         "control_creation": 0.612676,
         "control_finish": 0.942529,
-        "control_denial": 0.61039,
+        "control_denial": 0.70068,
         "comparison_stats": {
           "games_available": 13,
           "yards_per_game": 479.8,

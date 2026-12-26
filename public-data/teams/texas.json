@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "team": "Texas",
   "full_name": "Texas Longhorns",
   "season": 2026,
@@ -20,7 +20,7 @@
     "talent_yield_label": "Near Expectation",
     "control_creation": 0.38961,
     "control_finish": 0.9,
-    "control_denial": 0.387324,
+    "control_denial": 0.726115,
     "comparison_stats": {
       "games_available": 14,
       "yards_per_game": 355.4,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "game_id": "401874299",
   "season": 2026,
   "week": 17,
@@ -17,34 +17,34 @@
   "home_full_name": "Utah Utes",
   "home_conference": null,
   "home_ap_rank": 2,
-  "projected_winner": "Utah Utes",
-  "projected_margin": 0.45,
-  "projection_closeness": 0.9787,
+  "projected_winner": "Miami Hurricanes",
+  "projected_margin": 0.08,
+  "projection_closeness": 0.9963,
   "context_label": "CFP Quarterfinal",
-  "context_note": "The baseline favors Utah, but the opponent owns the stronger control-and-finish profile.",
+  "context_note": "Miami's offensive control profile supports the baseline, but the defensive matchup pushes back.",
   "matchup_conviction": {
-    "label": "Context Pushback",
-    "note": "The baseline has a lean, but stable Control Framework traits point to meaningful matchup resistance.",
-    "historical_model_win_rate": 0.525,
+    "label": "Fragile Edge",
+    "note": "CFP Advantage has a lean, but this sits in a historical range where modest edges have been easier to overturn.",
+    "historical_model_win_rate": 0.613,
     "framework_support": {
-      "strength": "Framework Conflicts",
-      "support_components": 0,
-      "conflict_components": 5
+      "strength": "Mixed / Neutral",
+      "support_components": 3,
+      "conflict_components": 2
     }
   },
   "key_advantages": {
     "Utah": [
+      "Stronger Control Denial",
       "Higher overall ADV strength",
-      "Stronger schedule context"
+      "Stronger schedule context",
+      "Limits Control Pressure better"
     ],
     "Miami": [
       "Stronger Control Creation",
       "More consistent Control Rate",
       "More efficient Control Finish",
-      "Stronger Control Denial",
       "Higher Control Drive Shutout Rate",
-      "Creates more Control Pressure",
-      "Limits Control Pressure better"
+      "Creates more Control Pressure"
     ]
   },
   "away_profile": {
@@ -57,7 +57,7 @@
     "talent_yield_label": "Near Expectation",
     "control_creation": 0.590278,
     "control_finish": 0.917647,
-    "control_denial": 0.515528,
+    "control_denial": 0.625,
     "comparison_stats": {
       "games_available": 14,
       "yards_per_game": 489.6,
@@ -78,7 +78,7 @@
     "talent_yield_label": "Well Above Expectation",
     "control_creation": 0.484472,
     "control_finish": 0.897436,
-    "control_denial": 0.409722,
+    "control_denial": 0.71519,
     "comparison_stats": {
       "games_available": 13,
       "yards_per_game": 476.1,

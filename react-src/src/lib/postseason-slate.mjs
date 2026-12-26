@@ -14,12 +14,13 @@ export function postseasonSlate(payload, publication) {
       is_neutral:f.is_neutral,game_phase:f.game_phase,cfp_round:round?f.game_phase:undefined,
       round_label:round,game_name:f.game_name,game_type:round||f.game_name,
       context_label:round||f.game_name,receipt_status:"final-public",cfp_live:false,
-      receipt_published_at:publication.published_at_utc,grade_status:f.grade_status||"pending",
+      receipt_published_at:publication.published_at_utc,receipt_sha256:publication.receipt_sha256,
+      receipt_version:publication.receipt_version||1,receipt_correction_reason:publication.correction_reason||null,grade_status:f.grade_status||"pending",
       winner_correct:f.winner_correct,actual_winner:f.actual_winner||null,final_score:f.final_score||null};
   }).sort((a,b)=>new Date(a.kickoff_at)-new Date(b.kickoff_at));
   if(!games.length)throw Error("Empty postseason receipt");
   return {...payload,season:publication.season,week:publication.week,display_scope:"postseason",
-    generated_at:publication.generated_at_utc,publication:{published_at_utc:publication.published_at_utc,receipt_sha256:publication.receipt_sha256,receipt_url:publication.receipt_url},
+    generated_at:publication.generated_at_utc,publication:{published_at_utc:publication.published_at_utc,receipt_sha256:publication.receipt_sha256,receipt_url:publication.receipt_url,receipt_version:publication.receipt_version||1,supersedes_receipt_sha256:publication.supersedes_receipt_sha256||null,correction_reason:publication.correction_reason||null},
     weekly_snapshot_available:true,status:{...payload.status,season:publication.season,selected_week:publication.week,label:"Bowl Season & CFP",phase:"published_fixture"},matchups:games};
 }
 
@@ -42,7 +43,19 @@ export function mergePostseasonSlates(previous,next) {
   const games=new Map(previous.matchups.map(g=>[String(g.game_id),g]));
   for(const game of next.matchups) {
     const prior=games.get(String(game.game_id));
-    if(prior && (prior.projected_winner!==game.projected_winner || prior.projected_margin_abs!==game.projected_margin_abs))throw Error(`Frozen pick changed during merge: ${game.game_id}`);
+    const changed=prior && (prior.projected_winner!==game.projected_winner || prior.projected_margin_abs!==game.projected_margin_abs);
+    if(changed) {
+      const correction=next.publication;
+      const originalHash=prior.receipt_sha256 || previous.publication?.receipt_sha256;
+      const valid=correction?.correction_reason && correction.receipt_version>(prior.receipt_version||1)
+        && correction.supersedes_receipt_sha256===originalHash
+        && prior.grade_status!=="graded" && game.grade_status!=="graded"
+        && new Date(correction.published_at_utc)<new Date(game.kickoff_at)
+        && prior.home_team===game.home_team && prior.away_team===game.away_team;
+      if(!valid)throw Error(`Frozen pick changed during merge: ${game.game_id}`);
+      game.superseded_forecasts=[...(prior.superseded_forecasts||[]),{projected_winner:prior.projected_winner,
+        projected_margin_abs:prior.projected_margin_abs,receipt_sha256:originalHash,receipt_published_at:prior.receipt_published_at}];
+    }
     games.set(String(game.game_id),game);
   }
   return {...next,matchups:[...games.values()].sort((a,b)=>new Date(a.kickoff_at)-new Date(b.kickoff_at)),

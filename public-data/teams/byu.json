@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "team": "BYU",
   "full_name": "BYU Cougars",
   "season": 2026,
@@ -20,7 +20,7 @@
     "talent_yield_label": "Well Above Expectation",
     "control_creation": 0.477612,
     "control_finish": 0.859375,
-    "control_denial": 0.445946,
+    "control_denial": 0.711111,
     "comparison_stats": {
       "games_available": 13,
       "yards_per_game": 393,

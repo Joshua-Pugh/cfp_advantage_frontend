@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "game_id": "401874342",
   "season": 2026,
   "week": 17,
@@ -18,17 +18,17 @@
   "home_conference": null,
   "home_ap_rank": 1,
   "projected_winner": "Georgia Bulldogs",
-  "projected_margin": 17.74,
-  "projection_closeness": 0.155,
+  "projected_margin": 13.77,
+  "projection_closeness": 0.3442,
   "context_label": "CFP Quarterfinal",
-  "context_note": "Georgia owns support across control, finishing, denial, and finishing resistance.",
+  "context_note": "Georgia's control and finishing profile supports the baseline.",
   "matchup_conviction": {
-    "label": "Strong Separation",
-    "note": "Large baseline separation with non-conflicting matchup context. Historically, this game shape has been much harder to overturn.",
-    "historical_model_win_rate": 0.836,
+    "label": "Supported Edge",
+    "note": "The matchup shape supports the lean with meaningful but not overwhelming separation.",
+    "historical_model_win_rate": 0.723,
     "framework_support": {
       "strength": "Framework Strongly Supports",
-      "support_components": 5,
+      "support_components": 4,
       "conflict_components": 0
     }
   },
@@ -37,7 +37,6 @@
       "Stronger Control Creation",
       "More consistent Control Rate",
       "More efficient Control Finish",
-      "Stronger Control Denial",
       "Higher Control Drive Shutout Rate",
       "Higher overall ADV strength",
       "Creates more Control Pressure",
@@ -55,7 +54,7 @@
     "talent_yield_label": "Well Above Expectation",
     "control_creation": 0.477612,
     "control_finish": 0.859375,
-    "control_denial": 0.445946,
+    "control_denial": 0.711111,
     "comparison_stats": {
       "games_available": 13,
       "yards_per_game": 393,
@@ -76,7 +75,7 @@
     "talent_yield_label": "Above Expectation",
     "control_creation": 0.554054,
     "control_finish": 0.902439,
-    "control_denial": 0.522388,
+    "control_denial": 0.724832,
     "comparison_stats": {
       "games_available": 13,
       "yards_per_game": 459.5,

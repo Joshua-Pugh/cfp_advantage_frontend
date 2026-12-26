@@ -672,12 +672,12 @@
       "probability": {
         "team_a": "Georgia",
         "team_b": "BYU",
-        "projected_margin_team_a": 17.744136252830483,
+        "projected_margin_team_a": 13.771828440916565,
         "favorite": "Georgia",
-        "team_a_win_probability": 0.788796,
-        "team_b_win_probability": 0.21120399999999995,
-        "favorite_win_probability": 0.788796,
-        "upset_risk": 0.21120399999999995
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201
       },
       "actual_winner": null,
       "actual_score": null,
@@ -835,12 +835,12 @@
       "probability": {
         "team_a": "Wake Forest",
         "team_b": "Texas",
-        "projected_margin_team_a": 8.02439958585627,
-        "favorite": "Wake Forest",
-        "team_a_win_probability": 0.658799,
-        "team_b_win_probability": 0.341201,
-        "favorite_win_probability": 0.658799,
-        "upset_risk": 0.341201
+        "projected_margin_team_a": -0.07595086512992211,
+        "favorite": "Texas",
+        "team_a_win_probability": 0.476862,
+        "team_b_win_probability": 0.523138,
+        "favorite_win_probability": 0.523138,
+        "upset_risk": 0.476862
       },
       "actual_winner": null,
       "actual_score": null,
@@ -998,10 +998,10 @@
       "probability": {
         "team_a": "Utah",
         "team_b": "Miami",
-        "projected_margin_team_a": 0.4475666643137508,
-        "favorite": "Utah",
-        "team_a_win_probability": 0.523138,
-        "team_b_win_probability": 0.476862,
+        "projected_margin_team_a": -0.07736392101732648,
+        "favorite": "Miami",
+        "team_a_win_probability": 0.476862,
+        "team_b_win_probability": 0.523138,
         "favorite_win_probability": 0.523138,
         "upset_risk": 0.476862
       },
@@ -1161,12 +1161,12 @@
       "probability": {
         "team_a": "Notre Dame",
         "team_b": "Iowa",
-        "projected_margin_team_a": 13.245303972337357,
+        "projected_margin_team_a": 6.790321353777987,
         "favorite": "Notre Dame",
-        "team_a_win_probability": 0.658799,
-        "team_b_win_probability": 0.341201,
-        "favorite_win_probability": 0.658799,
-        "upset_risk": 0.341201
+        "team_a_win_probability": 0.580163,
+        "team_b_win_probability": 0.419837,
+        "favorite_win_probability": 0.580163,
+        "upset_risk": 0.419837
       },
       "actual_winner": null,
       "actual_score": null,
@@ -2036,12 +2036,12 @@
       "probability": {
         "team_a": "Georgia",
         "team_b": "BYU",
-        "projected_margin_team_a": 17.744136252830483,
+        "projected_margin_team_a": 13.771828440916565,
         "favorite": "Georgia",
-        "team_a_win_probability": 0.788796,
-        "team_b_win_probability": 0.21120399999999995,
-        "favorite_win_probability": 0.788796,
-        "upset_risk": 0.21120399999999995
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201
       },
       "actual_winner": null,
       "actual_score": null,
@@ -2199,12 +2199,12 @@
       "probability": {
         "team_a": "Wake Forest",
         "team_b": "Texas",
-        "projected_margin_team_a": 8.02439958585627,
-        "favorite": "Wake Forest",
-        "team_a_win_probability": 0.658799,
-        "team_b_win_probability": 0.341201,
-        "favorite_win_probability": 0.658799,
-        "upset_risk": 0.341201
+        "projected_margin_team_a": -0.07595086512992211,
+        "favorite": "Texas",
+        "team_a_win_probability": 0.476862,
+        "team_b_win_probability": 0.523138,
+        "favorite_win_probability": 0.523138,
+        "upset_risk": 0.476862
       },
       "actual_winner": null,
       "actual_score": null,
@@ -2362,10 +2362,10 @@
       "probability": {
         "team_a": "Utah",
         "team_b": "Miami",
-        "projected_margin_team_a": 0.4475666643137508,
-        "favorite": "Utah",
-        "team_a_win_probability": 0.523138,
-        "team_b_win_probability": 0.476862,
+        "projected_margin_team_a": -0.07736392101732648,
+        "favorite": "Miami",
+        "team_a_win_probability": 0.476862,
+        "team_b_win_probability": 0.523138,
         "favorite_win_probability": 0.523138,
         "upset_risk": 0.476862
       },
@@ -2525,12 +2525,12 @@
       "probability": {
         "team_a": "Notre Dame",
         "team_b": "Iowa",
-        "projected_margin_team_a": 13.245303972337357,
+        "projected_margin_team_a": 6.790321353777987,
         "favorite": "Notre Dame",
-        "team_a_win_probability": 0.658799,
-        "team_b_win_probability": 0.341201,
-        "favorite_win_probability": 0.658799,
-        "upset_risk": 0.341201
+        "team_a_win_probability": 0.580163,
+        "team_b_win_probability": 0.419837,
+        "favorite_win_probability": 0.580163,
+        "upset_risk": 0.419837
       },
       "actual_winner": null,
       "actual_score": null,
@@ -2681,14 +2681,14 @@
         "display": "Georgia"
       },
       "team_b": {
-        "team": "Wake Forest",
-        "seed": 4,
-        "display": "Wake Forest"
+        "team": "Texas",
+        "seed": 5,
+        "display": "Texas"
       },
       "probability": {
         "team_a": "Georgia",
-        "team_b": "Wake Forest",
-        "projected_margin_team_a": 11.269583920896622,
+        "team_b": "Texas",
+        "projected_margin_team_a": 10.43438193913045,
         "favorite": "Georgia",
         "team_a_win_probability": 0.658799,
         "team_b_win_probability": 0.341201,
@@ -2764,64 +2764,64 @@
           }
         },
         "team_b": {
-          "team": "Wake Forest",
-          "seed": 4,
-          "adv_srs": 97.16557130023142,
-          "adv_srs_rank": 11,
-          "adv_schedule_rating": 45.87710975307157,
+          "team": "Texas",
+          "seed": 5,
+          "adv_srs": 115.88805890180312,
+          "adv_srs_rank": 3,
+          "adv_schedule_rating": 80.72734460629214,
           "control_profile": {
-            "team": "Wake Forest",
+            "team": "Texas",
             "available": true,
-            "identity": "Balanced Control Team",
-            "summary": "Balanced Control Team. Foundation grades as Elite through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "identity": "Control Denial Team",
+            "summary": "Control Denial Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
             "foundation": {
-              "label": "Elite"
+              "label": "Above Average"
             },
             "conversion": {
-              "label": "Elite"
+              "label": "Strong"
             },
             "metrics": {
               "control_creation": {
-                "label": "Elite",
-                "percentile": 98.91,
-                "value": 0.6126760563380281
+                "label": "Average",
+                "percentile": 46.01,
+                "value": 0.38961038961038963
               },
               "control_denial": {
-                "label": "Strong",
-                "percentile": 82.25,
-                "value": 0.7006802721088435
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.7261146496815287
               },
               "control_finish": {
-                "label": "Elite",
-                "percentile": 96.74,
-                "value": 0.9425287356321839
+                "label": "Above Average",
+                "percentile": 74.64,
+                "value": 0.9
               },
               "control_drive_shutout": {
-                "label": "Strong",
-                "percentile": 83.7,
-                "value": 0.20454545454545459
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.3023255813953488
               },
               "control_production": {
-                "label": "Elite",
-                "percentile": 99.64,
-                "value": 3.5985915492957745
+                "label": "Average",
+                "percentile": 48.19,
+                "value": 2.1103896103896105
               },
               "defensive_control_production_allowed": {
-                "label": "Strong",
-                "percentile": 81.52,
-                "value": 1.435374149659864
+                "label": "Elite",
+                "percentile": 97.46,
+                "value": 1.0318471337579616
               }
             },
-            "control_rate": 0.503619,
-            "offensive_drives": 142.0,
-            "defensive_drives": 147.0,
-            "creation_waste": 0.38732394366197187,
-            "finish_waste": 0.05747126436781613,
+            "control_rate": 0.443602,
+            "offensive_drives": 154.0,
+            "defensive_drives": 157.0,
+            "creation_waste": 0.6103896103896104,
+            "finish_waste": 0.09999999999999998,
             "talent_yield": {
-              "label": "Well Above Expectation"
+              "label": "Near Expectation"
             },
             "recent_form": {
-              "label": "Declining"
+              "label": "Stable, Below Baseline"
             }
           }
         },
@@ -2836,9 +2836,9 @@
       "game_key": "semi-2",
       "round_name": "cfp_semifinal",
       "team_a": {
-        "team": "Utah",
-        "seed": 2,
-        "display": "Utah"
+        "team": "Miami",
+        "seed": 7,
+        "display": "Miami"
       },
       "team_b": {
         "team": "Notre Dame",
@@ -2846,14 +2846,14 @@
         "display": "Notre Dame"
       },
       "probability": {
-        "team_a": "Utah",
+        "team_a": "Miami",
         "team_b": "Notre Dame",
-        "projected_margin_team_a": -1.6893368805960485,
+        "projected_margin_team_a": -3.996797054058316,
         "favorite": "Notre Dame",
-        "team_a_win_probability": 0.476862,
-        "team_b_win_probability": 0.523138,
-        "favorite_win_probability": 0.523138,
-        "upset_risk": 0.476862
+        "team_a_win_probability": 0.419837,
+        "team_b_win_probability": 0.580163,
+        "favorite_win_probability": 0.580163,
+        "upset_risk": 0.419837
       },
       "actual_winner": null,
       "actual_score": null,
@@ -2862,64 +2862,64 @@
       "venue": "Neutral site",
       "diagnostic": {
         "team_a": {
-          "team": "Utah",
-          "seed": 2,
-          "adv_srs": 107.03071582510779,
-          "adv_srs_rank": 6,
-          "adv_schedule_rating": 58.78071581653987,
+          "team": "Miami",
+          "seed": 7,
+          "adv_srs": 97.88632365855462,
+          "adv_srs_rank": 10,
+          "adv_schedule_rating": 53.52025222124218,
           "control_profile": {
-            "team": "Utah",
+            "team": "Miami",
             "available": true,
-            "identity": "Balanced Control Team",
-            "summary": "Balanced Control Team. Foundation grades as Strong through Control Creation and Control Denial; conversion grades as Above Average through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+            "identity": "Control Creation Team",
+            "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
             "foundation": {
-              "label": "Strong"
+              "label": "Above Average"
             },
             "conversion": {
-              "label": "Above Average"
+              "label": "Elite"
             },
             "metrics": {
               "control_creation": {
-                "label": "Strong",
-                "percentile": 83.7,
-                "value": 0.484472049689441
+                "label": "Elite",
+                "percentile": 98.19,
+                "value": 0.5902777777777778
               },
               "control_denial": {
-                "label": "Strong",
-                "percentile": 87.32,
-                "value": 0.7151898734177216
+                "label": "Average",
+                "percentile": 44.57,
+                "value": 0.625
               },
               "control_finish": {
-                "label": "Above Average",
-                "percentile": 71.38,
-                "value": 0.8974358974358975
+                "label": "Elite",
+                "percentile": 91.67,
+                "value": 0.9176470588235294
               },
               "control_drive_shutout": {
-                "label": "Average",
-                "percentile": 53.26,
-                "value": 0.15555555555555556
+                "label": "Elite",
+                "percentile": 90.94,
+                "value": 0.2222222222222222
               },
               "control_production": {
                 "label": "Elite",
-                "percentile": 91.67,
-                "value": 2.894409937888199
+                "percentile": 98.91,
+                "value": 3.5069444444444446
               },
               "defensive_control_production_allowed": {
-                "label": "Strong",
-                "percentile": 79.35,
-                "value": 1.4620253164556962
+                "label": "Above Average",
+                "percentile": 63.41,
+                "value": 1.7222222222222223
               }
             },
-            "control_rate": 0.483582,
-            "offensive_drives": 161.0,
-            "defensive_drives": 158.0,
-            "creation_waste": 0.515527950310559,
-            "finish_waste": 0.10256410256410253,
+            "control_rate": 0.508167,
+            "offensive_drives": 144.0,
+            "defensive_drives": 144.0,
+            "creation_waste": 0.4097222222222222,
+            "finish_waste": 0.08235294117647063,
             "talent_yield": {
-              "label": "Well Above Expectation"
+              "label": "Near Expectation"
             },
             "recent_form": {
-              "label": "Stable, Below Baseline"
+              "label": "Declining"
             }
           }
         },
@@ -3008,12 +3008,12 @@
       "probability": {
         "team_a": "Georgia",
         "team_b": "Notre Dame",
-        "projected_margin_team_a": 9.083884442353284,
+        "projected_margin_team_a": 6.515876590616912,
         "favorite": "Georgia",
-        "team_a_win_probability": 0.658799,
-        "team_b_win_probability": 0.341201,
-        "favorite_win_probability": 0.658799,
-        "upset_risk": 0.341201
+        "team_a_win_probability": 0.580163,
+        "team_b_win_probability": 0.419837,
+        "favorite_win_probability": 0.580163,
+        "upset_risk": 0.419837
       },
       "actual_winner": null,
       "actual_score": null,
@@ -3170,12 +3170,12 @@
       "probability": {
         "team_a": "Georgia",
         "team_b": "BYU",
-        "projected_margin_team_a": 17.744136252830483,
+        "projected_margin_team_a": 13.771828440916565,
         "favorite": "Georgia",
-        "team_a_win_probability": 0.788796,
-        "team_b_win_probability": 0.21120399999999995,
-        "favorite_win_probability": 0.788796,
-        "upset_risk": 0.21120399999999995
+        "team_a_win_probability": 0.658799,
+        "team_b_win_probability": 0.341201,
+        "favorite_win_probability": 0.658799,
+        "upset_risk": 0.341201
       },
       "actual_winner": null,
       "actual_score": null,
@@ -3330,12 +3330,12 @@
       "probability": {
         "team_a": "Wake Forest",
         "team_b": "Texas",
-        "projected_margin_team_a": 8.02439958585627,
-        "favorite": "Wake Forest",
-        "team_a_win_probability": 0.658799,
-        "team_b_win_probability": 0.341201,
-        "favorite_win_probability": 0.658799,
-        "upset_risk": 0.341201
+        "projected_margin_team_a": -0.07595086512992211,
+        "favorite": "Texas",
+        "team_a_win_probability": 0.476862,
+        "team_b_win_probability": 0.523138,
+        "favorite_win_probability": 0.523138,
+        "upset_risk": 0.476862
       },
       "actual_winner": null,
       "actual_score": null,
@@ -3490,10 +3490,10 @@
       "probability": {
         "team_a": "Utah",
         "team_b": "Miami",
-        "projected_margin_team_a": 0.4475666643137508,
-        "favorite": "Utah",
-        "team_a_win_probability": 0.523138,
-        "team_b_win_probability": 0.476862,
+        "projected_margin_team_a": -0.07736392101732648,
+        "favorite": "Miami",
+        "team_a_win_probability": 0.476862,
+        "team_b_win_probability": 0.523138,
         "favorite_win_probability": 0.523138,
         "upset_risk": 0.476862
       },
@@ -3650,12 +3650,12 @@
       "probability": {
         "team_a": "Notre Dame",
         "team_b": "Iowa",
-        "projected_margin_team_a": 13.245303972337357,
+        "projected_margin_team_a": 6.790321353777987,
         "favorite": "Notre Dame",
-        "team_a_win_probability": 0.658799,
-        "team_b_win_probability": 0.341201,
-        "favorite_win_probability": 0.658799,
-        "upset_risk": 0.341201
+        "team_a_win_probability": 0.580163,
+        "team_b_win_probability": 0.419837,
+        "favorite_win_probability": 0.580163,
+        "upset_risk": 0.419837
       },
       "actual_winner": null,
       "actual_score": null,
@@ -3799,7 +3799,7 @@
     {
       "seed": 1,
       "team": "Georgia",
-      "title_probability": 0.39412213200861523,
+      "title_probability": 0.27444183958648305,
       "title_probability_rank": 1,
       "record": "12-1",
       "adv_srs": 131.93041975699197,
@@ -3863,7 +3863,7 @@
     {
       "seed": 3,
       "team": "Notre Dame",
-      "title_probability": 0.16731805702054686,
+      "title_probability": 0.17185530627207823,
       "title_probability_rank": 2,
       "record": "11-1",
       "adv_srs": 119.19298520274131,
@@ -3925,10 +3925,138 @@
       "eliminated": false
     },
     {
+      "seed": 5,
+      "team": "Texas",
+      "title_probability": 0.11052676812962371,
+      "title_probability_rank": 3,
+      "record": "11-3",
+      "adv_srs": 115.88805890180312,
+      "control_profile": {
+        "team": "Texas",
+        "available": true,
+        "identity": "Control Denial Team",
+        "summary": "Control Denial Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Above Average"
+        },
+        "conversion": {
+          "label": "Strong"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Average",
+            "percentile": 46.01,
+            "value": 0.38961038961038963
+          },
+          "control_denial": {
+            "label": "Elite",
+            "percentile": 90.94,
+            "value": 0.7261146496815287
+          },
+          "control_finish": {
+            "label": "Above Average",
+            "percentile": 74.64,
+            "value": 0.9
+          },
+          "control_drive_shutout": {
+            "label": "Elite",
+            "percentile": 98.19,
+            "value": 0.3023255813953488
+          },
+          "control_production": {
+            "label": "Average",
+            "percentile": 48.19,
+            "value": 2.1103896103896105
+          },
+          "defensive_control_production_allowed": {
+            "label": "Elite",
+            "percentile": 97.46,
+            "value": 1.0318471337579616
+          }
+        },
+        "control_rate": 0.443602,
+        "offensive_drives": 154.0,
+        "defensive_drives": 157.0,
+        "creation_waste": 0.6103896103896104,
+        "finish_waste": 0.09999999999999998,
+        "talent_yield": {
+          "label": "Near Expectation"
+        },
+        "recent_form": {
+          "label": "Stable, Below Baseline"
+        }
+      },
+      "eliminated": false
+    },
+    {
+      "seed": 7,
+      "team": "Miami",
+      "title_probability": 0.10289237026327586,
+      "title_probability_rank": 4,
+      "record": "12-2",
+      "adv_srs": 97.88632365855462,
+      "control_profile": {
+        "team": "Miami",
+        "available": true,
+        "identity": "Control Creation Team",
+        "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
+        "foundation": {
+          "label": "Above Average"
+        },
+        "conversion": {
+          "label": "Elite"
+        },
+        "metrics": {
+          "control_creation": {
+            "label": "Elite",
+            "percentile": 98.19,
+            "value": 0.5902777777777778
+          },
+          "control_denial": {
+            "label": "Average",
+            "percentile": 44.57,
+            "value": 0.625
+          },
+          "control_finish": {
+            "label": "Elite",
+            "percentile": 91.67,
+            "value": 0.9176470588235294
+          },
+          "control_drive_shutout": {
+            "label": "Elite",
+            "percentile": 90.94,
+            "value": 0.2222222222222222
+          },
+          "control_production": {
+            "label": "Elite",
+            "percentile": 98.91,
+            "value": 3.5069444444444446
+          },
+          "defensive_control_production_allowed": {
+            "label": "Above Average",
+            "percentile": 63.41,
+            "value": 1.7222222222222223
+          }
+        },
+        "control_rate": 0.508167,
+        "offensive_drives": 144.0,
+        "defensive_drives": 144.0,
+        "creation_waste": 0.4097222222222222,
+        "finish_waste": 0.08235294117647063,
+        "talent_yield": {
+          "label": "Near Expectation"
+        },
+        "recent_form": {
+          "label": "Declining"
+        }
+      },
+      "eliminated": false
+    },
+    {
       "seed": 4,
       "team": "Wake Forest",
-      "title_probability": 0.13137534776875445,
-      "title_probability_rank": 3,
+      "title_probability": 0.10074973659689915,
+      "title_probability_rank": 5,
       "record": "12-1",
       "adv_srs": 97.16557130023142,
       "control_profile": {
@@ -3991,8 +4119,8 @@
     {
       "seed": 2,
       "team": "Utah",
-      "title_probability": 0.10327326314856064,
-      "title_probability_rank": 4,
+      "title_probability": 0.09379066607374395,
+      "title_probability_rank": 6,
       "record": "13-0",
       "adv_srs": 107.03071582510779,
       "control_profile": {
@@ -4053,137 +4181,9 @@
       "eliminated": false
     },
     {
-      "seed": 7,
-      "team": "Miami",
-      "title_probability": 0.1004934178829828,
-      "title_probability_rank": 5,
-      "record": "12-2",
-      "adv_srs": 97.88632365855462,
-      "control_profile": {
-        "team": "Miami",
-        "available": true,
-        "identity": "Control Creation Team",
-        "summary": "Control Creation Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Elite through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
-        "foundation": {
-          "label": "Above Average"
-        },
-        "conversion": {
-          "label": "Elite"
-        },
-        "metrics": {
-          "control_creation": {
-            "label": "Elite",
-            "percentile": 98.19,
-            "value": 0.5902777777777778
-          },
-          "control_denial": {
-            "label": "Average",
-            "percentile": 44.57,
-            "value": 0.625
-          },
-          "control_finish": {
-            "label": "Elite",
-            "percentile": 91.67,
-            "value": 0.9176470588235294
-          },
-          "control_drive_shutout": {
-            "label": "Elite",
-            "percentile": 90.94,
-            "value": 0.2222222222222222
-          },
-          "control_production": {
-            "label": "Elite",
-            "percentile": 98.91,
-            "value": 3.5069444444444446
-          },
-          "defensive_control_production_allowed": {
-            "label": "Above Average",
-            "percentile": 63.41,
-            "value": 1.7222222222222223
-          }
-        },
-        "control_rate": 0.508167,
-        "offensive_drives": 144.0,
-        "defensive_drives": 144.0,
-        "creation_waste": 0.4097222222222222,
-        "finish_waste": 0.08235294117647063,
-        "talent_yield": {
-          "label": "Near Expectation"
-        },
-        "recent_form": {
-          "label": "Declining"
-        }
-      },
-      "eliminated": false
-    },
-    {
-      "seed": 5,
-      "team": "Texas",
-      "title_probability": 0.04179122102965186,
-      "title_probability_rank": 6,
-      "record": "11-3",
-      "adv_srs": 115.88805890180312,
-      "control_profile": {
-        "team": "Texas",
-        "available": true,
-        "identity": "Control Denial Team",
-        "summary": "Control Denial Team. Foundation grades as Above Average through Control Creation and Control Denial; conversion grades as Strong through Control Finish Rate and Control Drive Shutout Rate. Control Pressure and Control Pressure Allowed show the combined possession-level result.",
-        "foundation": {
-          "label": "Above Average"
-        },
-        "conversion": {
-          "label": "Strong"
-        },
-        "metrics": {
-          "control_creation": {
-            "label": "Average",
-            "percentile": 46.01,
-            "value": 0.38961038961038963
-          },
-          "control_denial": {
-            "label": "Elite",
-            "percentile": 90.94,
-            "value": 0.7261146496815287
-          },
-          "control_finish": {
-            "label": "Above Average",
-            "percentile": 74.64,
-            "value": 0.9
-          },
-          "control_drive_shutout": {
-            "label": "Elite",
-            "percentile": 98.19,
-            "value": 0.3023255813953488
-          },
-          "control_production": {
-            "label": "Average",
-            "percentile": 48.19,
-            "value": 2.1103896103896105
-          },
-          "defensive_control_production_allowed": {
-            "label": "Elite",
-            "percentile": 97.46,
-            "value": 1.0318471337579616
-          }
-        },
-        "control_rate": 0.443602,
-        "offensive_drives": 154.0,
-        "defensive_drives": 157.0,
-        "creation_waste": 0.6103896103896104,
-        "finish_waste": 0.09999999999999998,
-        "talent_yield": {
-          "label": "Near Expectation"
-        },
-        "recent_form": {
-          "label": "Stable, Below Baseline"
-        }
-      },
-      "eliminated": false
-    },
-    {
       "seed": 11,
       "team": "Iowa",
-      "title_probability": 0.03294268443929461,
+      "title_probability": 0.0801829184525146,
       "title_probability_rank": 7,
       "record": "11-2",
       "adv_srs": 95.45802514964704,
@@ -4247,7 +4247,7 @@
     {
       "seed": 8,
       "team": "BYU",
-      "title_probability": 0.02868387670159358,
+      "title_probability": 0.06556039462538148,
       "title_probability_rank": 8,
       "record": "11-2",
       "adv_srs": 92.22168346690209,
@@ -4571,13 +4571,13 @@
     "total_games": 11,
     "actual_champion": null,
     "title_favorite": "Georgia",
-    "title_favorite_probability": 0.39412213200861523,
+    "title_favorite_probability": 0.27444183958648305,
     "projected_path_champion": "Georgia"
   },
   "schema_version": "live-cfp-room-v2",
   "season": 2026,
   "status": "quarterfinals_published",
-  "generated_at": "2026-12-26T15:28:10.519694+00:00",
+  "generated_at": "2026-12-26T17:18:58.578451+00:00",
   "source": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds",
   "official_field": [
     {
@@ -4637,7 +4637,7 @@
   },
   "selection_day_title_probability": 0.3992202368321416,
   "next_round_label": "Quarterfinals",
-  "next_round_dates": "December 30\u2013January 1",
+  "next_round_dates": "December 30-January 1",
   "projection_note": "First-round finals determine the remaining field. Unplayed advances are forecasts. Remaining matchups use the retained Fair Line and neutral sites; title estimates condition on the completed results and use the same historical confidence buckets. The December 6 championship pick remains preserved.",
   "availability_note": "Only completed, fetched and certified games available at this update are inputs. Late opt-outs and lineup changes are not automatically modeled."
 }

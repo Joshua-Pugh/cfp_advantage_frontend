@@ -2,17 +2,17 @@
   "season": 2026,
   "week": 17,
   "publication_status": "final-public",
-  "receipt_sha256": "96be788bfb4b35cf2f1fc0c25fe8fdfc5ec5bcecdbabf23a615efd5ea12a36db",
-  "published_at_utc": "2026-12-26T15:27:00.589096+00:00",
-  "generated_at_utc": "2026-12-26T15:28:58.734843+00:00",
+  "receipt_sha256": "3aa7bb13f863a33e779f3a952d8a13fb07756386b03b9bb252b73a4c5283a37e",
+  "published_at_utc": "2026-12-26T17:05:42.503618+00:00",
+  "generated_at_utc": "2026-12-26T17:19:34.992188+00:00",
   "receipt_url": "https://github.com/Joshua-Pugh/cfp-advantage-validation/tree/main/2026/week-17",
   "games": [
     {
       "game_id": "401874299",
       "home_team": "Utah",
       "away_team": "Miami",
-      "model_lean": "Utah",
-      "published_margin_home": "0.447567",
+      "model_lean": "Miami",
+      "published_margin_home": "-0.077364",
       "kickoff_at": "2026-12-31T00:30:00.000Z",
       "raw_week": 1,
       "is_neutral": true,
@@ -25,7 +25,7 @@
       "home_team": "Notre Dame",
       "away_team": "Iowa",
       "model_lean": "Notre Dame",
-      "published_margin_home": "13.245304",
+      "published_margin_home": "6.790321",
       "kickoff_at": "2027-01-01T17:00:00.000Z",
       "raw_week": 1,
       "is_neutral": true,
@@ -38,7 +38,7 @@
       "home_team": "Georgia",
       "away_team": "BYU",
       "model_lean": "Georgia",
-      "published_margin_home": "17.744136",
+      "published_margin_home": "13.771828",
       "kickoff_at": "2027-01-01T21:00:00.000Z",
       "raw_week": 1,
       "is_neutral": true,
@@ -50,8 +50,8 @@
       "game_id": "401874321",
       "home_team": "Wake Forest",
       "away_team": "Texas",
-      "model_lean": "Wake Forest",
-      "published_margin_home": "8.0244",
+      "model_lean": "Texas",
+      "published_margin_home": "-0.075951",
       "kickoff_at": "2027-01-02T01:00:00.000Z",
       "raw_week": 1,
       "is_neutral": true,
@@ -59,5 +59,8 @@
       "game_name": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
       "grade_status": "pending"
     }
-  ]
+  ],
+  "receipt_version": 3,
+  "supersedes_receipt_sha256": "e3344c5e3770c79dcc0f19fafd6fdfc169a2029631718960fcb323747785f1c9",
+  "correction_reason": "Preserve v2 corrected forecasts and identify their versioned Fair Line method consistently; v1 defensive ownership and neutral-site defects corrected before every kickoff; all prior receipts preserved."
 }

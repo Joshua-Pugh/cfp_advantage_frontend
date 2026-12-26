@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "team": "Miami",
   "full_name": "Miami Hurricanes",
   "season": 2026,
@@ -20,7 +20,7 @@
     "talent_yield_label": "Near Expectation",
     "control_creation": 0.590278,
     "control_finish": 0.917647,
-    "control_denial": 0.515528,
+    "control_denial": 0.625,
     "comparison_stats": {
       "games_available": 14,
       "yards_per_game": 489.6,

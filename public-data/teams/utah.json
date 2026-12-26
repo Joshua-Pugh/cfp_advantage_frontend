@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "team": "Utah",
   "full_name": "Utah Utes",
   "season": 2026,
@@ -20,7 +20,7 @@
     "talent_yield_label": "Well Above Expectation",
     "control_creation": 0.484472,
     "control_finish": 0.897436,
-    "control_denial": 0.409722,
+    "control_denial": 0.71519,
     "comparison_stats": {
       "games_available": 13,
       "yards_per_game": 476.1,

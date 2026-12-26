@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.338Z",
+  "generated_at": "2026-12-26T17:57:11.658Z",
   "team": "Notre Dame",
   "full_name": "Notre Dame Fighting Irish",
   "season": 2026,
@@ -20,7 +20,7 @@
     "talent_yield_label": "Above Expectation",
     "control_creation": 0.624,
     "control_finish": 0.858974,
-    "control_denial": 0.573529,
+    "control_denial": 0.771654,
     "comparison_stats": {
       "games_available": 12,
       "yards_per_game": 453.2,
